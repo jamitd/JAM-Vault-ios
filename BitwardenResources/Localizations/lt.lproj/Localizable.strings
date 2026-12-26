@@ -3,7 +3,7 @@
 "AddFolder" = "Pridėti katalogą";
 "AnErrorHasOccurred" = "Įvyko klaida.";
 "Back" = "Atgal";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "Atšaukti";
 "Copy" = "Kopijuoti";
 "CopyLicenseNumber" = "Kopijuoti licencijos numerį";
@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "Slaptafrazes dažnai yra lengviau įsiminti ir įvesti nei atsitiktinius slaptažodžius. Jos gali būti naudingos, kai reikia prisijungti prie paskyrų, kuriose automatinis pildymas nėra prieinamas, pavyzdžiui, prie srautinio perdavimo paslaugos televizoriuje.";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "Unikalūs vartotojų vardai suteikia papildomą saugumo lygį ir gali padėti apsisaugoti nuo įsilaužėlių, bandančių rasti jūsų paskyras.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "Naudokite šias parinktis, kad pritaikytumėte savo slaptažodį pagal paskyros svetainės reikalavimus.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Išsaugoję naują slaptažodį programoje „Bitwarden“, nepamirškite jį atnaujinti ir savo paskyros svetainėje.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Išsaugoję naują slaptažodį programoje „JAM Vault“, nepamirškite jį atnaujinti ir savo paskyros svetainėje.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "Norėdami naudoti automatinį pildymą ir pasiekti šią paskyrą, turite pridėti interneto adresą.";
 "Username" = "Vartotojo vardas";
 "ValidationFieldRequired" = "Laukas „%1$@“ yra būtinas.";
@@ -97,13 +97,13 @@
 "ReactivateAppExtension" = "Iš naujo suaktyvinkite programos plėtinį";
 "ExtensionAlmostDone" = "Beveik baigta!";
 "ExtensionEnable" = "Suaktyvinkite programos plėtinį";
-"ExtensionInSafari" = "„Safari“ naršyklėje raskite „Bitwarden“ naudodami bendrinimo piktogramą (užuomina: apatinėje meniu eilutėje slinkite į dešinę).";
+"ExtensionInSafari" = "„Safari“ naršyklėje raskite „JAM Vault“ naudodami bendrinimo piktogramą (užuomina: apatinėje meniu eilutėje slinkite į dešinę).";
 "ExtensionInstantAccess" = "Gaukite tiesioginę prieigą prie savo slaptažodžių!";
 "ExtensionReady" = "Esate pasiruošę prisijungti!";
 "ExtensionSetup" = "Dabar jūsų prisijungimai lengvai pasiekiami naudojant „Safari“, „Chrome“ ir kitas palaikomas programas.";
-"ExtensionSetup2" = "„Safari“ ir „Chrome“ naršyklėse suraskite „Bitwarden“ naudodami bendrinimo piktogramą (patarimas: apatinėje bendrinimo meniu eilutėje slinkite į dešinę).";
-"ExtensionTapIcon" = "Norėdami paleisti plėtinį, meniu bakstelėkite „Bitwarden“ piktogramą.";
-"ExtensionTurnOn" = "Norėdami įjungti „Bitwarden“ programose „Safari“ ir kitose programose, meniu apačioje bakstelėkite piktogramą „daugiau“.";
+"ExtensionSetup2" = "„Safari“ ir „Chrome“ naršyklėse suraskite „JAM Vault“ naudodami bendrinimo piktogramą (patarimas: apatinėje bendrinimo meniu eilutėje slinkite į dešinę).";
+"ExtensionTapIcon" = "Norėdami paleisti plėtinį, meniu bakstelėkite „JAM Vault“ piktogramą.";
+"ExtensionTurnOn" = "Norėdami įjungti „JAM Vault“ programose „Safari“ ir kitose programose, meniu apačioje bakstelėkite piktogramą „daugiau“.";
 "Favorite" = "Mėgstamiausias";
 "Fingerprint" = "Piršto atspaudas";
 "GeneratePassword" = "Sukurti slaptažodį";
@@ -114,7 +114,7 @@
 "Immediately" = "Nedelsiant";
 "VaultTimeoutLogOutConfirmation" = "Atsijungus bus panaikinta visa prieiga prie jūsų saugyklos ir po laiko limito bus reikalingas prisijungimas internetu. Ar tikrai norite naudoti šį nustatymą?";
 "LoggingIn" = "Prisijungiama…";
-"LogInToBitwarden" = "Prisijungti prie „Bitwarden“";
+"LogInToBitwarden" = "Prisijungti prie „JAM Vault“";
 "MasterPasswordConfirmationValMessage" = "Slaptažodžio patvirtinimas neteisingas.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "Pagrindinis slaptažodis yra slaptažodis, kurį naudojate norėdami pasiekti savo saugyklą.";
 "MasterPasswordHint" = "Pagrindinio slaptažodžio užuomina";
@@ -131,7 +131,7 @@
 "PasswordHint" = "Slaptažodžio užuomina";
 "PasswordHintAlert" = "Išsiuntėme jums el. laišką su pagrindinio slaptažodžio užuomina.";
 "PasswordOverrideAlert" = "Ar tikrai norite perrašyti dabartinį slaptažodį?";
-"PushNotificationAlert" = "„Bitwarden“ automatiškai sinchronizuoja jūsų saugyklą naudodamas pranešimus. Kad patirtis būtų kuo geresnė, gavę prašymą leisti siųsti pranešimus, pasirinkite „Leisti“.";
+"PushNotificationAlert" = "„JAM Vault“ automatiškai sinchronizuoja jūsų saugyklą naudodamas pranešimus. Kad patirtis būtų kuo geresnė, gavę prašymą leisti siųsti pranešimus, pasirinkite „Leisti“.";
 "Security" = "Apsauga";
 "ItemUpdated" = "Elementas pridėtas";
 "Submitting" = "Siunčiama…";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Atrakinti naudojant „Optic ID“";
 "UnlockWithPIN" = "Atrakinti PIN kodu";
 "VerificationCode" = "Patvirtinimo kodas";
-"WebVault" = "„Bitwarden“ žiniatinklio saugykla";
+"WebVault" = "„JAM Vault“ žiniatinklio saugykla";
 "Items" = "Elementai";
 "ExtensionActivated" = "Plėtinys aktyvuotas!";
 "ItemsForUri" = "Elementai %1$@";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "Aplinkos URL buvo išsaugoti.";
 "IdentityUrl" = "Tapatybės serverio URL";
 "SelfHostedEnvironment" = "Savarankiška aplinka";
-"SelfHostedEnvironmentFooter" = "Nurodykite bazinį vietinio priglobto „Bitwarden“ diegimo URL.";
+"SelfHostedEnvironmentFooter" = "Nurodykite bazinį vietinio priglobto „JAM Vault“ diegimo URL.";
 "ServerUrl" = "Serverio URL";
 "WebVaultUrl" = "Žiniatinklio saugyklos serverio URL";
 "CustomFields" = "Papildomi laukai";
@@ -261,7 +261,7 @@
 "ShowWebsiteIcons" = "Rodyti tinklalapių ikonėles";
 "ShowWebsiteIconsDescription" = "Prie kiekvieno prisijungimo parodykite atpažįstamą vaizdą.";
 "IconsUrl" = "Piktogramų serverio URL";
-"AutofillWithBitwarden" = "Automatinis pildymas naudojant „Bitwarden“";
+"AutofillWithBitwarden" = "Automatinis pildymas naudojant „JAM Vault“";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "Rinkinys";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -302,9 +302,9 @@
 "AutofillTurnOn2" = "2. Bakstelėkite „Slaptažodžiai“";
 "AutofillTurnOn3" = "3. Bakstelėkite „Automatinis slaptažodžių pildymas“";
 "AutofillTurnOn4" = "4. Įjunkite automatinį užpildymą";
-"AutofillTurnOn5" = "5. Pasirinkite „Bitwarden“";
+"AutofillTurnOn5" = "5. Pasirinkite „JAM Vault“";
 "PasswordAutofill" = "Automatinis slaptažodžių pildymas";
-"BitwardenAutofillAlert2" = "Lengviausias būdas pridėti naujus prisijungimus prie saugyklos yra naudoti „Bitwarden“ automatinio slaptažodžių pildymo plėtinį. Daugiau apie „Bitwarden“ automatinio slaptažodžių pildymo plėtinio naudojimą sužinokite eidami į ekraną „Nustatymai“.";
+"BitwardenAutofillAlert2" = "Lengviausias būdas pridėti naujus prisijungimus prie saugyklos yra naudoti „JAM Vault“ automatinio slaptažodžių pildymo plėtinį. Daugiau apie „JAM Vault“ automatinio slaptažodžių pildymo plėtinio naudojimą sužinokite eidami į ekraną „Nustatymai“.";
 "InvalidEmail" = "Klaidingas el. pašto adresas.";
 "InvalidEmailAddresses" = "Netinkami el. pašto adresai";
 "NoEmailAddressesEntered" = "Neįvesta jokių el. pašto adresų";
@@ -631,7 +631,7 @@
 "Vault" = "Saugykla";
 "Appearance" = "Išvaizda";
 "AccountSecurity" = "Paskyros saugumas";
-"BitwardenHelpCenter" = "„Bitwarden“ pagalbos centras";
+"BitwardenHelpCenter" = "„JAM Vault“ pagalbos centras";
 "SyncNow" = "Sinchronizuoti dabar";
 "UnlockOptions" = "Atrakinimo parinktys";
 "SessionTimeout" = "Sesijos laikas";
@@ -642,12 +642,12 @@
 "ContinueToPrivacyPolicy" = "Tęsti privatumo politiką?";
 "ContinueToAppStore" = "Tęsti programų parduotuvėje?";
 "ContinueWithoutSyncing" = "Tęsti be sinchronizavimo";
-"TwoStepLoginDescriptionLong" = "Padidinkite savo paskyros saugumą, nustatydami dviejų veiksnių prisijungimą „Bitwarden“ internetinėje programoje.";
+"TwoStepLoginDescriptionLong" = "Padidinkite savo paskyros saugumą, nustatydami dviejų veiksnių prisijungimą „JAM Vault“ internetinėje programoje.";
 "YouCanImportDataToYourVaultOnX" = "Galite importuoti duomenis į savo saugyklą %1$@.";
-"PrivacyPolicyDescriptionLong" = "Peržiūrėkite mūsų privatumo politiką bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Naršykite daugiau „Bitwarden“ paskyros funkcijų internetinėje programoje.";
-"LearnAboutOrganizationsDescriptionLong" = "„Bitwarden“ leidžia dalytis saugyklos elementais su kitais naudojant organizaciją. Daugiau sužinokite bitwarden.com svetainėje.";
-"RateAppDescriptionLong" = "Padėkite kitiems sužinoti, ar „Bitwarden“ jiems tinka. Aplankykite programų parduotuvę ir dabar palikite įvertinimą.";
+"PrivacyPolicyDescriptionLong" = "Peržiūrėkite mūsų privatumo politiką jamitd.co.uk.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Naršykite daugiau „JAM Vault“ paskyros funkcijų internetinėje programoje.";
+"LearnAboutOrganizationsDescriptionLong" = "„JAM Vault“ leidžia dalytis saugyklos elementais su kitais naudojant organizaciją. Daugiau sužinokite jamitd.co.uk svetainėje.";
+"RateAppDescriptionLong" = "Padėkite kitiems sužinoti, ar „JAM Vault“ jiems tinka. Aplankykite programų parduotuvę ir dabar palikite įvertinimą.";
 "CreatedX" = "Sukurta %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Dėl pasikeitusių Jūsų organizacijos nuostatų, jums reikia nustatyti pagrindinį slaptažodį.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Jūsų organizacijos nuostatos reikalauja jus nustatyti pagrindinį slaptažodį.";
@@ -679,19 +679,19 @@
 "EmailVerified" = "Patvirtintas el. paštas";
 "AccountSuccessfullyCreated" = "Paskyra sėkmingai sukurta!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Tęsdami sutinkate su **[Paslaugų teikimo sąlygomis](%1$@)** ir **[Privatumo politika](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Gaukite patarimų, pranešimų ir galimybių dalyvauti tyrimuose iš „Bitwarden“ savo pašto dėžutėje. **[Atsisakyti prenumeratos](%1$@)** galite bet kada.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Gaukite patarimų, pranešimų ir galimybių dalyvauti tyrimuose iš „JAM Vault“ savo pašto dėžutėje. **[Atsisakyti prenumeratos](%1$@)** galite bet kada.";
 "UserVerificationForPasskey" = "Naudotojo patikrinimas dėl prieigos rakto";
 "ExploreTheGenerator" = "Naršyti generatorių";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Sužinokite daugiau apie saugių prisijungimo duomenų generavimą naudodami vadovaujamą ekskursiją.";
 "ExportVaultFilePwProtectInfo" = "Šis failo eksportas bus apsaugotas slaptažodžiu, o jo iššifravimui reikės failo slaptažodžio.";
 "IntroCarouselPage1Title" = "Saugumas, kaip prioritetas";
-"IntroCarouselPage1Message" = "Išsaugokite prisijungimus, korteles ir tapatybes savo saugioje saugykloje. „Bitwarden“ naudoja nulinio žinojimo, galinio-galio šifravimą, kad apsaugotų tai, kas jums svarbu.";
+"IntroCarouselPage1Message" = "Išsaugokite prisijungimus, korteles ir tapatybes savo saugioje saugykloje. „JAM Vault“ naudoja nulinio žinojimo, galinio-galio šifravimą, kad apsaugotų tai, kas jums svarbu.";
 "IntroCarouselPage2Title" = "Greitas ir paprastas prisijungimas";
 "IntroCarouselPage2Message" = "Nustatykite atrakinimą biometrija ir automatinį pildymą, kad galėtumėte prisijungti prie paskyrų neįvesdami nė vienos raidės.";
 "IntroCarouselPage3Title" = "Patobulinkite savo prisijungimus";
 "IntroCarouselPage3Message" = "Naudokite generatorių, kad sukurtumėte ir išsaugotumėte stiprius, unikalius slaptažodžius visoms savo paskyroms.";
 "IntroCarouselPage4Title" = "Jūsų duomenys, kada ir kur jų reikia";
-"IntroCarouselPage4Message" = "Išsaugokite neribotą kiekį slaptažodžių neribotame įrenginių skaičiuje naudodami „Bitwarden“ mobiliąsias, naršyklės ir darbalaukio programas.";
+"IntroCarouselPage4Message" = "Išsaugokite neribotą kiekį slaptažodžių neribotame įrenginių skaičiuje naudodami „JAM Vault“ mobiliąsias, naršyklės ir darbalaukio programas.";
 "AccountSetup" = "Paskyros nustatymas";
 "SetUpUnlock" = "Nustatyti atrakinimą";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "Nustatykite biometriją arba pasirinkite PIN kodą, kad greitai pasiektumėte savo saugyklą ir automatiškai pildytumėte prisijungimus.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "Pagrindinis slaptažodis (būtina)";
 "RetypeMasterPasswordRequired" = "Pakartokite pagrindinį slaptažodį (būtina)";
 "RetypeNewMasterPasswordRequired" = "Pakartokite naują pagrindinį slaptažodį (būtina)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "„Bitwarden“ negali atkurti pamiršto ar prarasto pagrindinio slaptažodžio.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "„JAM Vault“ negali atkurti pamiršto ar prarasto pagrindinio slaptažodžio.";
 "LearnAboutWaysToPreventAccountLockout" = "Sužinokite apie būdus, kaip išvengti paskyros užrakinimo";
 "RestartRegistration" = "Paleisti registraciją iš naujo";
 "Expired" = "Nebegalioja";
@@ -742,18 +742,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Klaida prijungiant su „Duo“ paslauga. Naudokite kitą dvigubo prisijungimo būdą arba susisiekite su „Duo“ dėl pagalbos.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Nepavyko įkelti išankstinio autentifikavimo URL, kad būtų pradėtas paskyros kūrimas.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "Įrenginio nustatymuose **įjunkite automatinį slaptažodžių ir prieigos raktų pildymą.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Išjunkite „iCloud“ raktinę** (), kad „Bitwarden“ taptų jūsų numatytuoju automatinio pildymo šaltiniu.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Įjunkite „Bitwarden“**, kad galėtumėte naudoti išsaugotus slaptažodžius prisijungdami prie savo paskyrų.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Išjunkite „iCloud“ raktinę** (), kad „JAM Vault“ taptų jūsų numatytuoju automatinio pildymo šaltiniu.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Įjunkite „JAM Vault“**, kad galėtumėte naudoti išsaugotus slaptažodžius prisijungdami prie savo paskyrų.";
 "TurnOnAutoFill" = "Įjungti automatinį pildymą";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Naudokite automatinį pildymą, kad vienu bakstelėjimu prisijungtumėte prie savo paskyrų.";
 "NeedHelpCheckOutAutofillHelp" = "Reikia pagalbos? Peržiūrėkite **[automatinio pildymo pagalbą](%1$@)**";
 "TurnOnLater" = "Įjungti vėliau";
 "TurnOnAutoFillLaterQuestion" = "Įjungti automatinį pildymą vėliau?";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "Galite grįžti ir užbaigti šį veiksmą bet kada skiltyje „Nustatymai“.";
-"ContinueToBitwarden" = "Tęsti „Bitwarden“";
+"ContinueToBitwarden" = "Tęsti „JAM Vault“";
 "BackToSettings" = "Atgal į nustatymus";
 "YoureAllSet" = "Viskas paruošta!";
-"AutoFillActivatedDescriptionLong" = "Dabar galite naudoti automatinį pildymą, kad prisijungtumėte prie programų ir svetainių naudodami išsaugotus slaptažodžius. Dabar galite tyrinėti visa kita, ką siūlo „Bitwarden“.";
+"AutoFillActivatedDescriptionLong" = "Dabar galite naudoti automatinį pildymą, kad prisijungtumėte prie programų ir svetainių naudodami išsaugotus slaptažodžius. Dabar galite tyrinėti visa kita, ką siūlo „JAM Vault“.";
 "GetStarted" = "Pradėti";
 "Dismiss" = "Atmesti";
 "SaveAndProtectYourData" = "Išsaugokite ir apsaugokite savo duomenis";
@@ -788,7 +788,7 @@
 "ImportSavedLoginsDescriptionLong" = "Naudokite kompiuterį, kad importuotumėte prisijungimus iš esamos slaptažodžių tvarkyklės.";
 "ImportLogins" = "Importuoti prisijungimus";
 "GiveYourVaultAHeadStart" = "Suteikite savo saugyklai pranašumą";
-"ImportLoginsDescriptionLong" = "Savo kompiuteryje vykdykite šias instrukcijas, kad eksportuotumėte išsaugotus slaptažodžius iš naršyklės ar kitos slaptažodžių tvarkyklės. Tada saugiai importuokite juos į „Bitwarden“.";
+"ImportLoginsDescriptionLong" = "Savo kompiuteryje vykdykite šias instrukcijas, kad eksportuotumėte išsaugotus slaptažodžius iš naršyklės ar kitos slaptažodžių tvarkyklės. Tada saugiai importuokite juos į „JAM Vault“.";
 "ImportLoginsLater" = "Importuoti prisijungimus vėliau";
 "ImportLoginsLaterQuestion" = "Importuoti prisijungimus vėliau?";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "Galite grįžti ir užbaigti šį veiksmą bet kada skiltyje „Saugykla“ po „Nustatymai“.";
@@ -802,20 +802,20 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Ištrinsite šį failą, kai importas bus baigtas.";
 "NeedHelpCheckOutImportHelp" = "Reikia pagalbos? Peržiūrėkite **[importo pagalbą](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Savo kompiuteryje atidarykite naują naršyklės skirtuką ir **eikite į %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Prisijunkite prie „Bitwarden“ internetinės programos.**";
-"ImportLoginsToBitwarden" = "Importuoti prisijungimus į „Bitwarden“";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "„Bitwarden“ naršymo srityje **raskite parinktį Įrankiai** ir **pasirinkite Importuoti duomenis.**";
+"LogInToTheBitwardenWebApp" = "**Prisijunkite prie „JAM Vault“ internetinės programos.**";
+"ImportLoginsToBitwarden" = "Importuoti prisijungimus į „JAM Vault“";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "„JAM Vault“ naršymo srityje **raskite parinktį Įrankiai** ir **pasirinkite Importuoti duomenis.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Užpildykite formą ir **importuokite savo išsaugotą slaptažodžių failą.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "Internetinėje programoje **pasirinkite Importuoti duomenis**, tada **Atlikta**, kad užbaigtumėte sinchronizavimą.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "Dėl savo saugumo būtinai **ištrinkite savo išsaugotą slaptažodžių failą.**";
-"BitwardenTools" = "„Bitwarden“ įrankiai";
+"BitwardenTools" = "„JAM Vault“ įrankiai";
 "ImportSuccessful" = "Importas sėkmingas!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Tvarkykite savo prisijungimus iš bet kurios vietos naudodami „Bitwarden“ įrankius, skirtus žiniatinkliui ir darbalaukiui.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Tvarkykite savo prenumeratos planą „Bitwarden“ internetinėje programoje.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Tvarkykite savo prisijungimus iš bet kurios vietos naudodami „JAM Vault“ įrankius, skirtus žiniatinkliui ir darbalaukiui.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Tvarkykite savo prenumeratos planą „JAM Vault“ internetinėje programoje.";
 "DownloadTheBrowserExtension" = "Atsisiųskite naršyklės plėtinį";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Eikite į bitwarden.com/download, kad integruotumėte „Bitwarden“ į savo mėgstamą naršyklę, kad patirtis būtų sklandi.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Eikite į jamitd.co.uk/download, kad integruotumėte „JAM Vault“ į savo mėgstamą naršyklę, kad patirtis būtų sklandi.";
 "UseTheWebApp" = "Naudoti internetinę programą";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Prisijunkite bitwarden.com, kad lengvai tvarkytumėte savo paskyrą ir atnaujintumėte nustatymus.";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Prisijunkite vault.jamitd.co.uk, kad lengvai tvarkytumėte savo paskyrą ir atnaujintumėte nustatymus.";
 "AutofillPasswords" = "Automatinis slaptažodžių pildymas";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "Nustatykite automatinį pildymą visuose savo įrenginiuose, kad galėtumėte prisijungti vienu bakstelėjimu bet kur.";
 "GotIt" = "Supratau";
@@ -830,7 +830,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Paskyra nerasta. Jei ši klaida vis dar rodoma, prisijunkite dar kartą.";
 "ImportError" = "Importavimo klaida";
 "NoLoginsWereImported" = "Nebuvo importuota jokių prisijungimų";
-"ThisIsNotARecognizedServerDescriptionLong" = "Tai nėra atpažintas „Bitwarden“ serveris. Gali tekti pasitikrinti pas savo teikėją arba atnaujinti savo serverį.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Tai nėra atpažintas „JAM Vault“ serveris. Gali tekti pasitikrinti pas savo teikėją arba atnaujinti savo serverį.";
 "LoginsImported" = "Prisijungimai importuoti";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Nepamirškite ištrinti importuoto slaptažodžių failo iš savo kompiuterio.";
 "SomethingWentWrong" = "Kažkas nutiko ne taip";
@@ -904,8 +904,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "Įjunkite laikiną registravimą, kad galėtumėte rinkti ir peržiūrėti žurnalus vietoje. Kai įjungta, gali būti registruojamos programos būsenos ir tinklo užklausos – niekada jautri saugyklos informacija.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Norėdami pradėti, nustatykite registravimo trukmę. Registravimas automatiškai išsijungs pasibaigus šiam laikotarpiui, suteikdamas jums laiko užfiksuoti veiklą atkuriant problemas.";
 "LoggingDuration" = "Registravimo trukmė";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Žurnalai bus automatiškai ištrinti po 30 dienų. „Bitwarden“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Išsamią informaciją apie tai, kas ir kas nėra registruojama, rasite **[„Bitwarden“ pagalbos centre](%1$@)**.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Žurnalai bus automatiškai ištrinti po 30 dienų. „JAM Vault“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Išsamią informaciją apie tai, kas ir kas nėra registruojama, rasite **[„JAM Vault“ pagalbos centre](%1$@)**.";
 "ShowMore" = "Rodyti daugiau";
 "ShowLess" = "Rodyti mažiau";
 "ItemNameX" = "Elemento pavadinimas, %1$@";
@@ -941,7 +941,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "Patvirtinkite toliau nurodytą domeną su savo organizacijos administratoriumi.\n\n„Key Connector“ domenas:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "Ar tikrai norite ištrinti šį žurnalą?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "Ar tikrai norite ištrinti visus įrašytus žurnalus?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Ši paskyra netrukus bus ištrinta. Prisijunkite adresu %1$@, kad galėtumėte toliau naudotis „Bitwarden“.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Ši paskyra netrukus bus ištrinta. Prisijunkite adresu %1$@, kad galėtumėte toliau naudotis „JAM Vault“.";
 "AppSettings" = "Programos nustatymai";
 "ViewFileSend" = "Peržiūrėti failo siuntimą";
 "ViewTextSend" = "Peržiūrėti teksto siuntimą";
@@ -965,23 +965,23 @@
 "LastEdited" = "Paskutinį kartą redaguota: %1$@";
 "PasswordLastUpdated" = "Slaptažodis paskutinį kartą atnaujintas: %1$@";
 "DecryptionError" = "Iššifravimo klaida";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "„Bitwarden“ nepavyko iššifruoti šio saugyklos elemento. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "„JAM Vault“ nepavyko iššifruoti šio saugyklos elemento. Nukopijuokite ir bendrinkite šią klaidų ataskaitą su klientų aptarnavimo tarnyba, kad išvengtumėte papildomų duomenų praradimų.";
 "CopyErrorReport" = "Kopijuoti klaidų ataskaitą";
 "ErrorCannotDecrypt" = "[klaida: nepavyko iššifruoti]";
-"AccountsSyncedFromBitwardenApp" = "Paskyros, sinchronizuotos iš „Bitwarden“ programos";
+"AccountsSyncedFromBitwardenApp" = "Paskyros, sinchronizuotos iš „JAM Vault“ programos";
 "AddANewCodeToSecure" = "Pridėkite naują kodą, kad apsaugotumėte savo paskyras.";
 "AddCode" = "Pridėti kodą";
 "Advanced" = "Išplėstinis";
 "Algorithm" = "Algoritmas";
 "AllowAuthenticatorAppSyncingInSettingsToViewAllYourVerificationCodesHere" = "Leiskite autentifikatoriaus programos sinchronizavimą nustatymuose, kad čia matytumėte visus savo patikrinimo kodus.";
 "Backup" = "Atsarginė kopija";
-"BitwardenAuthenticator" = "Bitwarden Authenticator";
-"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "„Bitwarden“ autentifikatoriaus duomenys yra atsargiai kopijuojami ir gali būti atkurti iš jūsų įrenginio įprastų atsarginių kopijų.";
-"CopyToBitwardenVault" = "Kopijuoti į „Bitwarden“ saugyklą";
+"BitwardenAuthenticator" = "JAM Vault Authenticator";
+"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "„JAM Vault“ autentifikatoriaus duomenys yra atsargiai kopijuojami ir gali būti atkurti iš jūsų įrenginio įprastų atsarginių kopijų.";
+"CopyToBitwardenVault" = "Kopijuoti į „JAM Vault“ saugyklą";
 "CreateVerificationCode" = "Sukurti patikrinimo kodą";
 "Data" = "Duomenys";
 "DefaultSaveOption" = "Numatytoji išsaugojimo parinktis";
-"DownloadTheBitwardenApp" = "Atsisiųskite „Bitwarden“ programą";
+"DownloadTheBitwardenApp" = "Atsisiųskite „JAM Vault“ programą";
 "EnsureItsValidJsonAndTryAgain" = "Įsitikinkite, kad tai tinkamas JSON, ir bandykite dar kartą.";
 "FileCouldNotBeProcessed" = "Failo nepavyko apdoroti";
 "GetVerificationCodesForAllYourAccounts" = "Gaukite patikrinimo kodus visoms savo paskyroms, naudodami dviejų veiksnių patikrą.";
@@ -1006,27 +1006,27 @@
 "RequiredInformationIsMissing" = "Trūksta reikalingos informacijos %1$@. Peržiūrėkite lauką ir bandykite dar kartą.";
 "RequiredInformationMissing" = "Trūksta reikalingos informacijos";
 "SaveHere" = "Išsaugoti čia";
-"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Išsaugokite šį autentifikavimo raktą čia arba pridėkite jį prie prisijungimo „Bitwarden“ programoje.";
-"SaveToBitwarden" = "Išsaugoti į „Bitwarden“";
+"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Išsaugokite šį autentifikavimo raktą čia arba pridėkite jį prie prisijungimo „JAM Vault“ programoje.";
+"SaveToBitwarden" = "Išsaugoti į „JAM Vault“";
 "ScanCard" = "Nuskaityti kortelę";
 "PositionYourCardInTheFrameToScanIt" = "Padėkite kortelę kadre, kad nuskaitytumėte";
 "EnableCameraPermissionInSettingsToScanYourCard" = "Įjunkite kameros prieigą nustatymuose, kad nuskaitytumėte savo kortelę.";
 "ScanComplete" = "Nuskaitymas baigtas";
 "ScanTheQRCodeInYourSettings" = "Nuskaitykite QR kodą savo dviejų veiksnių patikros nustatymuose, skirtuose bet kuriai paskyrai.";
-"SecureYourAssetsWithBitwardenAuthenticator" = "Apsaugokite savo paskyras naudodami „Bitwarden“ autentifikatorių";
+"SecureYourAssetsWithBitwardenAuthenticator" = "Apsaugokite savo paskyras naudodami „JAM Vault“ autentifikatorių";
 "SetSaveLocallyAsYourDefaultSaveOption" = "Nustatyti „Išsaugoti vietoje“ kaip numatytąją išsaugojimo parinktį?";
-"SetSaveToBitwardenAsYourDefaultSaveOption" = "Nustatyti „Išsaugoti į „Bitwarden““ kaip numatytąją išsaugojimo parinktį?";
+"SetSaveToBitwardenAsYourDefaultSaveOption" = "Nustatyti „Išsaugoti į „JAM Vault““ kaip numatytąją išsaugojimo parinktį?";
 "SignInUsingUniqueCodes" = "Prisijunkite naudodami unikalius kodus";
 "Skip" = "Praleisti";
 "Steam" = "„Steam“";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Saugokite visus savo prisijungimus ir sinchronizuokite patikrinimo kodus tiesiogiai su autentifikatoriaus programa.";
-"SyncWithBrowserDescriptionLong" = "Norėdami prisijungti prie %1$@, sinchronizuokite savo numatytąją naršyklę su „Bitwarden“ mobiliąja programa. Kai naršyklė atsidarys, jei bus prašoma, užbaikite prisijungimą. Kai sinchronizavimas bus baigtas, būsite grąžinti į šią programą.";
-"SyncWithBitwardenApp" = "Sinchronizuoti su „Bitwarden“ programa";
+"SyncWithBrowserDescriptionLong" = "Norėdami prisijungti prie %1$@, sinchronizuokite savo numatytąją naršyklę su „JAM Vault“ mobiliąja programa. Kai naršyklė atsidarys, jei bus prašoma, užbaikite prisijungimą. Kai sinchronizavimas bus baigtas, būsite grąžinti į šią programą.";
+"SyncWithBitwardenApp" = "Sinchronizuoti su „JAM Vault“ programa";
 "SyncWithBrowser" = "Sinchronizuoti su naršykle";
-"SyncWithTheBitwardenApp" = "Sinchronizuoti su „Bitwarden“ programa";
+"SyncWithTheBitwardenApp" = "Sinchronizuoti su „JAM Vault“ programa";
 "TakeMeToTheAppSettings" = "Nukreipti mane į programos nustatymus";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "Pateiktas duomenų formatas neatitinka tikėtino. Patikrinkite savo failą ir įsitikinkite, kad naudojami teisingi duomenų tipai.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Nepavyko sinchronizuoti kodų iš „Bitwarden“ programos. Įsitikinkite, kad abi programos yra atnaujintos. Vis tiek galite pasiekti savo esamus kodus „Bitwarden“ programoje.";
+"UnableToSyncCodesFromTheBitwardenApp" = "Nepavyko sinchronizuoti kodų iš „JAM Vault“ programos. Įsitikinkite, kad abi programos yra atnaujintos. Vis tiek galite pasiekti savo esamus kodus „JAM Vault“ programoje.";
 "UnexpectedDataFormat" = "Netikėtas duomenų formatas";
 "UseYourDeviceCameraToScanCodes" = "Naudokite savo įrenginio kamerą kodams nuskaityti";
 "VerificationCodeAdded" = "Patikrinimo kodas pridėtas";
@@ -1036,7 +1036,7 @@
 "SelectAccount" = "Pasirinkti paskyrą";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Paskyros";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI atitikimo aptikimas valdo, kaip „Bitwarden“ atpažįsta automatinio užpildymo pasiūlymus.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI atitikimo aptikimas valdo, kaip „JAM Vault“ atpažįsta automatinio užpildymo pasiūlymus.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Prasideda“ yra išplėstinė parinktis, kuri padidina prisijungimo duomenų atskleidimo riziką.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Reguliarioji išraiška“ yra išplėstinė parinktis, kuri netinkamai naudojant padidina prisijungimo duomenų atskleidimo riziką.";
 "StartsWithAdvanced" = "Prasideda (išplėstinis)";
@@ -1063,7 +1063,7 @@
 "ContactYourAdminToRegainAccess" = "Kreipkitės į savo administratorių, kad atgautumėte prieigą.";
 "LeaveX" = "Palikti %1$@";
 "YouLeftTheOrganization" = "Išėjote iš organizacijos";
-"ItemTransferRequiresMainAppDescriptionLong" = "Organizacija prašo jūsų asmeninių elementų nuosavybės. Atidarykite pagrindinę „Bitwarden“ programą, kad peržiūrėtumėte ir užbaigtumėte šį prašymą.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Organizacija prašo jūsų asmeninių elementų nuosavybės. Atidarykite pagrindinę „JAM Vault“ programą, kad peržiūrėtumėte ir užbaigtumėte šį prašymą.";
 "ThisSettingIsManagedByYourOrganization" = "Šį nustatymą tvarko jūsų organizacija.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Jūsų organizacija nustatė maksimalų sesijos laiką iki %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Jūsų organizacija nustatė numatytąjį sesijos laiką kaip niekada.";
@@ -1123,7 +1123,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock išvalytas.";
 "SsoCookiesCleared" = "SSO slapukai išvalyti";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Jūsų užklausa buvo nutraukta, nes programai reikėjo pakartotinai autentifikuotis. Bandykite dar kartą.";
-"AutofillWithBitwardenDescriptionLong" = "„Bitwarden“ gali pasiūlyti jūsų slaptažodžius ir kitus prisijungimo duomenis, kai prisijungiate prie programų ir svetainių.";
+"AutofillWithBitwardenDescriptionLong" = "„JAM Vault“ gali pasiūlyti jūsų slaptažodžius ir kitus prisijungimo duomenis, kai prisijungiate prie programų ir svetainių.";
 "LearnMoreAboutAutofill" = "Sužinoti daugiau apie automatinį pildymą";
 "TurnOnNow" = "Įjungti dabar";
 "AcceptTransfer" = "Priimti perkėlimą";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Free Premium Trial";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Welcome to your free Bitwarden vault";
+"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Archive items you don’t need without deleting them";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */
@@ -1333,7 +1333,7 @@
 /* Message on the Premium trial screen where Premium can't be purchased in the app. %1$@ is the date the trial ends, e.g. "January 2, 2027". */
 "YourFreeTrialEndsOnXAndYourItemsStayDescriptionLong" = "Your free trial ends on %1$@. Then you’ll switch to the Free plan, and your items stay in your vault.";
 /* Message on the Premium trial screen where Premium can't be purchased in the app. */
-"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the Bitwarden web app.";
+"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the JAM Vault web app.";
 /* Label for the date a Premium trial started. */
 "TrialStarted" = "Trial started";
 /* Label for the yearly price of Premium. */
@@ -1355,15 +1355,15 @@
 /* Monthly price of Premium in the Premium trial last-day alert. %1$@ is the price, e.g. "$1.65". */
 "XPerMonthCancelAnytime" = "%1$@ / month, cancel anytime.";
 /* Message of the Premium trial last-day alert where Premium can't be purchased in the app. */
-"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the Bitwarden web app.";
+"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the JAM Vault web app.";
 /* Label next to the date a Premium trial ended, e.g. "Trial ended    January 2, 2027". */
 "TrialEnded" = "Trial ended";
 /* Subtitle of the Plan row in Settings after a Premium trial has ended. The two parts are separated by a middle dot, e.g. "Trial ended · Free plan". */
 "TrialEndedFreePlan" = "Trial ended · Free plan";
 /* Message on the Premium trial screen after the trial has ended. */
-"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the Bitwarden Free plan.";
+"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the JAM Vault Free plan.";
 /* Message on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
-"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the Bitwarden web app to keep using the Premium features you love, or continue on the Free plan.";
+"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the JAM Vault web app to keep using the Premium features you love, or continue on the Free plan.";
 /* Button on the Premium trial screen after the trial has ended. Tapping it moves the user to the Free plan. */
 "DowngradeToFree" = "Downgrade to Free";
 /* Button on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
@@ -1375,14 +1375,14 @@
 /* Second paragraph of the alert shown after the user stays on the Free plan. "Settings" is the Settings tab and "Plan" is a row in it, both as named elsewhere in the app. */
 "ToUpgradeGoToSettingsAndSelectPlan" = "To upgrade, go to Settings and select Plan.";
 /* Message of the alert shown after the user stays on the Free plan, where Premium can't be purchased in the app. */
-"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the Bitwarden web app to pick up where you left off.";
+"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the JAM Vault web app to pick up where you left off.";
 /* Label for a login URI row that pairs the login with an app on the Bitwarden desktop app, shown above the app's name. */
 "DesktopApp" = "Desktop app";
 /* Shown in place of the app name for a login URI that looks like a desktop app pairing but can't be read. */
 "InvalidAppPairing" = "Invalid app pairing";
 /* Footer below a login's autofill options when the login is paired with a desktop app. The argument is a URL for the "Learn more" link. Keep the markdown link syntax. */
-"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the Bitwarden desktop app. [Learn more](%1$@)";
+"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the JAM Vault desktop app. [Learn more](%1$@)";
 /* Accessibility label for the button that removes a desktop app pairing from a login. The argument is the app's name. */
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
-"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the Bitwarden desktop app.";
+"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.";

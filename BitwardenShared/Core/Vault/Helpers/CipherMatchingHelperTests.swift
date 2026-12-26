@@ -314,10 +314,10 @@ class CipherMatchingHelperTests: BitwardenTestCase { // swiftlint:disable:this t
     /// `doesCipherMatch(cipher:)` returns `.exact` when match type is `.startsWith`
     /// and the match URI starts with one of the login's URIs.
     func test_doesCipherMatch_startsWithExact() async {
-        subject.uriToMatch = "https://vault.bitwarden.com"
+        subject.uriToMatch = "https://vault.jamitd.co.uk"
         subject.matchingDomains = ["example.com"]
         let loginUrisToSucceed = [
-            "https://vault.bitwarden.com",
+            "https://vault.jamitd.co.uk",
             "https://vault.bit",
         ]
 
@@ -337,10 +337,10 @@ class CipherMatchingHelperTests: BitwardenTestCase { // swiftlint:disable:this t
     /// `doesCipherMatch(cipher:)` returns `.none` when match type is `.startsWith` and the match URI
     /// doesn't start with none of the login's URIs.
     func test_doesCipherMatch_startsWithNone() async {
-        subject.uriToMatch = "https://vault.bitwarden.com"
+        subject.uriToMatch = "https://vault.jamitd.co.uk"
         subject.matchingDomains = ["example.com"]
         let loginUrisToFail = [
-            "https://vault.bitwarden.net",
+            "https://vault.jamitd.co.uk",
             "https://vault.somethingelse.com",
             "iosapp://example.com",
         ]
@@ -361,13 +361,13 @@ class CipherMatchingHelperTests: BitwardenTestCase { // swiftlint:disable:this t
     /// `doesCipherMatch(cipher:)` returns `.exact` when match type is `.exact`
     /// and the match URI equals one of the login's URIs.
     func test_doesCipherMatch_exact() async {
-        subject.uriToMatch = "https://vault.bitwarden.com"
+        subject.uriToMatch = "https://vault.jamitd.co.uk"
         subject.matchingDomains = ["example.com"]
         let result = subject.doesCipherMatch(
             cipher: .fixture(
                 type: .login(.fixture(uris: [
                     .fixture(uri: "noMatchExample.net", match: .exact),
-                    .fixture(uri: "https://vault.bitwarden.com", match: .exact),
+                    .fixture(uri: "https://vault.jamitd.co.uk", match: .exact),
                 ])),
             ),
         )
@@ -377,10 +377,10 @@ class CipherMatchingHelperTests: BitwardenTestCase { // swiftlint:disable:this t
     /// `doesCipherMatch(cipher:)` returns `.none` when match type is `.startsWith` and the match URI
     /// is not equal to none of the login's URIs.
     func test_doesCipherMatch_exactNone() async {
-        subject.uriToMatch = "https://vault.bitwarden.com"
+        subject.uriToMatch = "https://vault.jamitd.co.uk"
         subject.matchingDomains = ["example.com"]
         let loginUrisToFail = [
-            "https://vault.bitwarden.net",
+            "https://vault.jamitd.co.uk",
             "https://vault.somethingelse.com",
             "iosapp://example.com",
         ]
@@ -445,10 +445,10 @@ class CipherMatchingHelperTests: BitwardenTestCase { // swiftlint:disable:this t
 
     /// `doesCipherMatch(cipher:)` returns `.none` when match type is `.never`.
     func test_doesCipherMatch_never() async {
-        await subject.prepare(uri: "https://vault.bitwarden.com")
+        await subject.prepare(uri: "https://vault.jamitd.co.uk")
         subject.matchingDomains = ["example.com"]
         let matchUrisToTest = [
-            "https://vault.bitwarden.com",
+            "https://vault.jamitd.co.uk",
             "https://vault.bitwarden",
             "https://vault.com",
         ]

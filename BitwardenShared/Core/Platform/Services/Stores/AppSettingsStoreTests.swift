@@ -1148,13 +1148,13 @@ class AppSettingsStoreTests: BitwardenTestCase { // swiftlint:disable:this type_
             responseModel: ConfigResponseModel(
                 communication: nil,
                 environment: EnvironmentServerConfigResponseModel(
-                    api: "https://vault.bitwarden.com",
+                    api: "https://vault.jamitd.co.uk",
                     cloudRegion: "US",
                     fillAssistRules: nil,
-                    identity: "https://vault.bitwarden.com",
-                    notifications: "https://vault.bitwarden.com",
-                    sso: "https://vault.bitwarden.com",
-                    vault: "https://vault.bitwarden.com",
+                    identity: "https://vault.jamitd.co.uk",
+                    notifications: "https://vault.jamitd.co.uk",
+                    sso: "https://vault.jamitd.co.uk",
+                    vault: "https://vault.jamitd.co.uk",
                 ),
                 featureStates: ["feature": .bool(true)],
                 gitHash: "hash",
@@ -1312,13 +1312,13 @@ class AppSettingsStoreTests: BitwardenTestCase { // swiftlint:disable:this type_
             responseModel: ConfigResponseModel(
                 communication: nil,
                 environment: EnvironmentServerConfigResponseModel(
-                    api: "https://vault.bitwarden.com",
+                    api: "https://vault.jamitd.co.uk",
                     cloudRegion: "US",
                     fillAssistRules: nil,
-                    identity: "https://vault.bitwarden.com",
-                    notifications: "https://vault.bitwarden.com",
-                    sso: "https://vault.bitwarden.com",
-                    vault: "https://vault.bitwarden.com",
+                    identity: "https://vault.jamitd.co.uk",
+                    notifications: "https://vault.jamitd.co.uk",
+                    sso: "https://vault.jamitd.co.uk",
+                    vault: "https://vault.jamitd.co.uk",
                 ),
                 featureStates: ["feature": .bool(true)],
                 gitHash: "hash",
@@ -1421,7 +1421,7 @@ class AppSettingsStoreTests: BitwardenTestCase { // swiftlint:disable:this type_
     /// `usernameGenerationOptions(userId:)` can be used to get the username generation options for a user.
     func test_usernameGenerationOptions_withValue() {
         let options1 = UsernameGenerationOptions(plusAddressedEmail: "user@bitwarden.com")
-        let options2 = UsernameGenerationOptions(catchAllEmailDomain: "bitwarden.com")
+        let options2 = UsernameGenerationOptions(catchAllEmailDomain: "jamitd.co.uk")
 
         subject.setUsernameGenerationOptions(options1, userId: "1")
         subject.setUsernameGenerationOptions(options2, userId: "2")

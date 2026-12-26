@@ -31,7 +31,7 @@ extension Account {
                 userId: "13512467-9cfe-43b0-969f-07534084764b",
             ),
             settings: Account.AccountSettings(
-                environmentUrls: EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com")!),
+                environmentUrls: EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk")!),
             ),
             tokens: nil,
         )

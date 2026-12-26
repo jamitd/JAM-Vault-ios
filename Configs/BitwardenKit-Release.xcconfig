@@ -2,5 +2,5 @@
 #include "./Base-Release.xcconfig"
 #include? "./Local-bwpm.xcconfig"
 
-PRODUCT_BUNDLE_IDENTIFIER = $(ORGANIZATION_IDENTIFIER).bitwarden-kit
+PRODUCT_BUNDLE_IDENTIFIER = $(ORGANIZATION_IDENTIFIER).jamvault-kit
 SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) $(BITWARDEN_FLAGS)

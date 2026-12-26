@@ -1,8 +1,19 @@
 {
   "images" : [
     {
-      "filename" : "app_extension_enabled.pdf",
-      "idiom" : "universal"
+      "filename" : "app_extension_enabled.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "app_extension_enabled@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "app_extension_enabled@3x.png",
+      "idiom" : "universal",
+      "scale" : "3x"
     }
   ],
   "info" : {

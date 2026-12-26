@@ -247,7 +247,7 @@ class LoginProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_bo
     @MainActor
     func test_perform_loginWithMasterPasswordPressed_encryptionKeyMigrationRequired() async throws {
         subject.state.masterPassword = "Test"
-        subject.state.serverURLString = "bitwarden.com"
+        subject.state.serverURLString = "jamitd.co.uk"
         authService.loginWithMasterPasswordResult = .failure(IdentityTokenRequestError.encryptionKeyMigrationRequired)
 
         await subject.perform(.loginWithMasterPasswordPressed)
@@ -255,7 +255,7 @@ class LoginProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(authService.loginWithMasterPasswordPassword, "Test")
         XCTAssertEqual(
             coordinator.alertShown.last,
-            .encryptionKeyMigrationRequiredAlert(environmentUrl: "bitwarden.com"),
+            .encryptionKeyMigrationRequiredAlert(environmentUrl: "jamitd.co.uk"),
         )
     }
 

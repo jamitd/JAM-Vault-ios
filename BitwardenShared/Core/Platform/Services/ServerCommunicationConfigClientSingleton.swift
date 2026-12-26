@@ -104,8 +104,8 @@ actor DefaultServerCommunicationConfigClientSingleton: ServerCommunicationConfig
     ///
     /// Tries the exact hostname first, then progressively strips the leftmost DNS label
     /// until a stored cookie configuration is found or no labels remain. This supports
-    /// the case where cookies are stored under a parent domain (e.g., "bitwarden.com")
-    /// but looked up by a subdomain (e.g., "api.bitwarden.com").
+    /// the case where cookies are stored under a parent domain (e.g., "jamitd.co.uk")
+    /// but looked up by a subdomain (e.g., "api.jamitd.co.uk").
     ///
     /// - Parameter hostname: The exact hostname to check first.
     /// - Returns: The hostname key under which the config was saved.

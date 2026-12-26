@@ -60,10 +60,10 @@ enum AuthError: Error {
 /// How an `ASWebAuthenticationSession` should match the redirect that ends an auth connector flow.
 ///
 enum AuthWebSessionCallback: Equatable {
-    /// Matches a custom URL scheme redirect (e.g. `bitwarden://sso-callback`).
+    /// Matches a custom URL scheme redirect (e.g. `jamvault://sso-callback`).
     case customScheme(String)
 
-    /// Matches an HTTPS redirect (e.g. `https://vault.bitwarden.com/sso-callback`). Requires iOS 17.4+.
+    /// Matches an HTTPS redirect (e.g. `https://vault.jamitd.co.uk/sso-callback`). Requires iOS 17.4+.
     case https(host: String, path: String)
 }
 
@@ -285,7 +285,7 @@ protocol AuthService {
 
     /// Provides a web authentication session configured with the appropriate callback for the given
     /// connector flow. The session matches an HTTPS redirect for Cloud users on iOS 17.4+ (SSO and
-    /// Duo only), otherwise the `bitwarden://` custom scheme.
+    /// Duo only), otherwise the `jamvault://` custom scheme.
     ///
     /// - Parameters:
     ///   - url: The URL to load in the web authentication session.
@@ -329,7 +329,7 @@ class DefaultAuthService: AuthService { // swiftlint:disable:this type_body_leng
     private let authAPIService: AuthAPIService
 
     /// The callback url scheme for this application.
-    let callbackUrlScheme = "bitwarden"
+    let callbackUrlScheme = "jamvault"
 
     /// The service that handles common client functionality such as encryption and decryption.
     private let clientService: ClientService
@@ -366,7 +366,7 @@ class DefaultAuthService: AuthService { // swiftlint:disable:this type_body_leng
     private var resendNewDeviceOtpModel: ResendNewDeviceOtpRequestModel?
 
     /// The single sign on callback url for this application. Resolves to an HTTPS URL for Cloud
-    /// users on iOS 17.4+, otherwise the `bitwarden://` custom scheme. Must stay in sync with
+    /// users on iOS 17.4+, otherwise the `jamvault://` custom scheme. Must stay in sync with
     /// the callback the `ASWebAuthenticationSession` is configured to match.
     private var singleSignOnCallbackUrl: String { callbackUrl(for: .singleSignOn) }
 
@@ -402,14 +402,17 @@ class DefaultAuthService: AuthService { // swiftlint:disable:this type_body_leng
 
     /// The deeplink scheme (`https` or `bitwarden`) the server should use when building auth
     /// connector callback URLs for this client, based on the current environment and OS.
+    ///
+    /// These are identifiers defined by the server's API, not URL schemes: `bitwarden` tells the server
+    /// to use the app's custom scheme (`callbackUrlScheme`), and it ignores values it doesn't recognize.
     private var deeplinkScheme: String {
-        supportsHttpsAuthCallback ? "https" : callbackUrlScheme
+        supportsHttpsAuthCallback ? "https" : "bitwarden"
     }
 
     /// Whether the current environment and OS support the HTTPS auth connector callback — Cloud
     /// regions (those exposing an `authCallbackHost`) on iOS 17.4+, in the main app only. App
     /// extensions don't have the Associated Domains the HTTPS callback requires, so
-    /// `ASWebAuthenticationSession` would reject it; they use the `bitwarden://` custom scheme.
+    /// `ASWebAuthenticationSession` would reject it; they use the `jamvault://` custom scheme.
     private var supportsHttpsAuthCallback: Bool {
         guard #available(iOS 17.4, *) else { return false }
         // TODO: PM-47970 Remove once the extensions have Associated Domains and are listed in the AASA files.
@@ -972,8 +975,8 @@ class DefaultAuthService: AuthService { // swiftlint:disable:this type_body_leng
     /// `webAuthenticationSession(url:callbackKind:completionHandler:)` is configured to intercept.
     ///
     /// - Parameter kind: The connector flow the redirect is for.
-    /// - Returns: e.g. `https://vault.bitwarden.com/sso-callback` for Cloud/iOS 17.4+, otherwise
-    ///   `bitwarden://sso-callback`.
+    /// - Returns: e.g. `https://vault.jamitd.co.uk/sso-callback` for Cloud/iOS 17.4+, otherwise
+    ///   `jamvault://sso-callback`.
     ///
     private func callbackUrl(for kind: AuthWebSessionCallbackKind) -> String {
         switch resolveCallback(for: kind) {
@@ -1168,7 +1171,7 @@ class DefaultAuthService: AuthService { // swiftlint:disable:this type_body_leng
     ///
     /// - Parameter kind: The connector flow the session is for.
     /// - Returns: An HTTPS callback for Cloud users on iOS 17.4+ (SSO and Duo only), otherwise the
-    ///   `bitwarden://` custom scheme.
+    ///   `jamvault://` custom scheme.
     ///
     private func resolveCallback(for kind: AuthWebSessionCallbackKind) -> AuthWebSessionCallback {
         guard kind.supportsHttpsCallback,

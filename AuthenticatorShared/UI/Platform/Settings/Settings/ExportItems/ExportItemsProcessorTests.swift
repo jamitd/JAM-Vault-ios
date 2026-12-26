@@ -83,7 +83,7 @@ class ExportItemsProcessorTests: BitwardenTestCase {
     /// `.receive()` with  `.exportItemsTapped` passes a file url to the coordinator on success.
     @MainActor
     func test_receive_exportItemsTapped_unencrypted_success() async throws {
-        let testURL = URL(string: "www.bitwarden.com")!
+        let testURL = URL(string: "www.jamitd.co.uk")!
         exportService.exportFileContentResult = .success("")
         exportService.writeToFileResult = .success(testURL)
         subject.state.fileFormat = .json

@@ -1,33 +1,18 @@
-Bitwarden is the trusted open source password manager used by millions to secure their accounts from hackers and data breaches. Generate, save, and autofill strong passwords for every account on every device.
+JAM Vault is a password manager from JAM IT & Design. Generate, save and autofill strong passwords for every account on every device.
 
-Recognized by PCMag, WIRED, The Verge, CNET, G2, and more!
+AUTOFILL YOUR LOGINS
+Fill in logins from your vault in apps and on websites.
 
-AUTOFILL EVERYTHING INSTANTLY
-Never forget a password again. Autofill logins from anywhere, on any device.
-
-EASILY GENERATE STRONG PASSWORDS
-Protect all accounts with long, complex, and unique passwords. Generate usernames and email aliases for added security.
+GENERATE STRONG PASSWORDS
+Protect your accounts with long, complex and unique passwords. Generate usernames and email aliases too.
 
 A SECURE VAULT FOR SENSITIVE INFORMATION
-Keep passkeys, payment cards, secure notes, identities, and more in the end-to-end encrypted vault that syncs everywhere.
+Keep passkeys, payment cards, secure notes, identities and more in an end-to-end encrypted vault that syncs between your devices.
 
-SYNC PASSKEYS SECURELY
-Create and store passkeys for your logins that you can use across your devices, regardless of browser, mobile device, or computer OS.
+SHARE SAFELY
+Share logins in a shared vault, or use a secure link to send encrypted text or files.
 
-SHARE PASSWORDS SAFELY
-Share logins with family or friends in a shared vault or use a secure link to directly share encrypted text, or vault items and files with Premium, with strong security controls.
+OPEN SOURCE
+The JAM Vault app is open source, based on Bitwarden, and licensed under the GNU General Public License v3.0. JAM Vault is not made, endorsed or supported by Bitwarden Inc.
 
-ACCESS FROM ANY DEVICE
-Use Bitwarden on your phone, tablet, and computer, in every major browser. Store unlimited passwords and sync across unlimited devices.
-
-SECURITY YOU CAN VERIFY
-Bitwarden codebase is open source, meaning it can be viewed by anyone to ensure it functions securely. Third-party security audits are published annually. There’s nothing to hide.
-
-INDIVIDUALS AND FAMILIES
-Bitwarden offers plans for everyone, even a basic free plan. Premium plans have even more features to make security easier, and a Families plan gives six users premium features and a shared vault.
-
-TEAMS AND ENTERPRISE
-Bitwarden secures businesses around the world. Features like Login with SSO, role-based access controls, SCIM provisioning, enterprise policies, reporting, and centralized ownership secure organizations of any size.
-
-MORE FROM BITWARDEN
-For developers and DevOps, Bitwarden Secrets Manager secures dev secrets, AI agents, and machine accounts and integrates with Bitwarden Password Manager.
+You need a JAM Vault account, or your own compatible server, to use this app.

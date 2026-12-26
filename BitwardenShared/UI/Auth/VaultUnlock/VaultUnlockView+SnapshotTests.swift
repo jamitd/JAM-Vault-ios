@@ -28,7 +28,7 @@ class VaultUnlockViewTests: BitwardenTestCase {
                     isVisible: false,
                 ),
                 unlockMethod: .password,
-                webVaultHost: "bitwarden.com",
+                webVaultHost: "jamitd.co.uk",
             ),
         )
         let store = Store(processor: processor)

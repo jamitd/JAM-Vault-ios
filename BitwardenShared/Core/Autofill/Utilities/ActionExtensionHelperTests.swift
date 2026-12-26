@@ -47,7 +47,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
             NSItemProvider(
                 item: [
                     NSExtensionJavaScriptPreprocessingResultsKey: [
-                        Constants.appExtensionUrlStringKey: "https://vault.bitwarden.com",
+                        Constants.appExtensionUrlStringKey: "https://vault.jamitd.co.uk",
                         Constants.appExtensionWebViewPageDetails: pageDetailsJson,
                     ],
                 ] as NSSecureCoding,
@@ -66,7 +66,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         let extensionItem = NSExtensionItem()
         extensionItem.attachments = [
             NSItemProvider(
-                item: URL(string: "https://vault.bitwarden.com")! as NSSecureCoding,
+                item: URL(string: "https://vault.jamitd.co.uk")! as NSSecureCoding,
                 typeIdentifier: UTType.url.identifier,
             ),
         ]
@@ -85,7 +85,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         extensionItem.attachments = [
             NSItemProvider(
                 item: [
-                    Constants.appExtensionUrlStringKey: "https://vault.bitwarden.com",
+                    Constants.appExtensionUrlStringKey: "https://vault.jamitd.co.uk",
                     Constants.appExtensionWebViewPageDetails: pageDetailsJson,
                 ] as NSSecureCoding,
                 typeIdentifier: Constants.UTType.appExtensionFillBrowserAction,
@@ -142,7 +142,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
                     Constants.appExtensionNotesKey: "My Bitwarden Login",
                     Constants.appExtensionOldPasswordKey: "Old Password",
                     Constants.appExtensionPasswordKey: "Password",
-                    Constants.appExtensionUrlStringKey: "https://vault.bitwarden.com",
+                    Constants.appExtensionUrlStringKey: "https://vault.jamitd.co.uk",
                     Constants.appExtensionUsernameKey: "user@bitwarden.com",
                 ] as NSSecureCoding,
                 typeIdentifier: Constants.UTType.appExtensionChangePasswordAction,
@@ -157,7 +157,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         XCTAssertEqual(subject.context.notes, "My Bitwarden Login")
         XCTAssertEqual(subject.context.oldPassword, "Old Password")
         XCTAssertEqual(subject.context.password, "Password")
-        XCTAssertEqual(subject.context.urlString, "https://vault.bitwarden.com")
+        XCTAssertEqual(subject.context.urlString, "https://vault.jamitd.co.uk")
         XCTAssertEqual(subject.context.username, "user@bitwarden.com")
 
         // Output
@@ -183,7 +183,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         extensionItem.attachments = [
             NSItemProvider(
                 item: [
-                    Constants.appExtensionUrlStringKey: "https://vault.bitwarden.com",
+                    Constants.appExtensionUrlStringKey: "https://vault.jamitd.co.uk",
                     Constants.appExtensionWebViewPageDetails: pageDetailsJson,
                 ] as NSSecureCoding,
                 typeIdentifier: Constants.UTType.appExtensionFillBrowserAction,
@@ -195,7 +195,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
 
         XCTAssertTrue(subject.canAutofill)
         XCTAssertEqual(subject.context.pageDetails, pageDetails)
-        XCTAssertEqual(subject.context.urlString, "https://vault.bitwarden.com")
+        XCTAssertEqual(subject.context.urlString, "https://vault.jamitd.co.uk")
 
         // Output
         let itemData = try XCTUnwrap(
@@ -247,7 +247,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         extensionItem.attachments = [
             NSItemProvider(
                 item: [
-                    Constants.appExtensionUrlStringKey: "https://vault.bitwarden.com",
+                    Constants.appExtensionUrlStringKey: "https://vault.jamitd.co.uk",
                 ] as NSSecureCoding,
                 typeIdentifier: Constants.UTType.appExtensionFindLoginAction,
             ),
@@ -257,7 +257,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         waitFor(subject.context.didFinishLoadingItem)
 
         XCTAssertFalse(subject.canAutofill)
-        XCTAssertEqual(subject.context.urlString, "https://vault.bitwarden.com")
+        XCTAssertEqual(subject.context.urlString, "https://vault.jamitd.co.uk")
 
         // Output
         let itemData = try XCTUnwrap(
@@ -284,7 +284,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
                     Constants.appExtensionNotesKey: "My Bitwarden Login",
                     Constants.appExtensionOldPasswordKey: "Old Password",
                     Constants.appExtensionPasswordKey: "Password",
-                    Constants.appExtensionUrlStringKey: "https://vault.bitwarden.com",
+                    Constants.appExtensionUrlStringKey: "https://vault.jamitd.co.uk",
                     Constants.appExtensionUsernameKey: "user@bitwarden.com",
                 ] as NSSecureCoding,
                 typeIdentifier: Constants.UTType.appExtensionSaveLogin,
@@ -298,7 +298,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         XCTAssertEqual(subject.context.loginTitle, "Bitwarden")
         XCTAssertEqual(subject.context.notes, "My Bitwarden Login")
         XCTAssertEqual(subject.context.password, "Password")
-        XCTAssertEqual(subject.context.urlString, "https://vault.bitwarden.com")
+        XCTAssertEqual(subject.context.urlString, "https://vault.jamitd.co.uk")
         XCTAssertEqual(subject.context.username, "user@bitwarden.com")
 
         XCTAssertTrue(subject.isProviderSaveLogin)
@@ -327,7 +327,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
             NSItemProvider(
                 item: [
                     NSExtensionJavaScriptPreprocessingResultsKey: [
-                        Constants.appExtensionUrlStringKey: "https://vault.bitwarden.com",
+                        Constants.appExtensionUrlStringKey: "https://vault.jamitd.co.uk",
                         Constants.appExtensionWebViewPageDetails: pageDetailsJson,
                     ],
                 ] as NSSecureCoding,
@@ -339,7 +339,7 @@ class ActionExtensionHelperTests: BitwardenTestCase { // swiftlint:disable:this 
         waitFor(subject.context.didFinishLoadingItem)
 
         XCTAssertTrue(subject.canAutofill)
-        XCTAssertEqual(subject.uri, "https://vault.bitwarden.com")
+        XCTAssertEqual(subject.uri, "https://vault.jamitd.co.uk")
 
         let pageDetails = try XCTUnwrap(subject.context.pageDetails)
         try XCTAssertEqual(pageDetails, JSONDecoder().decode(PageDetails.self, from: pageDetailsJsonData))

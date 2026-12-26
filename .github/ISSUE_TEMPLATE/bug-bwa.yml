@@ -7,7 +7,7 @@ body:
       value: |
         Thanks for taking the time to fill out this bug report!
 
-        Please do not submit feature requests. The [Community Forums](https://community.bitwarden.com) has a section for submitting, voting for, and discussing product feature requests.
+        Please do not submit feature requests here. [Contact JAM IT & Design](https://jamitd.co.uk) instead.
   - type: textarea
     id: reproduce
     attributes:
@@ -66,7 +66,7 @@ body:
     id: server-version
     attributes:
       label: Self-host Server Version
-      description: If self-hosting, what version of Bitwarden Server are you running?
+      description: If self-hosting, what version of JAM Vault Server are you running?
   - type: textarea
     id: environment-details
     attributes:
@@ -81,4 +81,4 @@ body:
       description: |
         Issue tracking information
       options:
-        - label: I understand that work is tracked outside of Github. A PR will be linked to this issue should one be opened to address it, but Bitwarden doesn't use fields like "assigned", "milestone", or "project" to track progress.
+        - label: I understand that work is tracked outside of Github. A PR will be linked to this issue should one be opened to address it, but JAM IT & Design doesn't use fields like "assigned", "milestone", or "project" to track progress.

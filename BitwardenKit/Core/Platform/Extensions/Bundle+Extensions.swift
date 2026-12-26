@@ -45,7 +45,7 @@ extension Bundle: BundleProtocol {
     public var appIdentifier: String {
         infoDictionary?["BitwardenAppIdentifier"] as? String
             ?? bundleIdentifier
-            ?? "com.x8bit.bitwarden"
+            ?? "uk.co.jamitd.jamvault"
     }
 
     public var appName: String {

@@ -14,7 +14,7 @@ struct BWStateView: View {
                 .resizable()
                 .aspectRatio(contentMode: .fit)
                 .frame(maxWidth: .infinity)
-                .frame(height: 35)
+                .frame(height: 60)
                 .padding(.leading, 15)
                 .padding(.trailing, 15)
                 .padding(.top, 5)

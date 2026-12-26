@@ -12,7 +12,7 @@ import XCTest
 class SettingsViewTests: BitwardenTestCase {
     // MARK: Properties
 
-    let copyrightText = "© Bitwarden Inc. 2015-2024" // No need to be dynamic
+    let copyrightText = "© JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015-2024" // No need to be dynamic
     let version = "Version: 1.0.0 (1)"
 
     var processor: MockProcessor<SettingsState, SettingsAction, SettingsEffect>!

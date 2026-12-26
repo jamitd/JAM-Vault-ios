@@ -413,15 +413,15 @@ class GeneratorProcessorTests: BitwardenTestCase { // swiftlint:disable:this typ
     func test_init_loadsUsernameOptions_withValues() {
         generatorRepository.getUsernameGenerationOptionsResult = .success(UsernameGenerationOptions(
             anonAddyApiAccessToken: "ADDYIO_API_TOKEN",
-            anonAddyDomainName: "bitwarden.com",
+            anonAddyDomainName: "jamitd.co.uk",
             capitalizeRandomWordUsername: true,
-            catchAllEmailDomain: "bitwarden.com",
+            catchAllEmailDomain: "jamitd.co.uk",
             catchAllEmailType: .random,
             duckDuckGoApiKey: "DUCKDUCKGO_API_KEY",
             fastMailApiKey: "FASTMAIL_API_KEY",
             firefoxRelayApiAccessToken: "FIREFOX_API_TOKEN",
             forwardEmailApiToken: "FORWARDEMAIL_API_TOKEN",
-            forwardEmailDomainName: "bitwarden.com",
+            forwardEmailDomainName: "jamitd.co.uk",
             includeNumberRandomWordUsername: true,
             plusAddressedEmail: "user@bitwarden.com",
             plusAddressedEmailType: .random,
@@ -438,15 +438,15 @@ class GeneratorProcessorTests: BitwardenTestCase { // swiftlint:disable:this typ
             GeneratorState.UsernameState(
                 usernameGeneratorType: .randomWord,
                 catchAllEmailType: .random,
-                domain: "bitwarden.com",
+                domain: "jamitd.co.uk",
                 addyIOAPIAccessToken: "ADDYIO_API_TOKEN",
-                addyIODomainName: "bitwarden.com",
+                addyIODomainName: "jamitd.co.uk",
                 duckDuckGoAPIKey: "DUCKDUCKGO_API_KEY",
                 fastmailAPIKey: "FASTMAIL_API_KEY",
                 firefoxRelayAPIAccessToken: "FIREFOX_API_TOKEN",
                 forwardedEmailService: .fastmail,
                 forwardEmailAPIToken: "FORWARDEMAIL_API_TOKEN",
-                forwardEmailDomainName: "bitwarden.com",
+                forwardEmailDomainName: "jamitd.co.uk",
                 simpleLoginAPIKey: "SIMPLELOGIN_API_KEY",
                 email: "user@bitwarden.com",
                 plusAddressedEmailType: .random,
@@ -509,7 +509,7 @@ class GeneratorProcessorTests: BitwardenTestCase { // swiftlint:disable:this typ
     func test_perform_appeared_forwardedEmail_doesNotGenerateValue() async {
         generatorRepository.getUsernameGenerationOptionsResult = .success(UsernameGenerationOptions(
             anonAddyApiAccessToken: "TOKEN",
-            anonAddyDomainName: "bitwarden.com",
+            anonAddyDomainName: "jamitd.co.uk",
             serviceType: .addyIO,
             type: .forwardedEmail,
         ))
@@ -908,7 +908,7 @@ class GeneratorProcessorTests: BitwardenTestCase { // swiftlint:disable:this typ
         subject.state.usernameState.usernameGeneratorType = .forwardedEmail
         subject.state.usernameState.forwardedEmailService = .addyIO
         subject.state.usernameState.addyIOAPIAccessToken = "TOKEN"
-        subject.state.usernameState.addyIODomainName = "bitwarden.com"
+        subject.state.usernameState.addyIODomainName = "jamitd.co.uk"
 
         subject.receive(.refreshGeneratedValue)
 
@@ -928,7 +928,7 @@ class GeneratorProcessorTests: BitwardenTestCase { // swiftlint:disable:this typ
     func test_receive_forwardedEmail_keepsGeneratedAliasUntilOptionsChange() {
         generatorRepository.getUsernameGenerationOptionsResult = .success(UsernameGenerationOptions(
             anonAddyApiAccessToken: "TOKEN",
-            anonAddyDomainName: "bitwarden.com",
+            anonAddyDomainName: "jamitd.co.uk",
             serviceType: .addyIO,
             type: .forwardedEmail,
         ))
@@ -965,7 +965,7 @@ class GeneratorProcessorTests: BitwardenTestCase { // swiftlint:disable:this typ
     func test_receive_generatorTypeChanged_forwardedEmail_doesNotGenerateValue() {
         generatorRepository.getUsernameGenerationOptionsResult = .success(UsernameGenerationOptions(
             anonAddyApiAccessToken: "TOKEN",
-            anonAddyDomainName: "bitwarden.com",
+            anonAddyDomainName: "jamitd.co.uk",
             serviceType: .addyIO,
             type: .forwardedEmail,
         ))

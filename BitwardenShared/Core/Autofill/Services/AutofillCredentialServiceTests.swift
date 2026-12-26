@@ -1014,7 +1014,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             ),
@@ -1036,7 +1036,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                         .password(
                             PasswordCredentialIdentity(
                                 id: "1",
-                                uri: "bitwarden.com",
+                                uri: "jamitd.co.uk",
                                 username: "user@bitwarden.com",
                             ),
                         ),
@@ -1063,7 +1063,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
         XCTAssertEqual(
             identityStore.replaceCredentialIdentitiesIdentities,
             [
-                .password(PasswordCredentialIdentity(id: "1", uri: "bitwarden.com", username: "user@bitwarden.com")),
+                .password(PasswordCredentialIdentity(id: "1", uri: "jamitd.co.uk", username: "user@bitwarden.com")),
                 .password(PasswordCredentialIdentity(id: "3", uri: "example.com", username: "user@example.com")),
             ],
         )
@@ -1077,7 +1077,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             ),
@@ -1103,7 +1103,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                     .password(
                         PasswordCredentialIdentity(
                             id: "1",
-                            uri: "bitwarden.com",
+                            uri: "jamitd.co.uk",
                             username: "user@bitwarden.com",
                         ),
                     ),
@@ -1129,7 +1129,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 .password(
                     PasswordCredentialIdentity(
                         id: "1",
-                        uri: "bitwarden.com",
+                        uri: "jamitd.co.uk",
                         username: "user@bitwarden.com",
                     ),
                 ),
@@ -1158,7 +1158,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                     totp: "something",
                 ),
@@ -1186,7 +1186,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                     .password(
                         PasswordCredentialIdentity(
                             id: "1",
-                            uri: "bitwarden.com",
+                            uri: "jamitd.co.uk",
                             username: "user@bitwarden.com",
                         ),
                     ),
@@ -1194,7 +1194,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                         OneTimeCodeCredentialIdentity(
                             label: "MyCipher",
                             recordIdentifier: "1",
-                            serviceIdentifier: "bitwarden.com",
+                            serviceIdentifier: "jamitd.co.uk",
                         ),
                     ),
                 ]
@@ -1219,7 +1219,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 .password(
                     PasswordCredentialIdentity(
                         id: "1",
-                        uri: "bitwarden.com",
+                        uri: "jamitd.co.uk",
                         username: "user@bitwarden.com",
                     ),
                 ),
@@ -1227,7 +1227,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                     OneTimeCodeCredentialIdentity(
                         label: "MyCipher",
                         recordIdentifier: "1",
-                        serviceIdentifier: "bitwarden.com",
+                        serviceIdentifier: "jamitd.co.uk",
                     ),
                 ),
                 .passkey(
@@ -1268,7 +1268,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                     PasskeyCredentialIdentity(
                         credentialID: Data("credential-456".utf8),
                         recordIdentifier: "cipher-123",
-                        relyingPartyIdentifier: "bitwarden.com",
+                        relyingPartyIdentifier: "jamitd.co.uk",
                         userHandle: Data("user-id".utf8),
                         userName: "user@example.com",
                     ),
@@ -1356,7 +1356,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             ),
@@ -1366,7 +1366,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 .password(
                     PasswordCredentialIdentity(
                         id: "1",
-                        uri: "bitwarden.com",
+                        uri: "jamitd.co.uk",
                         username: "user@bitwarden.com",
                     ),
                 ),
@@ -1393,7 +1393,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             ),
@@ -1403,7 +1403,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 .password(
                     PasswordCredentialIdentity(
                         id: "1",
-                        uri: "bitwarden.com",
+                        uri: "jamitd.co.uk",
                         username: "user@bitwarden.com",
                     ),
                 ),
@@ -1433,7 +1433,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             ),
@@ -1443,7 +1443,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 .password(
                     PasswordCredentialIdentity(
                         id: "1",
-                        uri: "bitwarden.com",
+                        uri: "jamitd.co.uk",
                         username: "user@bitwarden.com",
                     ),
                 ),
@@ -1499,7 +1499,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             ),
@@ -1509,7 +1509,7 @@ class AutofillCredentialServiceTests: BitwardenTestCase { // swiftlint:disable:t
                 .password(
                     PasswordCredentialIdentity(
                         id: "1",
-                        uri: "bitwarden.com",
+                        uri: "jamitd.co.uk",
                         username: "user@bitwarden.com",
                     ),
                 ),

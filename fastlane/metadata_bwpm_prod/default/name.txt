@@ -1,1 +1,1 @@
-Bitwarden Password Manager
+JAM Vault Password Manager

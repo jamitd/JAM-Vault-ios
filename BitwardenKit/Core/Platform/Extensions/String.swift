@@ -90,10 +90,10 @@ public extension String {
         return host
     }
 
-    /// A Boolean value indicating whether the string represents the "bitwarden" scheme for custom
-    /// "bitwarden://" app URLs
+    /// A Boolean value indicating whether the string represents the "jamvault" scheme for custom
+    /// "jamvault://" app URLs
     var isBitwardenAppScheme: Bool {
-        self == "bitwarden"
+        self == "jamvault"
     }
 
     /// Returns `true` if the URL is valid.

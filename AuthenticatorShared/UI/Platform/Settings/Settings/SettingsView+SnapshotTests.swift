@@ -12,7 +12,8 @@ import XCTest
 class SettingsViewTests: BitwardenTestCase {
     // MARK: Properties
 
-    let copyrightText = "© Bitwarden Inc. 2015-2024" // Copyrights with snapshot tests shouldn't be dynamic
+    // Copyrights with snapshot tests shouldn't be dynamic
+    let copyrightText = "© JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015-2024"
     let version = "Version: 1.0.0 (1)"
 
     var processor: MockProcessor<SettingsState, SettingsAction, SettingsEffect>!

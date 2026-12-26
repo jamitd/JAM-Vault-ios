@@ -1,3 +1,3 @@
 # How to Contribute
 
-Our [Contributing Guidelines](https://contributing.bitwarden.com/contributing/) are located in our [Contributing Documentation](https://contributing.bitwarden.com/). The documentation also includes recommended tooling, code style tips, and lots of other great information to get you started.
+Please open pull requests against the `main` branch. The code follows the style and architecture of the upstream project, described in [`Docs/Architecture.md`](Docs/Architecture.md), [`Docs/Testing.md`](Docs/Testing.md) and the [upstream contributing documentation](https://contributing.bitwarden.com/).

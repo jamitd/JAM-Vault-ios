@@ -36,16 +36,16 @@ class URLTests: BitwardenTestCase {
     /// `sanitized` prepends a https scheme if the URL is missing a scheme.
     func test_sanitized_missingScheme() {
         XCTAssertEqual(
-            URL(string: "bitwarden.com")?.sanitized,
-            URL(string: "https://bitwarden.com"),
+            URL(string: "jamitd.co.uk")?.sanitized,
+            URL(string: "https://jamitd.co.uk"),
         )
         XCTAssertEqual(
             URL(string: "example.com")?.sanitized,
             URL(string: "https://example.com"),
         )
         XCTAssertEqual(
-            URL(string: "vault.bitwarden.com/#/vault")?.sanitized,
-            URL(string: "https://vault.bitwarden.com/#/vault"),
+            URL(string: "vault.jamitd.co.uk/#/vault")?.sanitized,
+            URL(string: "https://vault.jamitd.co.uk/#/vault"),
         )
         XCTAssertEqual(
             URL(string: "google.com/search?q=bitwarden")?.sanitized,
@@ -68,8 +68,8 @@ class URLTests: BitwardenTestCase {
     /// `sanitized` removes a trailing slash from the URL.
     func test_sanitized_trailingSlash() {
         XCTAssertEqual(
-            URL(string: "https://bitwarden.com/")?.sanitized,
-            URL(string: "https://bitwarden.com"),
+            URL(string: "https://jamitd.co.uk/")?.sanitized,
+            URL(string: "https://jamitd.co.uk"),
         )
         XCTAssertEqual(
             URL(string: "example.com/")?.sanitized,
@@ -80,16 +80,16 @@ class URLTests: BitwardenTestCase {
     /// `sanitized` returns the URL unchanged if it's valid and contains a scheme.
     func test_sanitized_validURL() {
         XCTAssertEqual(
-            URL(string: "https://bitwarden.com")?.sanitized,
-            URL(string: "https://bitwarden.com"),
+            URL(string: "https://jamitd.co.uk")?.sanitized,
+            URL(string: "https://jamitd.co.uk"),
         )
         XCTAssertEqual(
-            URL(string: "http://bitwarden.com")?.sanitized,
-            URL(string: "http://bitwarden.com"),
+            URL(string: "http://jamitd.co.uk")?.sanitized,
+            URL(string: "http://jamitd.co.uk"),
         )
         XCTAssertEqual(
-            URL(string: "https://vault.bitwarden.com/#/vault")?.sanitized,
-            URL(string: "https://vault.bitwarden.com/#/vault"),
+            URL(string: "https://vault.jamitd.co.uk/#/vault")?.sanitized,
+            URL(string: "https://vault.jamitd.co.uk/#/vault"),
         )
         XCTAssertEqual(
             URL(string: "https://google.com/search?q=bitwarden")?.sanitized,
@@ -99,13 +99,16 @@ class URLTests: BitwardenTestCase {
 
     /// `withoutScheme` returns a string of the URL with the scheme removed.
     func test_withoutScheme() {
-        XCTAssertEqual(URL(string: "https://bitwarden.com")?.withoutScheme, "bitwarden.com")
-        XCTAssertEqual(URL(string: "https://bitwarden.com/vault")?.withoutScheme, "bitwarden.com/vault")
+        XCTAssertEqual(URL(string: "https://jamitd.co.uk")?.withoutScheme, "jamitd.co.uk")
+        XCTAssertEqual(URL(string: "https://jamitd.co.uk/vault")?.withoutScheme, "jamitd.co.uk/vault")
         XCTAssertEqual(
-            URL(string: "https://bitwarden.com/vault?q=https://bitwarden.com")?.withoutScheme,
-            "bitwarden.com/vault?q=https://bitwarden.com",
+            URL(string: "https://jamitd.co.uk/vault?q=https://jamitd.co.uk")?.withoutScheme,
+            "jamitd.co.uk/vault?q=https://jamitd.co.uk",
         )
-        XCTAssertEqual(URL(string: "https://send.bitwarden.com/39ngaol3")?.withoutScheme, "send.bitwarden.com/39ngaol3")
-        XCTAssertEqual(URL(string: "send.bitwarden.com/39ngaol3")?.withoutScheme, "send.bitwarden.com/39ngaol3")
+        XCTAssertEqual(URL(string: "https://vault.jamitd.co.uk/#/send/39ngaol3")?.withoutScheme, "vault.jamitd.co.uk/#/send/39ngaol3")
+        XCTAssertEqual(
+            URL(string: "vault.jamitd.co.uk/#/send/39ngaol3")?.withoutScheme,
+            "vault.jamitd.co.uk/#/send/39ngaol3",
+        )
     }
 }

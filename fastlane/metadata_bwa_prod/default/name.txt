@@ -1,1 +1,1 @@
-Bitwarden Authenticator
+JAM Vault Authenticator

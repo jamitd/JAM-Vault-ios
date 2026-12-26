@@ -53,7 +53,7 @@ class SyncWithBrowserProcessorTests: BitwardenTestCase {
     /// the acquired cookies.
     @MainActor
     func test_perform_launchBrowserTapped_success() async throws {
-        let callbackURL = URL(string: "bitwarden://sso-cookie-vendor?cookie1=value1")!
+        let callbackURL = URL(string: "jamvault://sso-cookie-vendor?cookie1=value1")!
         delegate.performWebAuthSessionResult = callbackURL
 
         await subject.perform(.launchBrowserTapped)

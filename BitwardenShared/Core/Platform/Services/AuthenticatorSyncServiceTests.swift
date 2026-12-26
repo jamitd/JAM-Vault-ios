@@ -424,7 +424,7 @@ final class AuthenticatorSyncServiceTests: BitwardenTestCase { // swiftlint:disa
         }
 
         let item = try XCTUnwrap(authBridgeItemService.storedItems["1"]?.first)
-        XCTAssertEqual(item.accountDomain, "vault.bitwarden.com")
+        XCTAssertEqual(item.accountDomain, "vault.jamitd.co.uk")
         XCTAssertEqual(item.accountEmail, "user@bitwarden.com")
         XCTAssertEqual(item.favorite, false)
         XCTAssertNotNil(item.id)
@@ -455,7 +455,7 @@ final class AuthenticatorSyncServiceTests: BitwardenTestCase { // swiftlint:disa
         }
 
         let item = try XCTUnwrap(authBridgeItemService.storedItems["1"]?.first)
-        XCTAssertEqual(item.accountDomain, "vault.bitwarden.com")
+        XCTAssertEqual(item.accountDomain, "vault.jamitd.co.uk")
         XCTAssertEqual(item.accountEmail, "user@bitwarden.com")
         XCTAssertEqual(item.favorite, false)
         XCTAssertEqual(item.id, "1234")
@@ -770,7 +770,7 @@ final class AuthenticatorSyncServiceTests: BitwardenTestCase { // swiftlint:disa
         try await waitForAsync { self.authBridgeItemService.storedItems["1"]?.first != nil }
 
         let item = try XCTUnwrap(authBridgeItemService.storedItems["1"]?.first)
-        XCTAssertEqual(item.accountDomain, "vault.bitwarden.com")
+        XCTAssertEqual(item.accountDomain, "vault.jamitd.co.uk")
         XCTAssertEqual(item.accountEmail, "user@bitwarden.com")
         XCTAssertEqual(item.favorite, false)
         XCTAssertEqual(item.id, "1234")
@@ -836,7 +836,7 @@ final class AuthenticatorSyncServiceTests: BitwardenTestCase { // swiftlint:disa
         }
 
         let item = try XCTUnwrap(authBridgeItemService.storedItems["1"]?.first)
-        XCTAssertEqual(item.accountDomain, "vault.bitwarden.com")
+        XCTAssertEqual(item.accountDomain, "vault.jamitd.co.uk")
         XCTAssertEqual(item.accountEmail, "user@bitwarden.com")
         XCTAssertEqual(item.favorite, false)
         XCTAssertEqual(item.id, "1234")
@@ -878,7 +878,7 @@ final class AuthenticatorSyncServiceTests: BitwardenTestCase { // swiftlint:disa
         }
 
         let item = try XCTUnwrap(authBridgeItemService.storedItems["1"]?.first)
-        XCTAssertEqual(item.accountDomain, "vault.bitwarden.com")
+        XCTAssertEqual(item.accountDomain, "vault.jamitd.co.uk")
         XCTAssertEqual(item.accountEmail, "user@bitwarden.com")
         XCTAssertEqual(item.favorite, false)
         XCTAssertEqual(item.id, "1234")
@@ -951,7 +951,7 @@ final class AuthenticatorSyncServiceTests: BitwardenTestCase { // swiftlint:disa
         }
 
         let item = try XCTUnwrap(authBridgeItemService.storedItems["1"]?.first)
-        XCTAssertEqual(item.accountDomain, "vault.bitwarden.com")
+        XCTAssertEqual(item.accountDomain, "vault.jamitd.co.uk")
         XCTAssertEqual(item.accountEmail, "user@bitwarden.com")
         XCTAssertEqual(item.favorite, false)
         XCTAssertEqual(item.id, "1234")

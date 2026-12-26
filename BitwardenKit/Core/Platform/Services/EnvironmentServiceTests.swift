@@ -48,26 +48,26 @@ struct EnvironmentServiceTests { // swiftlint:disable:this type_body_length
     /// `apiURL` and other URL properties return US default values before URLs are loaded.
     @Test
     func defaultUrls() {
-        #expect(subject.apiURL == URL(string: "https://api.bitwarden.com"))
-        #expect(subject.baseURL == URL(string: "https://vault.bitwarden.com"))
-        #expect(subject.changeEmailURL == URL(string: "https://vault.bitwarden.com/#/settings/account"))
-        #expect(subject.eventsURL == URL(string: "https://events.bitwarden.com"))
-        #expect(subject.iconsURL == URL(string: "https://icons.bitwarden.net"))
-        #expect(subject.identityURL == URL(string: "https://identity.bitwarden.com"))
-        #expect(subject.importItemsURL == URL(string: "https://vault.bitwarden.com/#/tools/import"))
+        #expect(subject.apiURL == URL(string: "https://vault.jamitd.co.uk/api"))
+        #expect(subject.baseURL == URL(string: "https://vault.jamitd.co.uk"))
+        #expect(subject.changeEmailURL == URL(string: "https://vault.jamitd.co.uk/#/settings/account"))
+        #expect(subject.eventsURL == URL(string: "https://vault.jamitd.co.uk/events"))
+        #expect(subject.iconsURL == URL(string: "https://vault.jamitd.co.uk/icons"))
+        #expect(subject.identityURL == URL(string: "https://vault.jamitd.co.uk/identity"))
+        #expect(subject.importItemsURL == URL(string: "https://vault.jamitd.co.uk/#/tools/import"))
         #expect(
             subject.proxyCookieRedirectConnectorURL
-                == URL(string: "https://vault.bitwarden.com/proxy-cookie-redirect-connector.html"),
+                == URL(string: "https://vault.jamitd.co.uk/proxy-cookie-redirect-connector.html"),
         )
-        #expect(subject.recoveryCodeURL == URL(string: "https://vault.bitwarden.com/#/recover-2fa"))
+        #expect(subject.recoveryCodeURL == URL(string: "https://vault.jamitd.co.uk/#/recover-2fa"))
         #expect(subject.region == .unitedStates)
-        #expect(subject.sendShareURL == URL(string: "https://send.bitwarden.com/#"))
-        #expect(subject.settingsURL == URL(string: "https://vault.bitwarden.com/#/settings"))
+        #expect(subject.sendShareURL == URL(string: "https://vault.jamitd.co.uk/#/send"))
+        #expect(subject.settingsURL == URL(string: "https://vault.jamitd.co.uk/#/settings"))
         #expect(
             subject.setUpTwoFactorURL
-                == URL(string: "https://vault.bitwarden.com/#/settings/security/two-factor"),
+                == URL(string: "https://vault.jamitd.co.uk/#/settings/security/two-factor"),
         )
-        #expect(subject.webVaultURL == URL(string: "https://vault.bitwarden.com"))
+        #expect(subject.webVaultURL == URL(string: "https://vault.jamitd.co.uk"))
     }
 
     /// `getPreAuthURLs()` returns the stored pre-auth URLs.
@@ -214,26 +214,26 @@ struct EnvironmentServiceTests { // swiftlint:disable:this type_body_length
 
         #expect(environmentStateService.getEnvironmentURLsCallsCount == 1)
         #expect(environmentStateService.getEnvironmentURLsReceivedUserId == nil)
-        #expect(subject.apiURL == URL(string: "https://api.bitwarden.com"))
-        #expect(subject.baseURL == URL(string: "https://vault.bitwarden.com"))
-        #expect(subject.changeEmailURL == URL(string: "https://vault.bitwarden.com/#/settings/account"))
-        #expect(subject.eventsURL == URL(string: "https://events.bitwarden.com"))
-        #expect(subject.iconsURL == URL(string: "https://icons.bitwarden.net"))
-        #expect(subject.identityURL == URL(string: "https://identity.bitwarden.com"))
-        #expect(subject.importItemsURL == URL(string: "https://vault.bitwarden.com/#/tools/import"))
+        #expect(subject.apiURL == URL(string: "https://vault.jamitd.co.uk/api"))
+        #expect(subject.baseURL == URL(string: "https://vault.jamitd.co.uk"))
+        #expect(subject.changeEmailURL == URL(string: "https://vault.jamitd.co.uk/#/settings/account"))
+        #expect(subject.eventsURL == URL(string: "https://vault.jamitd.co.uk/events"))
+        #expect(subject.iconsURL == URL(string: "https://vault.jamitd.co.uk/icons"))
+        #expect(subject.identityURL == URL(string: "https://vault.jamitd.co.uk/identity"))
+        #expect(subject.importItemsURL == URL(string: "https://vault.jamitd.co.uk/#/tools/import"))
         #expect(
             subject.proxyCookieRedirectConnectorURL
-                == URL(string: "https://vault.bitwarden.com/proxy-cookie-redirect-connector.html"),
+                == URL(string: "https://vault.jamitd.co.uk/proxy-cookie-redirect-connector.html"),
         )
-        #expect(subject.recoveryCodeURL == URL(string: "https://vault.bitwarden.com/#/recover-2fa"))
+        #expect(subject.recoveryCodeURL == URL(string: "https://vault.jamitd.co.uk/#/recover-2fa"))
         #expect(subject.region == .unitedStates)
-        #expect(subject.sendShareURL == URL(string: "https://send.bitwarden.com/#"))
-        #expect(subject.settingsURL == URL(string: "https://vault.bitwarden.com/#/settings"))
+        #expect(subject.sendShareURL == URL(string: "https://vault.jamitd.co.uk/#/send"))
+        #expect(subject.settingsURL == URL(string: "https://vault.jamitd.co.uk/#/settings"))
         #expect(
             subject.setUpTwoFactorURL
-                == URL(string: "https://vault.bitwarden.com/#/settings/security/two-factor"),
+                == URL(string: "https://vault.jamitd.co.uk/#/settings/security/two-factor"),
         )
-        #expect(subject.webVaultURL == URL(string: "https://vault.bitwarden.com"))
+        #expect(subject.webVaultURL == URL(string: "https://vault.jamitd.co.uk"))
 
         let urls = try EnvironmentURLData(base: #require(URL(string: "https://vault.example.com")))
         #expect(environmentStateService.setPreAuthEnvironmentURLsReceivedUrls == urls)
@@ -249,26 +249,26 @@ struct EnvironmentServiceTests { // swiftlint:disable:this type_body_length
 
         #expect(environmentStateService.getEnvironmentURLsCallsCount == 1)
         #expect(environmentStateService.getEnvironmentURLsReceivedUserId == nil)
-        #expect(subject.apiURL == URL(string: "https://api.bitwarden.com"))
-        #expect(subject.baseURL == URL(string: "https://vault.bitwarden.com"))
-        #expect(subject.changeEmailURL == URL(string: "https://vault.bitwarden.com/#/settings/account"))
-        #expect(subject.eventsURL == URL(string: "https://events.bitwarden.com"))
-        #expect(subject.iconsURL == URL(string: "https://icons.bitwarden.net"))
-        #expect(subject.identityURL == URL(string: "https://identity.bitwarden.com"))
-        #expect(subject.importItemsURL == URL(string: "https://vault.bitwarden.com/#/tools/import"))
+        #expect(subject.apiURL == URL(string: "https://vault.jamitd.co.uk/api"))
+        #expect(subject.baseURL == URL(string: "https://vault.jamitd.co.uk"))
+        #expect(subject.changeEmailURL == URL(string: "https://vault.jamitd.co.uk/#/settings/account"))
+        #expect(subject.eventsURL == URL(string: "https://vault.jamitd.co.uk/events"))
+        #expect(subject.iconsURL == URL(string: "https://vault.jamitd.co.uk/icons"))
+        #expect(subject.identityURL == URL(string: "https://vault.jamitd.co.uk/identity"))
+        #expect(subject.importItemsURL == URL(string: "https://vault.jamitd.co.uk/#/tools/import"))
         #expect(
             subject.proxyCookieRedirectConnectorURL
-                == URL(string: "https://vault.bitwarden.com/proxy-cookie-redirect-connector.html"),
+                == URL(string: "https://vault.jamitd.co.uk/proxy-cookie-redirect-connector.html"),
         )
-        #expect(subject.recoveryCodeURL == URL(string: "https://vault.bitwarden.com/#/recover-2fa"))
+        #expect(subject.recoveryCodeURL == URL(string: "https://vault.jamitd.co.uk/#/recover-2fa"))
         #expect(subject.region == .unitedStates)
-        #expect(subject.sendShareURL == URL(string: "https://send.bitwarden.com/#"))
-        #expect(subject.settingsURL == URL(string: "https://vault.bitwarden.com/#/settings"))
+        #expect(subject.sendShareURL == URL(string: "https://vault.jamitd.co.uk/#/send"))
+        #expect(subject.settingsURL == URL(string: "https://vault.jamitd.co.uk/#/settings"))
         #expect(
             subject.setUpTwoFactorURL
-                == URL(string: "https://vault.bitwarden.com/#/settings/security/two-factor"),
+                == URL(string: "https://vault.jamitd.co.uk/#/settings/security/two-factor"),
         )
-        #expect(subject.webVaultURL == URL(string: "https://vault.bitwarden.com"))
+        #expect(subject.webVaultURL == URL(string: "https://vault.jamitd.co.uk"))
         #expect(environmentStateService.setPreAuthEnvironmentURLsReceivedUrls == .defaultUS)
 
         #expect(errorReporter.region?.region == "US")

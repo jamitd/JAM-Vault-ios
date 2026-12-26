@@ -6,7 +6,7 @@ import XCTest
 final class IconImageHelperTests: BitwardenTestCase {
     // MARK: Parameters
 
-    let defaultURL = URL(string: "https://icons.bitwarden.net")!
+    let defaultURL = URL(string: "https://vault.jamitd.co.uk/icons")!
 
     // MARK: Tests
 
@@ -27,12 +27,12 @@ final class IconImageHelperTests: BitwardenTestCase {
     func test_getIconImage_nilURL() {
         let loginView = BitwardenSdk.LoginView.fixture(
             uris: [
-                .fixture(uri: "bitwarden.com", match: nil),
+                .fixture(uri: "jamitd.co.uk", match: nil),
             ],
         )
         let result = IconImageHelper.getIconImage(for: loginView, from: defaultURL)
         XCTAssertNotNil(result)
-        XCTAssertEqual(result?.absoluteString, "https://icons.bitwarden.net/bitwarden.com/icon.png")
+        XCTAssertEqual(result?.absoluteString, "https://vault.jamitd.co.uk/icons/jamitd.co.uk/icon.png")
     }
 
     func test_getIconImage_multiURI() {
@@ -41,11 +41,11 @@ final class IconImageHelperTests: BitwardenTestCase {
                 .fixture(uri: nil, match: nil),
                 .fixture(uri: "://peanuts", match: nil),
                 .fixture(uri: "://peanuts.yum", match: nil),
-                .fixture(uri: "bitwarden.com", match: nil),
+                .fixture(uri: "jamitd.co.uk", match: nil),
             ],
         )
         let result = IconImageHelper.getIconImage(for: loginView, from: defaultURL)
         XCTAssertNotNil(result)
-        XCTAssertEqual(result?.absoluteString, "https://icons.bitwarden.net/bitwarden.com/icon.png")
+        XCTAssertEqual(result?.absoluteString, "https://vault.jamitd.co.uk/icons/jamitd.co.uk/icon.png")
     }
 }

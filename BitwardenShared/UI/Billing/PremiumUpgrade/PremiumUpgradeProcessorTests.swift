@@ -214,7 +214,7 @@ struct PremiumUpgradeProcessorTests {
     @Test
     func perform_upgradeNowTapped_checkoutSucceeded() async throws {
         let checkoutURL = URL(string: "https://checkout.stripe.com/session")!
-        let callbackURL = URL(string: "bitwarden://premium-checkout-result?result=success")!
+        let callbackURL = URL(string: "jamvault://premium-checkout-result?result=success")!
         billingService.createCheckoutSessionReturnValue = checkoutURL
         billingService.premiumCheckoutStatusPublisherReturnValue = PassthroughSubject<PremiumCheckoutStatus, Never>()
             .eraseToAnyPublisher()
@@ -316,7 +316,7 @@ struct PremiumUpgradeProcessorTests {
         let statusSubject = PassthroughSubject<PremiumCheckoutStatus, Never>()
         billingService.premiumCheckoutStatusPublisherReturnValue = statusSubject.eraseToAnyPublisher()
         delegate.performCheckoutWebAuthSessionReturnValue = .success(
-            URL(string: "bitwarden://premium-checkout-result?result=success")!,
+            URL(string: "jamvault://premium-checkout-result?result=success")!,
         )
 
         await subject.perform(.upgradeNowTapped)
@@ -337,7 +337,7 @@ struct PremiumUpgradeProcessorTests {
         let statusSubject = PassthroughSubject<PremiumCheckoutStatus, Never>()
         billingService.premiumCheckoutStatusPublisherReturnValue = statusSubject.eraseToAnyPublisher()
         delegate.performCheckoutWebAuthSessionReturnValue = .success(
-            URL(string: "bitwarden://premium-checkout-result?result=success")!,
+            URL(string: "jamvault://premium-checkout-result?result=success")!,
         )
 
         await subject.perform(.upgradeNowTapped)

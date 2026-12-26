@@ -7,13 +7,14 @@ import BitwardenResources
 class RegionTypeTests: BitwardenTestCase {
     // MARK: Tests
 
-    /// `authCallbackHost` returns the apex host for Cloud regions and `nil` for self-hosted.
+    /// `authCallbackHost` returns the apex host for Bitwarden's cloud regions and `nil` for the JAM Vault
+    /// and self-hosted regions.
     func test_authCallbackHost() {
         XCTAssertEqual(RegionType.europe.authCallbackHost, "bitwarden.eu")
         XCTAssertEqual(RegionType.gov.authCallbackHost, "bitwarden-gov.com")
         XCTAssertEqual(RegionType.internal.authCallbackHost, "bitwarden.pw")
         XCTAssertNil(RegionType.selfHosted.authCallbackHost)
-        XCTAssertEqual(RegionType.unitedStates.authCallbackHost, "bitwarden.com")
+        XCTAssertNil(RegionType.unitedStates.authCallbackHost)
     }
 
     /// `getter:localizedName` returns the correct values.
@@ -31,7 +32,7 @@ class RegionTypeTests: BitwardenTestCase {
         XCTAssertEqual(RegionType.gov.baseURLDescription, "bitwarden-gov.com")
         XCTAssertEqual(RegionType.internal.baseURLDescription, Localizations.selfHosted)
         XCTAssertEqual(RegionType.selfHosted.baseURLDescription, Localizations.selfHosted)
-        XCTAssertEqual(RegionType.unitedStates.baseURLDescription, "bitwarden.com")
+        XCTAssertEqual(RegionType.unitedStates.baseURLDescription, "vault.jamitd.co.uk")
     }
 
     /// `getter:defaultURLs` returns the correct values.
@@ -40,20 +41,20 @@ class RegionTypeTests: BitwardenTestCase {
         XCTAssertEqual(RegionType.gov.defaultURLs?.api?.absoluteString, "https://api.bitwarden-gov.com")
         XCTAssertNil(RegionType.internal.defaultURLs)
         XCTAssertNil(RegionType.selfHosted.defaultURLs)
-        XCTAssertEqual(RegionType.unitedStates.defaultURLs?.api?.absoluteString, "https://api.bitwarden.com")
+        XCTAssertEqual(RegionType.unitedStates.defaultURLs?.api?.absoluteString, "https://vault.jamitd.co.uk/api")
     }
 
-    /// `getter:isUserSelectable` is true for the user-facing regions and false for internal.
+    /// `getter:isUserSelectable` is true for the JAM Vault and self-hosted regions only.
     func test_isUserSelectable() {
-        XCTAssertTrue(RegionType.europe.isUserSelectable)
-        XCTAssertTrue(RegionType.gov.isUserSelectable)
+        XCTAssertFalse(RegionType.europe.isUserSelectable)
+        XCTAssertFalse(RegionType.gov.isUserSelectable)
         XCTAssertFalse(RegionType.internal.isUserSelectable)
         XCTAssertTrue(RegionType.selfHosted.isUserSelectable)
         XCTAssertTrue(RegionType.unitedStates.isUserSelectable)
     }
 
-    /// `userSelectableCases` returns the user-facing regions in display order, excluding internal.
+    /// `userSelectableCases` returns the user-facing regions in display order.
     func test_userSelectableCases() {
-        XCTAssertEqual(RegionType.userSelectableCases, [.unitedStates, .europe, .gov, .selfHosted])
+        XCTAssertEqual(RegionType.userSelectableCases, [.unitedStates, .selfHosted])
     }
 }

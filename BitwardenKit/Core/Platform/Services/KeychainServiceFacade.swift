@@ -150,7 +150,7 @@ public enum KeychainNamespacing {
     /// - Parameters:
     ///   - appIDService: A service used to provide the per-install app ID.
     ///   - appSecAttrService: An identifier for the keychain service used by the application and extensions.
-    ///                        (e.g., "com.8bit.bitwarden").
+    ///                        (e.g., "uk.co.jamitd.jamvault").
     ///   - storageKeyPrefix: A prefix used for storage keys to namespace keychain items.
     ///
     case appScoped(appIDService: AppIDService, appSecAttrService: String, storageKeyPrefix: String)
@@ -169,7 +169,7 @@ public class DefaultKeychainServiceFacade: KeychainServiceFacade {
 
     /// An identifier for the keychain access group used by the application group and extensions.
     ///
-    /// Example: `LTZ2PFU5D6.com.8bit.bitwarden`
+    /// Example: `TEAMID.uk.co.jamitd.jamvault`
     ///
     let appSecAttrAccessGroup: String
 
@@ -188,7 +188,7 @@ public class DefaultKeychainServiceFacade: KeychainServiceFacade {
     ///
     /// - Parameters:
     ///   - appSecAttrAccessGroup: An identifier for the keychain access group used by the application
-    ///                            group and extensions (e.g., "LTZ2PFU5D6.com.8bit.bitwarden").
+    ///                            group and extensions (e.g., "TEAMID.uk.co.jamitd.jamvault").
     ///   - keychainService: The keychain service used by the repository.
     ///   - namespacing: Determines how keychain item keys are constructed.
     ///

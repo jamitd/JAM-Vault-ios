@@ -3,7 +3,7 @@
 "AddFolder" = "Добавяне на папка";
 "AnErrorHasOccurred" = "Възникна грешка.";
 "Back" = "Назад";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "Отказ";
 "Copy" = "Копиране";
 "CopyLicenseNumber" = "Копиране на номера на свидетелството";
@@ -302,7 +302,7 @@
 "AutofillTurnOn2" = "2. Натиснете „Пароли“";
 "AutofillTurnOn3" = "3. Отворете автоматичното попълване на пароли";
 "AutofillTurnOn4" = "4. Включете автоматичното дописване (AutoFill)";
-"AutofillTurnOn5" = "5. Изберете „Bitwarden“";
+"AutofillTurnOn5" = "5. Изберете „JAM Vault“";
 "PasswordAutofill" = "Автоматично попълване на пароли";
 "BitwardenAutofillAlert2" = "Най-лесният начин да добавяте нови записи в трезора си е с разширението за автоматично попълване на пароли на Битуорден. Може да научите повече относно това как да го ползвате в екрана с настройките.";
 "InvalidEmail" = "Грешен адрес на е-поща.";
@@ -644,9 +644,9 @@
 "ContinueWithoutSyncing" = "Продължаване без синхронизиране";
 "TwoStepLoginDescriptionLong" = "Подобрете защитата на регистрацията си, като настроите двустепенното удостоверяване в уеб приложението на Битуорден.";
 "YouCanImportDataToYourVaultOnX" = "Може да внесете данни в трезора си на %1$@.";
-"PrivacyPolicyDescriptionLong" = "Прегледайте нашата Политика за поверителност на bitwarden.com.";
+"PrivacyPolicyDescriptionLong" = "Прегледайте нашата Политика за поверителност на jamitd.co.uk.";
 "ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Разгледайте още от възможностите на регистрацията си в Битуорден в уеб приложението.";
-"LearnAboutOrganizationsDescriptionLong" = "Битуорден позволява да споделяте части от трезора си чрез използването на организация. Научете повече на сайта bitwarden.com.";
+"LearnAboutOrganizationsDescriptionLong" = "Битуорден позволява да споделяте части от трезора си чрез използването на организация. Научете повече на сайта jamitd.co.uk.";
 "RateAppDescriptionLong" = "Помогнете на другите да разберат дали Битуорден е подходящ за тях. Посетете магазина за приложения и дайте оценка още сега.";
 "CreatedX" = "Създадено: %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Правата Ви в организацията бяха променени, необходимо е да зададете главна парола.";
@@ -813,9 +813,9 @@
 "ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Управлявайте данните си за вписване, където и да се намирате, с инструментите на Битуорден налични в уеб и настолното приложение.";
 "ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Управлявайте абонаментния си план в приложението по уеб на Битоурден.";
 "DownloadTheBrowserExtension" = "Свалете добавката за браузър";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Посетете bitwarden.com/download, за да вградите Битуорден в любимия си браузър и да използвате възможностите му по-лесно.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Посетете jamitd.co.uk/download, за да вградите Битуорден в любимия си браузър и да използвате възможностите му по-лесно.";
 "UseTheWebApp" = "Използвайте приложението по уеб";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Впишете се в bitwarden.com, където можете лесно да управлявате регистрацията си и да променяте настройки";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Впишете се в vault.jamitd.co.uk, където можете лесно да управлявате регистрацията си и да променяте настройки";
 "AutofillPasswords" = "Автоматично попълване на пароли";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "Настройте автоматичното попълвана на всички свои устройства, за да се вписвате навсякъде с едно докосване.";
 "GotIt" = "Разбрано";

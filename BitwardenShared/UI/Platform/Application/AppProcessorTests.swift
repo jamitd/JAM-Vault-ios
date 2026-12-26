@@ -461,7 +461,7 @@ class AppProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_body
     @MainActor
     func test_init_handleAppLinks() {
         // swiftlint:disable:next line_length
-        let url = URL(string: "https://bitwarden.com/redirect-connector.html#finish-signup?email=example@email.com&token=verificationtoken&fromEmail=true")
+        let url = URL(string: "https://jamitd.co.uk/redirect-connector.html#finish-signup?email=example@email.com&token=verificationtoken&fromEmail=true")
         subject.handleAppLinks(incomingURL: url!)
 
         XCTAssertEqual(coordinator.routes.last, .auth(.completeRegistrationFromAppLink(
@@ -489,13 +489,13 @@ class AppProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_body
     @MainActor
     func test_init_handleAppLinks_invalidURL() {
         // swiftlint:disable:next line_length
-        let noPathUrl = URL(string: "https://bitwarden.com/redirect-connector.html#email=example@email.com&token=verificationtoken")
+        let noPathUrl = URL(string: "https://jamitd.co.uk/redirect-connector.html#email=example@email.com&token=verificationtoken")
         subject.handleAppLinks(incomingURL: noPathUrl!)
         XCTAssertEqual(errorReporter.errors.last as? AppProcessorError, .appLinksInvalidURL)
         XCTAssertEqual(errorReporter.errors.count, 1)
         errorReporter.errors.removeAll()
 
-        let noParamsUrl = URL(string: "https://bitwarden.com/redirect-connector.html#finish-signup/")
+        let noParamsUrl = URL(string: "https://jamitd.co.uk/redirect-connector.html#finish-signup/")
         subject.handleAppLinks(incomingURL: noParamsUrl!)
         XCTAssertEqual(errorReporter.errors.last as? AppProcessorError, .appLinksInvalidURL)
         XCTAssertEqual(errorReporter.errors.count, 1)
@@ -511,7 +511,7 @@ class AppProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_body
     @MainActor
     func test_init_handleAppLinks_invalidPath() {
         // swiftlint:disable:next line_length
-        let url = URL(string: "https://bitwarden.com/redirect-connector.html#not-valid?email=example@email.com&token=verificationtoken&fromEmail=true")
+        let url = URL(string: "https://jamitd.co.uk/redirect-connector.html#not-valid?email=example@email.com&token=verificationtoken&fromEmail=true")
         subject.handleAppLinks(incomingURL: url!)
         XCTAssertEqual(errorReporter.errors.last as? AppProcessorError, .appLinksInvalidPath)
     }
@@ -520,21 +520,21 @@ class AppProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_body
     @MainActor
     func test_init_handleAppLinks_invalidParametersForPath() {
         // swiftlint:disable:next line_length
-        var url = URL(string: "https://bitwarden.com/redirect-connector.html#finish-signup?token=verificationtoken&fromEmail=true")
+        var url = URL(string: "https://jamitd.co.uk/redirect-connector.html#finish-signup?token=verificationtoken&fromEmail=true")
         subject.handleAppLinks(incomingURL: url!)
         XCTAssertEqual(errorReporter.errors.last as? AppProcessorError, .appLinksInvalidParametersForPath)
         XCTAssertEqual(errorReporter.errors.count, 1)
         errorReporter.errors.removeAll()
 
         // swiftlint:disable:next line_length
-        url = URL(string: "https://bitwarden.com/redirect-connector.html#finish-signup?email=example@email.com&fromEmail=true")
+        url = URL(string: "https://jamitd.co.uk/redirect-connector.html#finish-signup?email=example@email.com&fromEmail=true")
         subject.handleAppLinks(incomingURL: url!)
         XCTAssertEqual(errorReporter.errors.last as? AppProcessorError, .appLinksInvalidParametersForPath)
         XCTAssertEqual(errorReporter.errors.count, 1)
         errorReporter.errors.removeAll()
 
         // swiftlint:disable:next line_length
-        url = URL(string: "https://bitwarden.com/redirect-connector.html#finish-signup?email=example@email.com&token=verificationtoken")
+        url = URL(string: "https://jamitd.co.uk/redirect-connector.html#finish-signup?email=example@email.com&token=verificationtoken")
         subject.handleAppLinks(incomingURL: url!)
         XCTAssertEqual(errorReporter.errors.last as? AppProcessorError, .appLinksInvalidParametersForPath)
         XCTAssertEqual(errorReporter.errors.count, 1)
@@ -834,7 +834,7 @@ class AppProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_body
         XCTAssertEqual(coordinator.routes, [])
     }
 
-    /// `openUrl(_:)` handles receiving a bitwarden link with nothing but the scheme (i.e. `bitwarden://`) and
+    /// `openUrl(_:)` handles receiving a bitwarden link with nothing but the scheme (i.e. `jamvault://`) and
     /// silently returns with a no-op.
     @MainActor
     func test_openUrl_bitwardenSchemeOnly_failSilently() async throws {
@@ -907,7 +907,7 @@ class AppProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_body
     /// `openUrl(_:)` handles receiving an non OTP deep link and silently returns with a no-op.
     @MainActor
     func test_openUrl_nonOtpKey_failSilently() async throws {
-        try await subject.openUrl(XCTUnwrap(URL(string: "bitwarden://")))
+        try await subject.openUrl(XCTUnwrap(URL(string: "jamvault://")))
 
         XCTAssertEqual(coordinator.alertShown, [])
         XCTAssertEqual(coordinator.routes, [])

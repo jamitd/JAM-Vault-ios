@@ -306,7 +306,7 @@ class AuthCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this type_b
         XCTAssertEqual(mockSession.initUrl, .example)
         XCTAssertTrue(mockSession.startCalled)
 
-        mockSession.initCompletionHandler(URL(string: "bitwarden://?code=duo_code&state=duo_state"), nil)
+        mockSession.initCompletionHandler(URL(string: "jamvault://?code=duo_code&state=duo_state"), nil)
 
         XCTAssertEqual(delegate.didCompleteReceivedCode, "duo_code|duo_state")
     }
@@ -617,7 +617,7 @@ class AuthCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this type_b
         XCTAssertEqual(mockSession.initUrl, .example)
         XCTAssertTrue(mockSession.startCalled)
 
-        mockSession.initCompletionHandler(URL(string: "bitwarden://sso-callback?state=state&code=super_code"), nil)
+        mockSession.initCompletionHandler(URL(string: "jamvault://sso-callback?state=state&code=super_code"), nil)
 
         XCTAssertEqual(delegate.singleSignOnCompletedReceivedCode, "super_code")
     }

@@ -1,12 +1,10 @@
-New from Bitwarden, provider of the password manager trusted by millions, Bitwarden Authenticator generates verification codes for two-factor authentication, ensuring your identity is verified when you log into accounts. Using industry-standards, Bitwarden Authenticator supports any website or application that uses TOTP.
- 
+JAM Vault Authenticator, from JAM IT & Design, generates verification codes for two-factor authentication.
+
 ADD AN EXTRA LAYER OF PROTECTION
-Generate verification codes to ensure your identity is verified, keeping your sensitive data out of reach of imposters.
+Generate verification codes to confirm your identity when you log in to your accounts.
 
-UNIVERSAL COMPATIBILITY
-Bitwarden Authenticator uses industry standard methods for verification code generation, so it will work with any website or application that utilizes time-based one-time passwords.
+WORKS WITH YOUR ACCOUNTS
+JAM Vault Authenticator uses the industry standard for time-based one-time passwords (TOTP), so it works with any website or application that supports it.
 
-EASY TO USE
-A simple, intuitive design and straightforward interface makes it easy to start incorporating authentication into your digital life 
-
-Bitwarden empowers organizations to secure passwords, developer secrets, and passkeys. Visit Bitwarden.com to learn more about Bitwarden Password Manager, Bitwarden Secrets Manager and Bitwarden Passwordless.dev!
+OPEN SOURCE
+The app is open source, based on Bitwarden Authenticator, and licensed under the GNU General Public License v3.0. JAM Vault is not made, endorsed or supported by Bitwarden Inc.

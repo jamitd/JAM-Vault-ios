@@ -42,7 +42,7 @@ class ViewSendItemViewTests: BitwardenTestCase {
                 type: .file,
                 file: .fixture(fileName: "photo_123.jpg", sizeName: "3.25 MB"),
             ),
-            shareURL: URL(string: "send.bitwarden.com/39ngaol3"),
+            shareURL: URL(string: "vault.jamitd.co.uk/#/send/39ngaol3"),
         )
         assertSnapshots(
             of: subject.navStackWrapped,
@@ -59,7 +59,7 @@ class ViewSendItemViewTests: BitwardenTestCase {
                 notes: "Private notes for the send",
                 text: .fixture(text: "Some text to send"),
             ),
-            shareURL: URL(string: "send.bitwarden.com/39ngaol3"),
+            shareURL: URL(string: "vault.jamitd.co.uk/#/send/39ngaol3"),
         )
         assertSnapshots(
             of: subject.navStackWrapped,
@@ -78,7 +78,7 @@ class ViewSendItemViewTests: BitwardenTestCase {
                 text: .fixture(text: "Some text to send"),
                 maxAccessCount: 3,
             ),
-            shareURL: URL(string: "send.bitwarden.com/39ngaol3"),
+            shareURL: URL(string: "vault.jamitd.co.uk/#/send/39ngaol3"),
         )
         assertSnapshots(
             of: subject.navStackWrapped,
@@ -96,7 +96,7 @@ class ViewSendItemViewTests: BitwardenTestCase {
                 file: .fixture(fileName: "photo_123.jpg", sizeName: "3.25 MB"),
                 disabled: true,
             ),
-            shareURL: URL(string: "send.bitwarden.com/39ngaol3"),
+            shareURL: URL(string: "vault.jamitd.co.uk/#/send/39ngaol3"),
         )
         assertSnapshots(
             of: subject.navStackWrapped,
@@ -110,7 +110,7 @@ class ViewSendItemViewTests: BitwardenTestCase {
     func disabletest_snapshot_viewSend_disabledTextSend_typeRestricted() {
         var state = ViewSendItemState(
             sendView: .fixture(name: "My text send", text: .fixture(text: "Some text to send"), disabled: true),
-            shareURL: URL(string: "send.bitwarden.com/39ngaol3"),
+            shareURL: URL(string: "vault.jamitd.co.uk/#/send/39ngaol3"),
         )
         state.sendPolicyOptions = SendPolicyOptions(enforcedSendType: .file)
         processor.state = state
@@ -126,7 +126,7 @@ class ViewSendItemViewTests: BitwardenTestCase {
     func disabletest_snapshot_viewSend_disabledTextSend_makeACopy() {
         processor.state = ViewSendItemState(
             sendView: .fixture(name: "My text send", text: .fixture(text: "Some text to send"), disabled: true),
-            shareURL: URL(string: "send.bitwarden.com/39ngaol3"),
+            shareURL: URL(string: "vault.jamitd.co.uk/#/send/39ngaol3"),
         )
         assertSnapshots(
             of: subject.navStackWrapped,

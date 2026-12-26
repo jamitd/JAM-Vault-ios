@@ -55,7 +55,7 @@ class ImportLoginsViewTests: BitwardenTestCase {
     @MainActor
     func disabletest_snapshot_importLoginsStep2() {
         processor.state.page = .step2
-        processor.state.webVaultHost = "vault.bitwarden.com"
+        processor.state.webVaultHost = "vault.jamitd.co.uk"
         assertSnapshots(
             of: subject.navStackWrapped,
             as: [.defaultPortrait, .defaultPortraitDark, .tallPortraitAX5(heightMultiple: 2), .defaultLandscape],

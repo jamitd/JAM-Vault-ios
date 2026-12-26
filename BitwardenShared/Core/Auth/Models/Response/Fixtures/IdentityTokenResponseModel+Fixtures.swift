@@ -23,7 +23,7 @@ extension AuthMethodsData {
                 ],
                 challenge: "3Hu2GPMuYlbKqRQgdlu123",
                 errorMessage: "",
-                rpId: "vault.bitwarden.com",
+                rpId: "vault.jamitd.co.uk",
                 status: "ok",
                 timeout: 60000,
                 userVerification: "discouraged",

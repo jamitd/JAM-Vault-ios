@@ -1,8 +1,8 @@
 CODE_SIGN_STYLE = Automatic
-DEVELOPMENT_TEAM = LTZ2PFU5D6
-ORGANIZATION_IDENTIFIER = com.bitwarden
-BASE_BUNDLE_ID = $(ORGANIZATION_IDENTIFIER).authenticator
-SHARED_APP_GROUP_IDENTIFIER = group.${ORGANIZATION_IDENTIFIER}.bitwarden-authenticator
+DEVELOPMENT_TEAM =
+ORGANIZATION_IDENTIFIER = uk.co.jamitd
+BASE_BUNDLE_ID = $(ORGANIZATION_IDENTIFIER).jamvault.authenticator
+SHARED_APP_GROUP_IDENTIFIER = group.${ORGANIZATION_IDENTIFIER}.jamvault-authenticator
 APPICON_NAME = AppIcon
 
 // The above code signing settings can be overridden by adding a Local-bwa.xcconfig

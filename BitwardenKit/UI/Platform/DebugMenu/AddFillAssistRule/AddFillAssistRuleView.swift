@@ -21,7 +21,7 @@ struct AddFillAssistRuleView: View {
                     get: \.domain,
                     send: AddFillAssistRuleAction.domainChanged,
                 ),
-                footer: "The bare host to match, e.g. \"bitwarden.com\"",
+                footer: "The bare host to match, e.g. \"jamitd.co.uk\"",
                 accessibilityIdentifier: "AddFillAssistRuleDomainField",
             )
             .textFieldConfiguration(.url)

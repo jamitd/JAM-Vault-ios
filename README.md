@@ -1,35 +1,44 @@
 <p align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".github/images/ios-dark.png">
-        <source media="(prefers-color-scheme: light)" srcset=".github/images/ios-light.png">
-        <img alt="Bitwarden iOS apps screenshots." src=".github/images/ios-light.png">
+        <source media="(prefers-color-scheme: dark)" srcset=".github/images/logo-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".github/images/logo-light.png">
+        <img alt="JAM IT & Design" src=".github/images/logo-light.png" height="110">
     </picture>
-</p>
-<p align="center">
-    <a href="https://github.com/bitwarden/ios/actions/workflows/ci-bwpm.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/ios/actions/workflows/ci-bwpm.yml/badge.svg?branch=main" alt="GitHub Workflow iOS Password Manager build on main" /></a>
-    <a href="https://github.com/bitwarden/ios/actions/workflows/ci-bwa.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/ios/actions/workflows/ci-bwa.yml/badge.svg?branch=main" alt="GitHub Workflow iOS Authenticator build on main" /></a>
-    <a href="https://github.com/bitwarden/ios/actions/workflows/test.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/ios/actions/workflows/test.yml/badge.svg?branch=main" alt="GitHub Workflow iOS Password Manager Test on main" /></a>
-    <a href="https://github.com/bitwarden/ios/actions/workflows/test-bwa.yml?query=branch:main" target="_blank"><img src="https://github.com/bitwarden/ios/actions/workflows/test-bwa.yml/badge.svg?branch=main" alt="GitHub Workflow iOS Authenticator Test on main" /></a>
 </p>
 
 ---
 
-# Bitwarden iOS Password Manager & Authenticator Apps
+# JAM Vault iOS Password Manager & Authenticator Apps
 
-Please refer to the [iOS section](https://contributing.bitwarden.com/getting-started/mobile/ios/) of the [Contributing Documentation](https://contributing.bitwarden.com/) for build instructions, recommended tooling, code style tips, and lots of other great information to get you started.
+The iPhone, iPad and Apple Watch apps for JAM Vault, by [JAM IT & Design](https://jamitd.co.uk). By default the apps connect to `https://vault.jamitd.co.uk`. A different server can be chosen on the login screen under **Self-hosted**.
 
-## Related projects:
+- `Bitwarden` target: JAM Vault, the password manager.
+- `Authenticator` target: JAM Vault Authenticator, for two-factor codes. See [`README-bwa.md`](README-bwa.md).
 
-- [bitwarden/server](https://github.com/bitwarden/server): The core infrastructure backend (API, database, Docker, etc).
-- [bitwarden/clients](https://github.com/bitwarden/clients): Non-mobile Bitwarden Clients Applications.
-- [bitwarden/directory-connector](https://github.com/bitwarden/directory-connector): A tool for syncing a directory (AD, LDAP, Azure, G Suite, Okta) to an organization.
+Targets, modules and folders keep their original `Bitwarden` names so that changes from the upstream project can still be merged.
 
-# We're Hiring!
+## Building
 
-Interested in contributing in a big way? Consider joining our team! We're hiring for many positions. Please take a look at our [Careers page](https://bitwarden.com/careers/) to see what opportunities are [currently open](https://bitwarden.com/careers/#open-positions) as well as what it's like to work at Bitwarden.
+A Mac with the Xcode version in [`.xcode-version`](.xcode-version) is needed.
 
-# Contribute
+1. Set `DEVELOPMENT_TEAM` to your Apple Team ID in `Configs/Common-bwpm.xcconfig`, `Configs/Common-bwa.xcconfig` and `Configs/Common-bwth.xcconfig`.
+2. Run `Scripts/bootstrap.sh` to generate the Xcode projects.
+3. Open `Bitwarden.xcworkspace` and run the `Bitwarden` or `Authenticator` scheme.
 
-Code contributions are welcome! Please commit any pull requests against the `main` branch. Learn more about how to contribute by reading the [Contributing Guidelines](https://contributing.bitwarden.com/contributing/). Check out the [Contributing Documentation](https://contributing.bitwarden.com/) for how to get started with your first contribution.
+The upstream [iOS contributing documentation](https://contributing.bitwarden.com/getting-started/mobile/ios/) covers the tooling and code style in more detail.
 
-Security audits and feedback are welcome. Please open an issue or email us privately if the report is sensitive in nature. You can read our security policy in the [`SECURITY.md`](SECURITY.md) file.
+## Related projects
+
+- [jamitd/JAM-Vault-Server](https://github.com/jamitd/JAM-Vault-Server): the server (API, database and so on).
+- [jamitd/JAM-Vault-Clients](https://github.com/jamitd/JAM-Vault-Clients): the web vault, browser extension, desktop app and command line tool.
+- [jamitd/JAM-Vault-Android](https://github.com/jamitd/JAM-Vault-Android): the Android apps.
+
+## Licence and origin
+
+This is a modified version of [bitwarden/ios](https://github.com/bitwarden/ios), © Bitwarden Inc., changed by JAM IT & Design from December 2026 onwards. It is distributed under the GNU General Public License v3.0; see [`LICENSE.txt`](LICENSE.txt). There is no warranty.
+
+JAM Vault is not made, endorsed or supported by Bitwarden Inc. Bitwarden is a trademark of Bitwarden Inc.
+
+## Security
+
+Please read [`SECURITY.md`](SECURITY.md) before reporting a security problem.

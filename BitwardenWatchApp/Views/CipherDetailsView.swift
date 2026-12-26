@@ -76,7 +76,7 @@ struct CipherDetailsView: View {
                         CircularProgressView(
                             progress: cipherDetailsViewModel.progress,
                             strokeLineWidth: 3,
-                            strokeColor: Color.blue,
+                            strokeColor: Color.ui.primary,
                             endingStrokeColor: Color.red,
                         )
                         .frame(width: 40, height: 40)

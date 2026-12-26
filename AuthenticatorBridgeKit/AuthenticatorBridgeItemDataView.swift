@@ -6,7 +6,7 @@ import Foundation
 public struct AuthenticatorBridgeItemDataView: Codable, Equatable, Sendable {
     // MARK: Properties
 
-    /// The domain of the Bitwarden account that owns this item. (e.g. https://vault.bitwarden.com)
+    /// The domain of the Bitwarden account that owns this item. (e.g. https://vault.jamitd.co.uk)
     public let accountDomain: String?
 
     /// The email of the Bitwarden account that owns this item.

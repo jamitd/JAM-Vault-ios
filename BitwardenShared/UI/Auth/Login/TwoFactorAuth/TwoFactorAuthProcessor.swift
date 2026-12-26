@@ -483,7 +483,7 @@ extension TwoFactorAuthProcessor: WebAuthnFlowDelegate {
     ) throws -> URL {
         let encoder = JSONEncoder()
         encoder.outputFormatting = .sortedKeys // for consistency
-        let callbackUrlString = "bitwarden://webauthn-callback"
+        let callbackUrlString = "jamvault://webauthn-callback"
         let encodedCallback = callbackUrlString.urlEncoded()
         let connectorData = try WebAuthnConnectorData(
             btnReturnText: returnButtonText,

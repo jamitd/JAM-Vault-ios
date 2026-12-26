@@ -9,12 +9,12 @@ struct StringExtensionsTests {
     /// `fixURLIfNeeded()` returns the correct URL string for valid URLs, IP addresses, and broken URLs.
     @Test(arguments: zip(
         [
-            "https://bitwarden.com",
+            "https://jamitd.co.uk",
             "192.168.0.1:8080",
             "ht tp://broken.com",
         ],
         [
-            "https://bitwarden.com",
+            "https://jamitd.co.uk",
             "http://192.168.0.1:8080",
             "https://ht tp://broken.com",
         ],
@@ -33,7 +33,7 @@ struct StringExtensionsTests {
             "This is *important*.",
             "This is _important_.",
             "~~Old price~~ New price.",
-            "Visit [Bitwarden](https://bitwarden.com) now.",
+            "Visit [Bitwarden](https://jamitd.co.uk) now.",
             "**Bold text**",
             "No markdown here.",
         ],

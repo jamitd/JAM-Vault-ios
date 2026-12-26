@@ -31,14 +31,14 @@ export_options_file="Configs/export_options.plist"
 
 case $variant in
     Production)
-    ios_bundle_id='com.8bit.bitwarden'
-    shared_app_group_id='group.com.bitwarden.bitwarden-authenticator'
+    ios_bundle_id='uk.co.jamitd.jamvault'
+    shared_app_group_id='group.uk.co.jamitd.jamvault-authenticator'
     profile_prefix="Dist:"
     app_icon="AppIcon"
         ;;
     Beta)
-    ios_bundle_id='com.8bit.bitwarden.beta'
-    shared_app_group_id='group.com.bitwarden.bitwarden-authenticator.beta'
+    ios_bundle_id='uk.co.jamitd.jamvault.beta'
+    shared_app_group_id='group.uk.co.jamitd.jamvault-authenticator.beta'
     profile_prefix="Dist: Beta"
     app_icon="AppIcon-Beta"
         ;;
@@ -47,17 +47,17 @@ esac
 cat << EOF > ${local_xcconfig_file}
 CODE_SIGN_STYLE = Manual
 CODE_SIGN_IDENTITY = Apple Distribution
-DEVELOPMENT_TEAM = LTZ2PFU5D6
-ORGANIZATION_IDENTIFIER = com.8bit
+DEVELOPMENT_TEAM = ${DEVELOPMENT_TEAM:-}
+ORGANIZATION_IDENTIFIER = uk.co.jamitd
 BASE_BUNDLE_ID = ${ios_bundle_id}
 SHARED_APP_GROUP_IDENTIFIER = ${shared_app_group_id}
 APPICON_NAME = ${app_icon}
-PROVISIONING_PROFILE_SPECIFIER = ${profile_prefix} Bitwarden
+PROVISIONING_PROFILE_SPECIFIER = ${profile_prefix} JAM Vault
 PROVISIONING_PROFILE_SPECIFIER_ACTION_EXTENSION = ${profile_prefix} Extension
 PROVISIONING_PROFILE_SPECIFIER_AUTOFILL_EXTENSION = ${profile_prefix} Autofill
 PROVISIONING_PROFILE_SPECIFIER_SHARE_EXTENSION = ${profile_prefix} Share Extension
-PROVISIONING_PROFILE_SPECIFIER_WATCH_APP = ${profile_prefix} Bitwarden Watch App
-PROVISIONING_PROFILE_SPECIFIER_WATCH_WIDGET_EXTENSION = ${profile_prefix} Bitwarden Watch Widget Extension
+PROVISIONING_PROFILE_SPECIFIER_WATCH_APP = ${profile_prefix} JAM Vault Watch App
+PROVISIONING_PROFILE_SPECIFIER_WATCH_WIDGET_EXTENSION = ${profile_prefix} JAM Vault Watch Widget Extension
 SWIFT_ACTIVE_COMPILATION_CONDITIONS = \$(inherited) ${compiler_flags}
 EOF
 
@@ -71,7 +71,7 @@ cat << EOF > ${export_options_file}
     <key>provisioningProfiles</key>
     <dict>
         <key>${ios_bundle_id}</key>
-        <string>${profile_prefix} Bitwarden</string>
+        <string>${profile_prefix} JAM Vault</string>
         <key>${ios_bundle_id}.find-login-action-extension</key>
         <string>${profile_prefix} Extension</string>
         <key>${ios_bundle_id}.autofill</key>
@@ -79,9 +79,9 @@ cat << EOF > ${export_options_file}
         <key>${ios_bundle_id}.share-extension</key>
         <string>${profile_prefix} Share Extension</string>
         <key>${ios_bundle_id}.watchkitapp</key>
-        <string>${profile_prefix} Bitwarden Watch App</string>
+        <string>${profile_prefix} JAM Vault Watch App</string>
         <key>${ios_bundle_id}.watchkitapp.widget-extension</key>
-        <string>${profile_prefix} Bitwarden Watch Widget Extension</string>
+        <string>${profile_prefix} JAM Vault Watch Widget Extension</string>
     </dict>
     <key>manageAppVersionAndBuildNumber</key>
     <false/>

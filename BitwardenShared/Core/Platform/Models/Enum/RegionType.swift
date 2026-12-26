@@ -11,14 +11,16 @@ extension RegionType {
     }
 
     /// The region's apex domain, used as the host for the HTTPS auth-connector callback (Cloud
-    /// regions only), or `nil` for self-hosted (which uses the `bitwarden://` custom scheme).
+    /// regions only), or `nil` for the JAM Vault and self-hosted regions (which use the `jamvault://`
+    /// custom scheme).
     var authCallbackHost: String? {
         switch self {
         case .europe: "bitwarden.eu"
         case .gov: "bitwarden-gov.com"
         case .internal: "bitwarden.pw"
-        case .selfHosted: nil
-        case .unitedStates: "bitwarden.com"
+        // JAM Vault runs from a single server and doesn't publish the association files that an HTTPS
+        // callback needs, so its default region uses the custom scheme as well.
+        case .selfHosted, .unitedStates: nil
         }
     }
 
@@ -40,7 +42,7 @@ extension RegionType {
         case .gov: "bitwarden-gov.com"
         // `.internal` is not user facing, so it mirrors self-hosted's description.
         case .internal, .selfHosted: Localizations.selfHosted
-        case .unitedStates: "bitwarden.com"
+        case .unitedStates: Constants.defaultWebVaultHost
         }
     }
 
@@ -58,13 +60,13 @@ extension RegionType {
         }
     }
 
-    /// Whether the user can choose this region in the region picker. Internal/QA regions (e.g.
-    /// `.internal`) are excluded — they're detected automatically from the configured URL, never
-    /// offered as a selectable option.
+    /// Whether the user can choose this region in the region picker. JAM Vault offers its own server
+    /// and self-hosted servers only. The `.europe`, `.gov` and `.internal` regions belong to Bitwarden's
+    /// own cloud, so they are never offered as a selectable option.
     var isUserSelectable: Bool {
         switch self {
-        case .europe, .gov, .selfHosted, .unitedStates: true
-        case .internal: false
+        case .selfHosted, .unitedStates: true
+        case .europe, .gov, .internal: false
         }
     }
 }

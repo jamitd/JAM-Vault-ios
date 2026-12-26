@@ -32,13 +32,13 @@ class EnvironmentURLDataTests: XCTestCase {
         XCTAssertEqual(
             EnvironmentURLData.defaultUS,
             EnvironmentURLData(
-                api: URL(string: "https://api.bitwarden.com")!,
-                base: URL(string: "https://vault.bitwarden.com")!,
-                events: URL(string: "https://events.bitwarden.com")!,
-                icons: URL(string: "https://icons.bitwarden.net")!,
-                identity: URL(string: "https://identity.bitwarden.com")!,
-                notifications: URL(string: "https://notifications.bitwarden.com")!,
-                webVault: URL(string: "https://vault.bitwarden.com")!,
+                api: URL(string: "https://vault.jamitd.co.uk/api")!,
+                base: URL(string: "https://vault.jamitd.co.uk")!,
+                events: URL(string: "https://vault.jamitd.co.uk/events")!,
+                icons: URL(string: "https://vault.jamitd.co.uk/icons")!,
+                identity: URL(string: "https://vault.jamitd.co.uk/identity")!,
+                notifications: URL(string: "https://vault.jamitd.co.uk/notifications")!,
+                webVault: URL(string: "https://vault.jamitd.co.uk")!,
             ),
         )
     }
@@ -137,7 +137,7 @@ class EnvironmentURLDataTests: XCTestCase {
 
     /// `region` returns `.unitedStates` if base URL is the same as the default for US.
     func test_region_unitedStates() {
-        let subject = EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com")!)
+        let subject = EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk")!)
         XCTAssertTrue(subject.region == .unitedStates)
     }
 
@@ -162,7 +162,7 @@ class EnvironmentURLDataTests: XCTestCase {
     /// `sendShareURL` returns the send URL for the united states region.
     func test_sendShareURL_unitedStates() {
         let subject = EnvironmentURLData.defaultUS
-        XCTAssertEqual(subject.sendShareURL?.absoluteString, "https://send.bitwarden.com/#")
+        XCTAssertEqual(subject.sendShareURL?.absoluteString, "https://vault.jamitd.co.uk/#/send")
     }
 
     /// `sendShareURL` returns the send URL for the europe region.
@@ -266,10 +266,10 @@ class EnvironmentURLDataTests: XCTestCase {
     /// `webVaultHost` returns the host for the web vault URL.
     func test_webVaultHost_webVaultURL() {
         let subject = EnvironmentURLData(
-            base: URL(string: "https://vault.bitwarden.com"),
-            webVault: URL(string: "https://web.vault.bitwarden.com"),
+            base: URL(string: "https://vault.jamitd.co.uk"),
+            webVault: URL(string: "https://web.vault.jamitd.co.uk"),
         )
-        XCTAssertEqual(subject.webVaultHost, "web.vault.bitwarden.com")
+        XCTAssertEqual(subject.webVaultHost, "web.vault.jamitd.co.uk")
     }
 
     /// `webVaultHost` returns `nil` if no web vault or base URL is set.

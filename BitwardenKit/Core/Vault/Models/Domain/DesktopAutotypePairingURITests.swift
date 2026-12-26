@@ -86,7 +86,7 @@ struct DesktopAutotypePairingURITests {
     /// `init(uri:)` returns `nil` for URIs that aren't pairing URIs of a supported version.
     @Test(arguments: [
         "",
-        "https://bitwarden.com",
+        "https://jamitd.co.uk",
         "desktopapp://",
         "desktopapp://autotype",
         "desktopapp://autotype?",
@@ -189,7 +189,7 @@ struct DesktopAutotypePairingURITests {
     @Test(arguments: [
         nil,
         "",
-        "https://bitwarden.com",
+        "https://jamitd.co.uk",
         "iosapp://com.bitwarden",
         "DesktopApp://autotype",
         " desktopapp://autotype",

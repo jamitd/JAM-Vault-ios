@@ -6,7 +6,7 @@ import Foundation
 extension EnvironmentURLData {
     static func fixture(
         api: URL? = nil,
-        base: URL? = URL(string: "https://vault.bitwarden.com"),
+        base: URL? = URL(string: "https://vault.jamitd.co.uk"),
         events: URL? = nil,
         icons: URL? = nil,
         identity: URL? = nil,

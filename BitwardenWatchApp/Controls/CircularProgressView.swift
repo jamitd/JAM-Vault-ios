@@ -33,5 +33,5 @@ struct CircularProgressView: View {
 }
 
 #Preview {
-    CircularProgressView(progress: 0.5, strokeLineWidth: 5, strokeColor: Color.blue, endingStrokeColor: Color.red)
+    CircularProgressView(progress: 0.5, strokeLineWidth: 5, strokeColor: Color.ui.primary, endingStrokeColor: Color.red)
 }

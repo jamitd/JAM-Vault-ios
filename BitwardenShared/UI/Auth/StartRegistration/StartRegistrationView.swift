@@ -85,8 +85,7 @@ struct StartRegistrationView: View {
                 Image(decorative: Asset.Images.logo)
                     .resizable()
                     .scaledToFit()
-                    .foregroundColor(SharedAsset.Colors.iconSecondary.swiftUIColor)
-                    .frame(maxWidth: .infinity, maxHeight: 34)
+                    .frame(maxWidth: .infinity, maxHeight: 100)
                     .padding(.horizontal, 12)
 
                 Spacer(minLength: 24)

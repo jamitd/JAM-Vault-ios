@@ -1,8 +1,19 @@
 {
   "images" : [
     {
-      "filename" : "password_autofill_preview.pdf",
-      "idiom" : "universal"
+      "filename" : "password_autofill_preview.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "password_autofill_preview@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "password_autofill_preview@3x.png",
+      "idiom" : "universal",
+      "scale" : "3x"
     }
   ],
   "info" : {

@@ -333,7 +333,7 @@ class CipherAPIServiceTests: XCTestCase { // swiftlint:disable:this type_body_le
                             key: "2.jUls4EBVWgMO9BR9aU+0WA==|H",
                             size: "5725713",
                             sizeName: "5.46 MB",
-                            url: "https://cdn.bitwarden.net/attachments/071350c",
+                            url: "https://cdn.jamitd.co.uk/attachments/071350c",
                         ),
                     ],
                     bankAccount: nil,

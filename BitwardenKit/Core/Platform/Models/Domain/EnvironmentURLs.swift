@@ -142,20 +142,20 @@ public extension EnvironmentURLs {
             identityURL = base.appendingPathComponent("identity")
             webVaultURL = base
         } else {
-            apiURL = environmentURLData.api ?? URL(string: "https://api.bitwarden.com")!
-            baseURL = environmentURLData.base ?? URL(string: "https://vault.bitwarden.com")!
-            eventsURL = environmentURLData.events ?? URL(string: "https://events.bitwarden.com")!
-            iconsURL = environmentURLData.icons ?? URL(string: "https://icons.bitwarden.net")!
-            identityURL = environmentURLData.identity ?? URL(string: "https://identity.bitwarden.com")!
-            webVaultURL = environmentURLData.webVault ?? URL(string: "https://vault.bitwarden.com")!
+            apiURL = environmentURLData.api ?? URL(string: "https://vault.jamitd.co.uk/api")!
+            baseURL = environmentURLData.base ?? URL(string: "https://vault.jamitd.co.uk")!
+            eventsURL = environmentURLData.events ?? URL(string: "https://vault.jamitd.co.uk/events")!
+            iconsURL = environmentURLData.icons ?? URL(string: "https://vault.jamitd.co.uk/icons")!
+            identityURL = environmentURLData.identity ?? URL(string: "https://vault.jamitd.co.uk/identity")!
+            webVaultURL = environmentURLData.webVault ?? URL(string: "https://vault.jamitd.co.uk")!
         }
         fillAssistRulesURL = fillAssistRulesUrl
-            ?? URL(string: "https://fillassist.bitwarden.com")!
-        importItemsURL = environmentURLData.importItemsURL ?? URL(string: "https://vault.bitwarden.com/#/tools/import")!
+            ?? URL(string: "https://fillassist.jamitd.co.uk")!
+        importItemsURL = environmentURLData.importItemsURL ?? URL(string: "https://vault.jamitd.co.uk/#/tools/import")!
         recoveryCodeURL = environmentURLData.recoveryCodeURL ?? URL(
-            string: "https://vault.bitwarden.com/#/recover-2fa",
+            string: "https://vault.jamitd.co.uk/#/recover-2fa",
         )!
-        sendShareURL = environmentURLData.sendShareURL ?? URL(string: "https://send.bitwarden.com/#")!
+        sendShareURL = environmentURLData.sendShareURL ?? URL(string: "https://vault.jamitd.co.uk/#/send")!
         settingsURL = environmentURLData.settingsURL ?? webVaultURL
         changeEmailURL = environmentURLData.changeEmailURL ?? settingsURL
         manageSubscriptionURL = environmentURLData.manageSubscriptionURL ?? settingsURL

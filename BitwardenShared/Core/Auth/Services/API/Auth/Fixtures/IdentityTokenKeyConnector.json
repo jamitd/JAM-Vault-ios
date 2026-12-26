@@ -15,7 +15,7 @@
   "UserDecryptionOptions": {
     "HasMasterPassword": false,
     "KeyConnectorOption": {
-      "KeyConnectorUrl": "https://vault.bitwarden.com/key-connector"
+      "KeyConnectorUrl": "https://vault.jamitd.co.uk/key-connector"
     },
     "Object": "userDecryptionOptions"
   }

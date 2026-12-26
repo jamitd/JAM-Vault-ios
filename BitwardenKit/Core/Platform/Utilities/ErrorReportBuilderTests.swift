@@ -62,7 +62,7 @@ struct ErrorReportBuilderTests {
             Bitwarden Error
             🕒 Error Date: 2024-11-05T09:41:00Z
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             👤 User ID: 1
@@ -102,7 +102,7 @@ struct ErrorReportBuilderTests {
             Bitwarden Error
             🕒 Error Date: 2024-11-05T09:41:00Z
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             👤 User ID: n/a
@@ -141,7 +141,7 @@ struct ErrorReportBuilderTests {
             Bitwarden Error
             🕒 Error Date: 2024-11-05T09:41:00Z
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             👤 User ID: 1
