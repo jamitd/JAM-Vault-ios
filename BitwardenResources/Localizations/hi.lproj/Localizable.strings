@@ -3,7 +3,7 @@
 "AddFolder" = "फोल्डर बनाएं";
 "AnErrorHasOccurred" = "एक गड़बड़ हुई।";
 "Back" = "पीछे जाएं";
-"Bitwarden" = "बिटवार्डन";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "कैंसिल करें";
 "Copy" = "कॉपी करें";
 "CopyLicenseNumber" = "लाइसेंस संख्या कॉपी करें";
@@ -97,12 +97,12 @@
 "ReactivateAppExtension" = "ऐप एक्सटेंशन वापस ऑन करें";
 "ExtensionAlmostDone" = "खत्म होने ही वाला है!";
 "ExtensionEnable" = "ऐप एक्सटेंशन ऑन करें";
-"ExtensionInSafari" = "सफारी में, शेयर आइकन से बिटवार्डन को ढूंढें (हिंट: मेन्यू के सबसे निचले पट्टी पर राइट में जाएं)।";
+"ExtensionInSafari" = "सफारी में, शेयर आइकन से JAM Vault को ढूंढें (हिंट: मेन्यू के सबसे निचले पट्टी पर राइट में जाएं)।";
 "ExtensionInstantAccess" = "अपने पासवर्ड को तुरंत एक्सेस करें!";
 "ExtensionReady" = "आप लॉग इन करने के लिए तैयार हैं!";
 "ExtensionSetup" = "अब सफारी, क्रोम, और दूसरे सपोर्ट किए गए ऐप से सारे लॉगइन आसानी से एक्सेस किए जा सकते है।";
-"ExtensionSetup2" = "सफारी और क्रोम में, शेयर आइकन से बिटवार्डन को ढूंढें (हिंट: शेयर मेन्यू के सबसे निचले पट्टी पर राइट में जाएं)।";
-"ExtensionTapIcon" = "एक्सटेंशन खोलने के लिए मेन्यू में बिटवार्डन आइकन पर दबाएं।";
+"ExtensionSetup2" = "सफारी और क्रोम में, शेयर आइकन से JAM Vault को ढूंढें (हिंट: शेयर मेन्यू के सबसे निचले पट्टी पर राइट में जाएं)।";
+"ExtensionTapIcon" = "एक्सटेंशन खोलने के लिए मेन्यू में JAM Vault आइकन पर दबाएं।";
 "ExtensionTurnOn" = "Safari और अन्य ऐप्स में JAM Vault चालू करने के लिए, मेनू की निचली पंक्ति में “अधिक” आइकन पर टैप करें।";
 "Favorite" = "मनपसंद";
 "Fingerprint" = "फिंगरप्रिंट";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Optic ID से अनलॉक करें";
 "UnlockWithPIN" = "पिन कोड से खोलें";
 "VerificationCode" = "वेरिफिकेशन कोड";
-"WebVault" = "बिटवार्डन वेब तिजोरी";
+"WebVault" = "JAM Vault वेब तिजोरी";
 "Items" = "आइटम";
 "ExtensionActivated" = "एक्सटेंशन चल रहा!";
 "ItemsForUri" = "%1$@ के लिए आइटम";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "एनवायरनमेंट यूआरएल सेव कर दिए गए है।";
 "IdentityUrl" = "आईडी सर्वर यूआरएल";
 "SelfHostedEnvironment" = "खुद होस्ट किया गया एनवायरनमेंट";
-"SelfHostedEnvironmentFooter" = "खुद होस्ट किए गए बिटवार्डन का बेस यूआरएल लिखें।";
+"SelfHostedEnvironmentFooter" = "खुद होस्ट किए गए JAM Vault का बेस यूआरएल लिखें।";
 "ServerUrl" = "सर्वर यूआरएल";
 "WebVaultUrl" = "वेब तिजोरी सर्वर यूआरएल";
 "CustomFields" = "कस्टम फील्ड";
@@ -631,7 +631,7 @@
 "Vault" = "तिजोरी";
 "Appearance" = "दिखावट";
 "AccountSecurity" = "खाता सुरक्षा";
-"BitwardenHelpCenter" = "बिटवार्डन हेल्प सेंटर";
+"BitwardenHelpCenter" = "JAM Vault हेल्प सेंटर";
 "SyncNow" = "अभी सिंक करें";
 "UnlockOptions" = "खोलने के तरीके";
 "SessionTimeout" = "सत्र टाइमआउट";
@@ -642,7 +642,7 @@
 "ContinueToPrivacyPolicy" = "गोपनीयता नीति पर जारी रखें?";
 "ContinueToAppStore" = "ऐप स्टोर पर जारी रखें?";
 "ContinueWithoutSyncing" = "सिंक किए बिना जारी रखें";
-"TwoStepLoginDescriptionLong" = "बिटवार्डन वेब ऐप में टू-स्टेप लॉगइन सेट करके अपने अकाउंट को ज़्यादा सेक्योर बनाएं।";
+"TwoStepLoginDescriptionLong" = "JAM Vault वेब ऐप में टू-स्टेप लॉगइन सेट करके अपने अकाउंट को ज़्यादा सेक्योर बनाएं।";
 "YouCanImportDataToYourVaultOnX" = "%1$@ पर अपने तिजोरी में आसानी से डाटा इंपोर्ट करें।";
 "PrivacyPolicyDescriptionLong" = "jamitd.co.uk पर हमारी गोपनीयता नीति देखें।";
 "ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "वेब ऐप पर अपने JAM Vault खाते की अधिक सुविधाओं का अन्वेषण करें।";
@@ -679,7 +679,7 @@
 "EmailVerified" = "ईमेल सत्यापित";
 "AccountSuccessfullyCreated" = "खाता सफलतापूर्वक बन गया!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "जारी रखने पर, आप **[सेवा की शर्तें](%1$@)** और **[गोपनीयता नीति](%2$@)** से सहमत होते हैं";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "अपने इनबॉक्स में JAM Vault से सलाह, घोषणाएँ और शोध के अवसर प्राप्त करें। किसी भी समय **[सदस्यता समाप्त करें](%1$@)**।";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "अपने इनबॉक्स में JAM IT & Design से सलाह, घोषणाएँ और शोध के अवसर प्राप्त करें। किसी भी समय **[सदस्यता समाप्त करें](%1$@)**।";
 "UserVerificationForPasskey" = "पासकी के लिए उपयोगकर्ता सत्यापन";
 "ExploreTheGenerator" = "जनरेटर का अन्वेषण करें";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "एक निर्देशित यात्रा के साथ सुरक्षित लॉगिन क्रेडेंशियल उत्पन्न करने के बारे में अधिक जानें।";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "स्थानीय रूप से लॉग एकत्र करने और निरीक्षण करने के लिए अस्थायी लॉगिंग सक्षम करें। सक्षम होने पर, एप्लिकेशन स्थितियों और नेटवर्क कॉल को लॉग किया जा सकता है—कभी भी संवेदनशील वॉल्ट जानकारी नहीं।";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "शुरू करने के लिए, लॉगिंग अवधि निर्धारित करें। इस अवधि के बाद लॉगिंग स्वचालित रूप से बंद हो जाएगी, जिससे आपको किसी भी समस्या को पुन: उत्पन्न करते समय गतिविधि को कैप्चर करने का समय मिलेगा।";
 "LoggingDuration" = "लॉगिंग अवधि";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 दिनों के बाद लॉग स्वचालित रूप से हटा दिए जाएंगे। JAM Vault आपके लॉग डेटा तभी पहुँच सकता है जब आप इसे साझा करते हैं।";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 दिनों के बाद लॉग स्वचालित रूप से हटा दिए जाएंगे। JAM IT & Design आपके लॉग डेटा तभी पहुँच सकता है जब आप इसे साझा करते हैं।";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "क्या लॉग किया जाता है और क्या नहीं, इसके विवरण के लिए, **[JAM Vault सहायता केंद्र](%1$@)** पर जाएँ।";
 "ShowMore" = "अधिक दिखाएँ";
 "ShowLess" = "कम दिखाएँ";

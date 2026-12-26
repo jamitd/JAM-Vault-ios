@@ -679,7 +679,7 @@
 "EmailVerified" = "E-mailadres geverifieerd";
 "AccountSuccessfullyCreated" = "Account succesvol aangemaakt!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Door verder te gaan, gaat je akkoord met de **[Algemene voorwaarden](%1$@)** en het **[Privacybeleid](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Ontvang advies, aankondigingen en onderzoeksmogelijkheden van JAM Vault in je inbox. Je kunt je op ieder moment **[uitschrijven](%1$@)**.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Ontvang advies, aankondigingen en onderzoeksmogelijkheden van JAM IT & Design in je inbox. Je kunt je op ieder moment **[uitschrijven](%1$@)**.";
 "UserVerificationForPasskey" = "Gebruikersverificatie voor passkey";
 "ExploreTheGenerator" = "Ontdek de generator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Lees meer over het genereren van veilige logingegevens met een begeleide tour.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Ttijdelijke logging inschakelen voor het lokaal verzamelen en inspecteren van logs. Wanneer ingeschakeld, kunnen applicatie-staten en netwerkverzoeken worden gelogd—nooit gevoelige kluisinformatie.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Stel een loginduur in om te beginnen. Loggen zal automatisch uitschakelen na deze periode, waardoor je tijd hebt voor het opnemen van acties tijdens het reproduceren van problemen.";
 "LoggingDuration" = "Duur van het loggen";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "We verwijderen logs automatisch na 30 dagen. JAM Vault heeft alleen toegang tot je loggegevens als je deze deelt.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "We verwijderen logs automatisch na 30 dagen. JAM IT & Design heeft alleen toegang tot je loggegevens als je deze deelt.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Wil je meer weten over wat wel en niet wordt gelogd, bezoek dan het **[JAM Vault helpcentrum](%1$@)**.";
 "ShowMore" = "Meer weergeven";
 "ShowLess" = "Minder weergeven";

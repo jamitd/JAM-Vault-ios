@@ -679,7 +679,7 @@
 "EmailVerified" = "E-post verifierad";
 "AccountSuccessfullyCreated" = "Ditt konto har skapats!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Genom att fortsätta godkänner du **[Användarvillkoren](%1$@)** och **[Integritetspolicy](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, tillkännagivanden och forskningsmöjligheter från JAM Vault i din inkorg. **[Avsluta prenumerationen](%1$@)** när som helst.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, tillkännagivanden och forskningsmöjligheter från JAM IT & Design i din inkorg. **[Avsluta prenumerationen](%1$@)** när som helst.";
 "UserVerificationForPasskey" = "Användarverifiering för inloggningsnyckel";
 "ExploreTheGenerator" = "Utforska generatorn";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Läs mer om att generera säkra inloggningsuppgifter med en guidad tur.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktivera tillfällig loggning för att samla in och inspektera loggar lokalt. När det är aktiverat kan programstatus och nätverksanrop loggas - aldrig känslig valvinformation.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "För att komma igång ställer du in en loggningsperiod. Loggningen stängs av automatiskt efter denna period, vilket ger dig tid att registrera aktivitet och samtidigt återskapa eventuella problem.";
 "LoggingDuration" = "Loggningens varaktighet";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Loggar raderas automatiskt efter 30 dagar. JAM Vault kan endast komma åt dina loggdata när du delar dem.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Loggar raderas automatiskt efter 30 dagar. JAM IT & Design kan endast komma åt dina loggdata när du delar dem.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "För mer information om vad som loggas och inte, besök **[JAM Vaults hjälpcenter](%1$@)**.";
 "ShowMore" = "Visa mer";
 "ShowLess" = "Visa mindre";

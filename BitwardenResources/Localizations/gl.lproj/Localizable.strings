@@ -679,7 +679,7 @@
 "EmailVerified" = "Correo electrónico verificado";
 "AccountSuccessfullyCreated" = "Conta creada con éxito!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Ó continuar, aceptas os **[Termos de Servizo](%1$@)** e a **[Política de Privacidade](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Recibe consellos, anuncios e oportunidades de investigación de JAM Vault no teu correo. **[Anula a subscrición](%1$@)** en calquera momento.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Recibe consellos, anuncios e oportunidades de investigación de JAM IT & Design no teu correo. **[Anula a subscrición](%1$@)** en calquera momento.";
 "UserVerificationForPasskey" = "Verificación de usuario para Clave de acceso";
 "ExploreTheGenerator" = "Explorar o xerador";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Aprender sobre a xeración de credenciais seguros cunha explicación acompañada.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Activa o rexistro temporal para recoller e inspeccionar rexistros localmente. Cando está activado, poden rexistrarse estados da aplicación e chamadas de rede, pero nunca información sensible do cofre.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Para comezar, establece unha duración de rexistro. O rexistro desactivarase automaticamente após este período, dándoche tempo para capturar actividade mentres reproduces calquera problema.";
 "LoggingDuration" = "Duración do rexistro";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Os rexistros eliminaranse automaticamente após 30 días. JAM Vault só pode acceder aos teus datos de rexistro cando os compartes.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Os rexistros eliminaranse automaticamente após 30 días. JAM IT & Design só pode acceder aos teus datos de rexistro cando os compartes.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Para obter detalles sobre o que se rexistra e o que non, visita o **[centro de axuda de JAM Vault](%1$@)**.";
 "ShowMore" = "Mostrar máis";
 "ShowLess" = "Mostrar menos";

@@ -679,7 +679,7 @@
 "EmailVerified" = "E-mail byl ověřen";
 "AccountSuccessfullyCreated" = "Účet byl úspěšně vytvořen!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Pokračováním souhlasíte s **[Podmínkami služby](%1$@)** a **[Zásadami ochrany osobních údajů](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Dostávejte do své e-mailové schránky rady, oznámení a příležitosti k výzkumu od společnosti JAM Vault. **[Odhlásit odběr](%1$@)** můžete kdykoli.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Dostávejte do své e-mailové schránky rady, oznámení a příležitosti k výzkumu od společnosti JAM IT & Design. **[Odhlásit odběr](%1$@)** můžete kdykoli.";
 "UserVerificationForPasskey" = "Ověření uživatele pro přístupový klíč";
 "ExploreTheGenerator" = "Prozkoumat generátor";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Další informace o generování bezpečných přihlašovacích údajů pomocí prohlídky s průvodcem.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Povolte dočasné logování, abyste mohli shromažďovat a kontrolovat logy lokálně. Po povolení mohou být logovány stavy aplikací a síťová volání, nikdy však citlivé informace z trezoru.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Chcete-li začít, nastavte dobu trvání logování. Logování se po tomto období automaticky vypne, což Vám poskytne čas pro zachycení aktivity při opakování problémů.";
 "LoggingDuration" = "Doba logování";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logy budou automaticky smazány po 30 dnech. JAM Vault má přístup k Vašim logům jen pokud je sdílíte.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logy budou automaticky smazány po 30 dnech. JAM IT & Design má přístup k Vašim logům jen pokud je sdílíte.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Pro podrobnosti o tom, co je a není logováno, navštivte **[centrum nápovědy JAM Vaultu](%1$@)**.";
 "ShowMore" = "Zobrazit více";
 "ShowLess" = "Zobrazit méně";

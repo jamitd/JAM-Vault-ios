@@ -679,7 +679,7 @@
 "EmailVerified" = "အီးမေးလ် အတည်ပြုပြီ";
 "AccountSuccessfullyCreated" = "အကောင့် အောင်မြင်စွာ ဖန်တီးပြီးပါပြီ!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "ဆက်လက်ခြင်းဖြင့်၊ သင်သည် **[ဝန်ဆောင်မှုသတ်မှတ်ချက်များ](%1$@)** နှင့် **[ကိုယ်ရေးမူဝါဒ](%2$@)** ကို သဘောတူပါသည်။";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "သင့်ဝင်စာပုံးတွင် JAM Vault မှ အကြံဉာဏ်များ၊ ကြေညာချက်များနှင့် သုတေသနအခွင့်အလမ်းများ ရယူပါ။ အချိန်မရွေး **[စာရင်းဖြုတ်ရန်](%1$@)**။";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "သင့်ဝင်စာပုံးတွင် JAM IT & Design မှ အကြံဉာဏ်များ၊ ကြေညာချက်များနှင့် သုတေသနအခွင့်အလမ်းများ ရယူပါ။ အချိန်မရွေး **[စာရင်းဖြုတ်ရန်](%1$@)**။";
 "UserVerificationForPasskey" = "Passkey အတွက် အသုံးပြုသူ အတည်ပြုခြင်း";
 "ExploreTheGenerator" = "ဂျင်နရေတာကို စူးစမ်းပါ";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "လမ်းညွှန်ခရီးစဉ်ဖြင့် လုံခြုံသော ဝင်ရောက်မှုအထောက်အထားများ ဖန်တီးခြင်းအကြောင်း ပိုမိုလေ့လာပါ။";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "မှတ်တမ်းများ စုဆောင်းရန်နှင့် ဒေသတွင်း စစ်ဆေးရန် ယာယီ မှတ်တမ်းပြုခြင်းကို ဖွင့်ပါ။ ဖွင့်ထားသောအခါ၊ အက်ပ် အခြေအနေများနှင့် ကွန်ရက်ခေါ်ဆိုမှုများကို မှတ်တမ်းပြုနိုင်သည်—အရေးကြီး ဗော်လ်တ်အချက်အလက်ကို ဘယ်တော့မှ မဟုတ်ပါ။";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "စတင်ရန်၊ မှတ်တမ်းပြုချိန် သတ်မှတ်ပါ။ ဤကာလပြီးနောက် မှတ်တမ်းပြုခြင်းကို အလိုအလျောက် ပိတ်မည်ဖြစ်ပြီး၊ ပြဿနာများကို ပြန်လည်ဖန်တီးနေစဉ် လုပ်ဆောင်ချက်ကို ဖမ်းယူရန် အချိန်ပေးမည်။";
 "LoggingDuration" = "မှတ်တမ်းပြုချိန်";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "မှတ်တမ်းများကို ရက် 30 ပြီးနောက် အလိုအလျောက် ဖျက်ပါမည်။ JAM Vault သည် သင့်မှတ်တမ်းဒေတာကို သင်မျှဝေမှသာ ဝင်ရောက်နိုင်သည်။";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "မှတ်တမ်းများကို ရက် 30 ပြီးနောက် အလိုအလျောက် ဖျက်ပါမည်။ JAM IT & Design သည် သင့်မှတ်တမ်းဒေတာကို သင်မျှဝေမှသာ ဝင်ရောက်နိုင်သည်။";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "မှတ်တမ်းပြုသည်နှင့် မပြုသည်အကြောင်း အသေးစိတ်အတွက် **[JAM Vault Help Center](%1$@)** သို့ သွားရောက်ပါ။";
 "ShowMore" = "ပိုပြပါ";
 "ShowLess" = "လျှော့ပြပါ";

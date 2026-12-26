@@ -679,7 +679,7 @@
 "EmailVerified" = "이메일 인증 완료";
 "AccountSuccessfullyCreated" = "계정이 생성되었습니다.";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "계속함으로써 귀하는 **[이용약관](%1$@)** and **[개인정보처리방침](%2$@)**에 동의한 것으로 간주됩니다.";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM Vault으로부터 새로운 소식과 연구 기회 등을 이메일로 받아보세요. 언제나 **[구독 취소](%1$@)**할 수 있습니다.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM IT & Design으로부터 새로운 소식과 연구 기회 등을 이메일로 받아보세요. 언제나 **[구독 취소](%1$@)**할 수 있습니다.";
 "UserVerificationForPasskey" = "패스키에 대한 사용자 확인";
 "ExploreTheGenerator" = "생성기 둘러보기";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "안전한 로그인 비밀번호를 생성하는 방법에 대해 알아보세요.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "임시 로깅을 활성화하여 로그를 로컬에서 수집하고 검사합니다. 활성화하면 애플리케이션 상태 및 네트워크 호출이 기록될 수 있으며, 민감한 보관함 정보는 절대 기록되지 않습니다.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "시작하려면 로깅 기간을 설정하세요. 이 기간이 지나면 로깅이 자동으로 꺼져 문제를 재현하는 동안 활동을 캡처할 시간을 제공합니다.";
 "LoggingDuration" = "로깅 기간";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "로그는 30일 후에 자동으로 삭제됩니다. JAM Vault은 사용자가 로그 데이터를 공유할 때만 액세스할 수 있습니다.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "로그는 30일 후에 자동으로 삭제됩니다. JAM IT & Design은 사용자가 로그 데이터를 공유할 때만 액세스할 수 있습니다.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "기록되는 항목과 기록되지 않는 항목에 대한 자세한 내용은 **[JAM Vault 도움말 센터](%1$@)**를 방문하세요.";
 "ShowMore" = "더 보기";
 "ShowLess" = "간략히 보기";

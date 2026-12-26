@@ -679,7 +679,7 @@
 "EmailVerified" = "電子郵件已驗證";
 "AccountSuccessfullyCreated" = "已成功建立帳號！";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "繼續前，您需同意 **[服務條款](%1$@)** 及 **[隱私權政策](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "獲得來自 JAM Vault 的公告、建議及研究資訊電子郵件。可以在任何時間 **[取消訂閱](%1$@)**。";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "獲得來自 JAM IT & Design 的公告、建議及研究資訊電子郵件。可以在任何時間 **[取消訂閱](%1$@)**。";
 "UserVerificationForPasskey" = "密碼金鑰的使用者驗證";
 "ExploreTheGenerator" = "探索密碼產生器";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "透過導覽了解如何產生安全的登入憑證。";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "啟用臨時記錄以在本機收集並檢視日誌。啟用後，應用程式狀態與網路請求可能會被記錄，但永遠不會包含保險庫中的敏感資訊。";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "開始前，請先設定記錄時間。記錄功能會在此期間結束後自動關閉，讓您能在重現問題時擷取相關活動。";
 "LoggingDuration" = "記錄時間";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "日誌會在 30 天後自動刪除。JAM Vault 只有在您分享時才能存取您的日誌資料。";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "日誌會在 30 天後自動刪除。JAM IT & Design 只有在您分享時才能存取您的日誌資料。";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "如需了解哪些內容會被記錄、哪些不會，請前往**[JAM Vault 說明中心](%1$@)**。";
 "ShowMore" = "顯示更多";
 "ShowLess" = "顯示較少";

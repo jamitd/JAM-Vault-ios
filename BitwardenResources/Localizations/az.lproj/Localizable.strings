@@ -679,7 +679,7 @@
 "EmailVerified" = "E-poçt doğrulandı";
 "AccountSuccessfullyCreated" = "Hesab uğurla yaradıldı!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Davam edərək, **[Xidmət Şərtləri](%1$@)** və **[Məxfilik Siyasəti](%2$@)** ilə razılaşırsınız";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Gələn qutunuzda JAM Vault-dən məsləhət, elan və araşdırma imkanları ilə bağlı məktublar alın. İstənilən vaxt **[abunəlikdən çıxa bilərsiniz](%1$@)**.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Gələn qutunuzda JAM IT & Design-dən məsləhət, elan və araşdırma imkanları ilə bağlı məktublar alın. İstənilən vaxt **[abunəlikdən çıxa bilərsiniz](%1$@)**.";
 "UserVerificationForPasskey" = "Keçid açarı üçün istifadəçi doğrulaması";
 "ExploreTheGenerator" = "Yaradıcını kəşf et";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Bələdçili tur ilə təhlükəsiz giriş kimlik məlumatlarının yaradılması barədə ətraflı öyrənin.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Qeydləri lokal olaraq yığmaq və yoxlamaq üçün müvəqqəti jurnala yazma prosesini fəallaşdırın. Fəal olduqda, tətbiq statusları və şəbəkə zəngləri jurnala yazıla bilər, ancaq həssas seyf məlumatları heç vaxt yazılmır.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Başlamaq üçün, jurnala yazma müddətini təyin edin. Jurnala yazma, bu müddətdən sonra avtomatik söndürüləcək, hər hansısa problemi yenidən yaradarkən fəaliyyəti yaxalamaq üçün sizə vaxt verəcək.";
 "LoggingDuration" = "Jurnala yazma müddəti";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Qeydlər 30 gün sonra avtomatik silinəcək. JAM Vault, jurnal verilərinizə yalnız siz paylaşdığınız zaman erişə bilər.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Qeydlər 30 gün sonra avtomatik silinəcək. JAM IT & Design, jurnal verilərinizə yalnız siz paylaşdığınız zaman erişə bilər.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Nəyin yazılıb-yazılmadığını barədə ayrıntılı məlumat üçün **[JAM Vault kömək mərkəzini](%1$@)** ziyarət edin.";
 "ShowMore" = "Daha çox göstər";
 "ShowLess" = "Daha az göstər";

@@ -679,7 +679,7 @@
 "EmailVerified" = "Correu electrònic verificat";
 "AccountSuccessfullyCreated" = "Compte creat correctament!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "En continuar, acceptes els **[Termes de servei](%1$@)** i la **[Política de privadesa](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Rep consells, anuncis i oportunitats de recerca de JAM Vault a la teva safata d'entrada. **[Donar-se de baixa](%1$@)** en qualsevol moment.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Rep consells, anuncis i oportunitats de recerca de JAM IT & Design a la teva safata d'entrada. **[Donar-se de baixa](%1$@)** en qualsevol moment.";
 "UserVerificationForPasskey" = "Verificació de l'usuari per a la clau de pas";
 "ExploreTheGenerator" = "Explora el generador";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Aprèn més sobre la generació de credencials d'inici de sessió segures amb una visita guiada.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Activa el registre temporal per recollir i inspeccionar els registres localment. Quan està activat, es poden registrar els estats de l'aplicació i les trucades de xarxa—mai informació sensible del cofre.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Per començar, estableix una durada de registre. El registre s'apagarà automàticament després d'aquest període, donant-te temps per capturar l'activitat mentre reprodueixes qualsevol problema.";
 "LoggingDuration" = "Durada del registre";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Els registres s'eliminaran automàticament després de 30 dies. JAM Vault només pot accedir a les teves dades de registre quan les comparteixes.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Els registres s'eliminaran automàticament després de 30 dies. JAM IT & Design només pot accedir a les teves dades de registre quan les comparteixes.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Per obtenir detalls sobre què es registra i què no, visita el **[Centre d'ajuda de JAM Vault](%1$@)**.";
 "ShowMore" = "Mostra'n més";
 "ShowLess" = "Mostra'n menys";

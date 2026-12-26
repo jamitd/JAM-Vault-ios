@@ -679,7 +679,7 @@
 "EmailVerified" = "ელფოსტა გადამოწმებულია";
 "AccountSuccessfullyCreated" = "ანგარიში წარმატებით შეიქმნა!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "გაგრძელებით, თქვენ ეთანხმებით **[მომსახურების პირობებს](%1$@)** და **[კონფიდენციალურობის პოლიტიკას](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "მიიღეთ რჩევები, განცხადებები და კვლევის შესაძლებლობები JAM Vault-ისგან თქვენს ელ. ფოსტაზე. **[გამოწერა](%1$@)** ნებისმიერ დროს შეგიძლიათ.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "მიიღეთ რჩევები, განცხადებები და კვლევის შესაძლებლობები JAM IT & Design-ისგან თქვენს ელ. ფოსტაზე. **[გამოწერა](%1$@)** ნებისმიერ დროს შეგიძლიათ.";
 "UserVerificationForPasskey" = "მომხმარებლის ვერიფიკაცია passkey-სთვის";
 "ExploreTheGenerator" = "გენერატორის დათვალიერება";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "გაიგეთ მეტი უსაფრთხო შესვლის მონაცემების გენერირების შესახებ ინტერაქტიული ტურით.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "ჩართეთ დროებითი ჟურნალირება ჟურნალების ადგილობრივად შესაგროვებლად და შესამოწმებლად. ჩართვისას, აპლიკაციის მდგომარეობები და ქსელური გამოძახებები შეიძლება ჩაიწეროს — არასოდეს მგრძნობიარე სეიფის ინფორმაცია.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "დასაწყებად, დააყენეთ ჟურნალირების ხანგრძლივობა. ჟურნალირება ავტომატურად გამოირთვება ამ პერიოდის შემდეგ, რაც მოგცემთ დროს აქტივობის ჩასაწერად ნებისმიერი პრობლემის რეპროდუცირებისას.";
 "LoggingDuration" = "ჟურნალირების ხანგრძლივობა";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ჟურნალები ავტომატურად წაიშლება 30 დღის შემდეგ. JAM Vault-ს შეუძლია წვდომა თქვენს ჟურნალის მონაცემებზე მხოლოდ მაშინ, როცა თქვენ გააზიარებთ მას.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ჟურნალები ავტომატურად წაიშლება 30 დღის შემდეგ. JAM IT & Design-ს შეუძლია წვდომა თქვენს ჟურნალის მონაცემებზე მხოლოდ მაშინ, როცა თქვენ გააზიარებთ მას.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "დეტალებისთვის, თუ რა ჩაიწერება და არ ჩაიწერება, ეწვიეთ **[JAM Vault-ის დახმარების ცენტრს](%1$@)**.";
 "ShowMore" = "მეტის ჩვენება";
 "ShowLess" = "ნაკლების ჩვენება";

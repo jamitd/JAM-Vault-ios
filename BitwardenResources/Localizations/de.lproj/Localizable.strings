@@ -679,7 +679,7 @@
 "EmailVerified" = "E-Mail-Adresse verifiziert";
 "AccountSuccessfullyCreated" = "Konto erfolgreich erstellt!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Indem du fortfährst, stimmst du den **[Nutzungsbedingungen](%1$@)** und **[Datenschutzrichtlinien](%2$@)** zu";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Erhalte Ratschläge, Ankündigungen und Marktforschungsumfragen von JAM Vault in deinem Posteingang. **[Abbestellen](%1$@)** jederzeit möglich.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Erhalte Ratschläge, Ankündigungen und Marktforschungsumfragen von JAM IT & Design in deinem Posteingang. **[Abbestellen](%1$@)** jederzeit möglich.";
 "UserVerificationForPasskey" = "Benutzer-Verifizierung für Passkey";
 "ExploreTheGenerator" = "Erkunde den Generator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Erfahren mehr über die Erstellung sicherer Zugangsdaten mit einer geführten Tour.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktiviere die temporäre Protokollierung, um Protokolle lokal zu sammeln und zu prüfen. Wenn diese Option aktiviert ist, können Anwendungszustände und Netzwerkaufrufe protokolliert werden, jedoch niemals sensible Tresor-Informationen.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Leg zunächst eine Dauer für die Protokollierung fest. Die Protokollierung schaltet sich automatisch nach diesem Zeitraum aus, so dass du Zeit hast, Aktivitäten zu erfassen und eventuelle Probleme zu reproduzieren.";
 "LoggingDuration" = "Dauer der Protokollierung";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Protokolle werden nach 30 Tagen automatisch gelöscht. JAM Vault kann nur auf deine Protokolldaten zugreifen, wenn du sie teilst.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Protokolle werden nach 30 Tagen automatisch gelöscht. JAM IT & Design kann nur auf deine Protokolldaten zugreifen, wenn du sie teilst.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Für Details über das, was protokolliert wird und was nicht, besuche das **[JAM Vault Hilfezentrum](%1$@)**.";
 "ShowMore" = "Mehr anzeigen";
 "ShowLess" = "Weniger anzeigen";

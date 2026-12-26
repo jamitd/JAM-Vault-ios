@@ -679,7 +679,7 @@
 "EmailVerified" = "E-posta doğrulandı";
 "AccountSuccessfullyCreated" = "Hesap başarıyla oluşturuldu!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Devam ederek, **[Hizmet Şartları](%1$@)** ve **[Gizlilik Politikası](%2$@)**'nı kabul etmiş olursunuz";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM Vault'dan gelen tavsiyeleri, duyuruları ve araştırma fırsatlarını e-posta kutunuza alın. İstediğiniz zaman aboneliği iptal etmek için **[Aboneliği iptal et](%1$@)**.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM IT & Design'dan gelen tavsiyeleri, duyuruları ve araştırma fırsatlarını e-posta kutunuza alın. İstediğiniz zaman aboneliği iptal etmek için **[Aboneliği iptal et](%1$@)**.";
 "UserVerificationForPasskey" = "Geçiş anahtarı için kullanıcı doğrulaması";
 "ExploreTheGenerator" = "Üreteci keşfedin";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Rehberli tur ile güvenli hesap kimlik bilgileri oluşturma hakkında daha fazla bilgi edinin.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Geçici günlüğü etkinleştirerek günlükleri yerel olarak toplayın ve inceleyin. Etkinleştirildiğinde, uygulama durumları ve ağ çağrıları günlüğe kaydedilebilir; hassas kasa bilgileri asla kaydedilmez.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Başlamak için, günlük kaydı süresini ayarlayın. Bu süre sonunda günlük kaydı otomatik olarak kapanır ve sorunları yeniden oluştururken etkinlikleri yakalamak için zaman kazanırsınız.";
 "LoggingDuration" = "Log kayıt süresi";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Günlükler 30 gün sonra otomatik olarak silinecektir. JAM Vault günlük verilerinize yalnızca siz paylaştığınızda erişebilir.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Günlükler 30 gün sonra otomatik olarak silinecektir. JAM IT & Design günlük verilerinize yalnızca siz paylaştığınızda erişebilir.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Nelerin günlüğe kaydedilip kaydedilmediğine ilişkin ayrıntılar için **[JAM Vault yardım merkezi](%1$@)** adresini ziyaret edin.";
 "ShowMore" = "Daha fazla göster";
 "ShowLess" = "Daha az göster";

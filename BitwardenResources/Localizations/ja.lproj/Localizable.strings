@@ -679,7 +679,7 @@
 "EmailVerified" = "メールアドレスを認証しました";
 "AccountSuccessfullyCreated" = "アカウントを作成しました！";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "続行すると **[サービス利用規約](%1$@)** と **[プライバシーポリシー](%2$@)** に同意したものとします";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM Vault からメールでアドバイスや告知、アンケートを受け取りましょう。**[配信停止](%1$@)** はいつでもできます。";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM IT & Design からメールでアドバイスや告知、アンケートを受け取りましょう。**[配信停止](%1$@)** はいつでもできます。";
 "UserVerificationForPasskey" = "パスキーのユーザー認証";
 "ExploreTheGenerator" = "生成機能について知る";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "セキュアなログイン資格情報を生成する方法を、ガイド付きツアーでより深く学習しましょう。";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "一時的なロギングを有効にして、ログをローカルに収集・検査します。有効にすると、アプリケーションの状態やネットワークコールがログに記録される場合がありますが、機密性の高いボールト情報が記録されることはありません。";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "開始するには、ロギング時間を設定します。この期間が経過するとロギングは自動的にオフになり、問題を再現しながらアクティビティをキャプチャする時間を確保できます。";
 "LoggingDuration" = "ロギング時間";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ログは30日後に自動的に削除されます。JAM Vaultがログデータにアクセスできるのは、あなたが共有した場合のみです。";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ログは30日後に自動的に削除されます。JAM IT & Designがログデータにアクセスできるのは、あなたが共有した場合のみです。";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "ログに記録される／されない情報の詳細は、**[JAM Vault help center](%1$@)** をご覧してください。";
 "ShowMore" = "さらに表示";
 "ShowLess" = "隠す";

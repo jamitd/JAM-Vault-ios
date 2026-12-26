@@ -679,7 +679,7 @@
 "EmailVerified" = "Электрондук почта текшерилди";
 "AccountSuccessfullyCreated" = "Аккаунт ийгиликтүү түзүлдү!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Улантуу менен, сиз **[Колдонуу шарттарына](%1$@)** жана **[Купуялык саясатына](%2$@)** макул болосуз";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Кирүү кутуңузга JAM Vaultден кеңештер, жарыялар жана изилдөө мүмкүнчүлүктөрүн алыңыз. Каалаган убакта **[Жазылуудан баш тартуу](%1$@)**.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Кирүү кутуңузга JAM IT & Designден кеңештер, жарыялар жана изилдөө мүмкүнчүлүктөрүн алыңыз. Каалаган убакта **[Жазылуудан баш тартуу](%1$@)**.";
 "UserVerificationForPasskey" = "Өтүү ачкычы үчүн колдонуучуну текшерүү";
 "ExploreTheGenerator" = "Генераторду изилдөө";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Жетекчилик тур менен коопсуз кирүү маалыматтарын түзүү жөнүндө көбүрөөк билүү.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Журналдарды жергиликтүү түрдө чогултуу жана текшерүү үчүн убактылуу журналдоону иштетиңиз. Иштетилгенде, колдонмонун абалдары жана тармактык чакыруулар журналга жазылышы мүмкүн—эч качан купчулдун купуя маалыматтары эмес.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Баштоо үчүн, журналдоо узактыгын коюңуз. Журналдоо бул мөөнөттөн кийин автоматтык түрдө өчөт, бул сизге кандайдыр бир көйгөйлөрдү кайталап жатканда иш-аракеттерди жазып алууга убакыт берет.";
 "LoggingDuration" = "Журналдоо узактыгы";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. JAM Vault сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. JAM IT & Design сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Эмне журналга жазылары жана жазылбасы тууралуу маалымат алуу үчүн **[JAM Vault жардам борборуна](%1$@)** кириңиз.";
 "ShowMore" = "Көбүрөөк көрсөтүү";
 "ShowLess" = "Азыраак көрсөтүү";

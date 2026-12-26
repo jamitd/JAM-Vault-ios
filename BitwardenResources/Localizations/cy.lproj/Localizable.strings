@@ -679,7 +679,7 @@
 "EmailVerified" = "E-bost wedi'i ddilysu";
 "AccountSuccessfullyCreated" = "Cyfrif wedi'i greu'n llwyddiannus!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Drwy barhau, rydych yn cytuno i'r **[Telerau Gwasanaeth](%1$@)** a'r **[Polisi Preifatrwydd](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Cewch gyngor, cyhoeddiadau, a chyfleoedd ymchwil gan JAM Vault yn eich mewnflwch. **[Dadgofrestru](%1$@)** unrhyw bryd.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Cewch gyngor, cyhoeddiadau, a chyfleoedd ymchwil gan JAM IT & Design yn eich mewnflwch. **[Dadgofrestru](%1$@)** unrhyw bryd.";
 "UserVerificationForPasskey" = "Dilysiad defnyddiwr ar gyfer passkey";
 "ExploreTheGenerator" = "Archwilio'r cynhyrchydd";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Dysgwch fwy am gynhyrchu tystlythyrau mewngofnodi diogel gyda thaith dywys.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Galluogi logio dros dro i gasglu ac archwilio logiau'n lleol. Pan fydd wedi'i alluogi, gellir logio cyflyrau cymhwysiad a galwadau rhwydwaith—byth gwybodaeth sensitif cwpwrdd.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "I ddechrau, gosodwch hyd logio. Bydd logio yn diffodd yn awtomatig ar ôl y cyfnod hwn, gan roi amser i chi ddal gweithgaredd wrth ailgynhyrchu unrhyw broblemau.";
 "LoggingDuration" = "Hyd logio";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Bydd logiau'n cael eu dileu'n awtomatig ar ôl 30 diwrnod. Dim ond pan fyddwch yn ei rannu y gall JAM Vault gael mynediad at eich data log.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Bydd logiau'n cael eu dileu'n awtomatig ar ôl 30 diwrnod. Dim ond pan fyddwch yn ei rannu y gall JAM IT & Design gael mynediad at eich data log.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Am fanylion am yr hyn sy'n cael ei logio a'r hyn nad yw'n cael ei logio, ewch i **[ganolfan gymorth JAM Vault](%1$@)**.";
 "ShowMore" = "Dangos mwy";
 "ShowLess" = "Dangos llai";

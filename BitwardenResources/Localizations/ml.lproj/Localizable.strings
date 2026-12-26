@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "എന്വിയാണമെന്റ് URL സംരക്ഷിച്ചു.";
 "IdentityUrl" = "ഐഡന്റിറ്റി സെർവർ URL";
 "SelfHostedEnvironment" = "സ്വയം ഹോസ്റ്റുചെയ്‌ത എൻവിയോണ്മെന്റ്";
-"SelfHostedEnvironmentFooter" = "തങ്ങളുടെ  പരിസരത്ത് ചെയ്യുന്ന ബിറ്റ് വാർഡൻ ഇൻസ്റ്റാളേഷന്റെ അടിസ്ഥാന URL വ്യക്തമാക്കുക.";
+"SelfHostedEnvironmentFooter" = "തങ്ങളുടെ  പരിസരത്ത് ചെയ്യുന്ന JAM Vault ഇൻസ്റ്റാളേഷന്റെ അടിസ്ഥാന URL വ്യക്തമാക്കുക.";
 "ServerUrl" = "സെർവർ URL";
 "WebVaultUrl" = "വെബ് വാൾട് സെർവർ URL";
 "CustomFields" = "ഇഷ്‌ടാനുസൃത ഫീൽഡുകൾ";
@@ -679,7 +679,7 @@
 "EmailVerified" = "ഇമെയിൽ പരിശോധിച്ചു";
 "AccountSuccessfullyCreated" = "അക്കൗണ്ട് വിജയകരമായി സൃഷ്ടിച്ചു!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "തുടരുന്നതിലൂടെ, നിങ്ങൾ **[Terms of Service](%1$@)** ഉം **[Privacy Policy](%2$@)** ഉം അംഗീകരിക്കുന്നു";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "നിങ്ങളുടെ ഇൻബോക്സിൽ JAM Vault-ൽ നിന്നുള്ള ഉപദേശങ്ങൾ, പ്രഖ്യാപനങ്ങൾ, ഗവേഷണ അവസരങ്ങൾ എന്നിവ നേടുക. ഏത് സമയത്തും **[Unsubscribe](%1$@)** ചെയ്യുക.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "നിങ്ങളുടെ ഇൻബോക്സിൽ JAM IT & Design-ൽ നിന്നുള്ള ഉപദേശങ്ങൾ, പ്രഖ്യാപനങ്ങൾ, ഗവേഷണ അവസരങ്ങൾ എന്നിവ നേടുക. ഏത് സമയത്തും **[Unsubscribe](%1$@)** ചെയ്യുക.";
 "UserVerificationForPasskey" = "പാസ്കീയ്ക്കുള്ള ഉപയോക്തൃ പരിശോധന";
 "ExploreTheGenerator" = "ജനറേറ്റർ പര്യവേക്ഷണം ചെയ്യുക";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "ഒരു ഗൈഡഡ് ടൂറിലൂടെ സുരക്ഷിത ലോഗിൻ യോഗ്യതാവിവരങ്ങൾ സൃഷ്ടിക്കുന്നതിനെക്കുറിച്ച് കൂടുതലറിയുക.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "ലോഗുകൾ പ്രാദേശികമായി ശേഖരിക്കാനും പരിശോധിക്കാനും താൽക്കാലിക ലോഗിംഗ് പ്രവർത്തനക്ഷമമാക്കുക. പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, ആപ്ലിക്കേഷൻ അവസ്ഥകളും നെറ്റ്വർക്ക് കോളുകളും ലോഗ് ചെയ്യപ്പെട്ടേക്കാം—ഒരിക്കലും സെൻസിറ്റീവ് വോൾട്ട് വിവരങ്ങളല്ല.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "ആരംഭിക്കുന്നതിന്, ഒരു ലോഗിംഗ് ദൈർഘ്യം സജ്ജീകരിക്കുക. ഈ കാലയളവിനുശേഷം ലോഗിംഗ് യാന്ത്രികമായി ഓഫാകും, ഏതെങ്കിലും പ്രശ്നങ്ങൾ പുനർനിർമ്മിക്കുമ്പോൾ പ്രവർത്തനം ക്യാപ്ചർ ചെയ്യാൻ നിങ്ങൾക്ക് സമയം നൽകുന്നു.";
 "LoggingDuration" = "ലോഗിംഗ് ദൈർഘ്യം";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 ദിവസങ്ങൾക്ക് ശേഷം ലോഗുകൾ യാന്ത്രികമായി ഇല്ലാതാക്കപ്പെടും. നിങ്ങൾ അത് പങ്കിടുമ്പോൾ മാത്രമേ JAM Vault-ന് നിങ്ങളുടെ ലോഗ് ഡാറ്റ ആക്സസ് ചെയ്യാൻ കഴിയൂ.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 ദിവസങ്ങൾക്ക് ശേഷം ലോഗുകൾ യാന്ത്രികമായി ഇല്ലാതാക്കപ്പെടും. നിങ്ങൾ അത് പങ്കിടുമ്പോൾ മാത്രമേ JAM IT & Design-ന് നിങ്ങളുടെ ലോഗ് ഡാറ്റ ആക്സസ് ചെയ്യാൻ കഴിയൂ.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "എന്താണ് ലോഗ് ചെയ്യപ്പെടുന്നതെന്നും അല്ലാത്തതെന്നും വിശദാംശങ്ങൾക്ക്, **[JAM Vault help center](%1$@)** സന്ദർശിക്കുക.";
 "ShowMore" = "കൂടുതൽ കാണിക്കുക";
 "ShowLess" = "കുറവ് കാണിക്കുക";

@@ -679,7 +679,7 @@
 "EmailVerified" = "E-mail vérifié";
 "AccountSuccessfullyCreated" = "Compte créé avec succès !";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "En continuant, vous acceptez les **[conditions d’utilisation](%1$@)** et la **[politique de confidentialité](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Obtenez des conseils, des annonces et des opportunités de recherche de la part de JAM Vault dans votre boîte de réception. **[Désabonnez-vous de](%1$@)** à tout moment.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Obtenez des conseils, des annonces et des opportunités de recherche de la part de JAM IT & Design dans votre boîte de réception. **[Désabonnez-vous de](%1$@)** à tout moment.";
 "UserVerificationForPasskey" = "Vérification de l'utilisateur pour la clé d'accès";
 "ExploreTheGenerator" = "Découvrir le générateur";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Apprenez-en plus sur la génération d'identifiants de connexion sécurisés grâce à une visite guidée.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Activez la journalisation temporaire pour collecter et inspecter les journaux localement. Lorsqu'ils sont activés, les états des applications et les appels réseau peuvent être enregistrés — jamais d'informations sensibles sur le coffre-fort.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Pour commencer, définissez une durée de journalisation. La journalisation s'éteindra automatiquement après cette période, vous donnant le temps de capturer les changements lors de la reproduction de n'importe quelles problématiques.";
 "LoggingDuration" = "Durée de connexion";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Les journaux seront automatiquement supprimés après 30 jours. JAM Vault ne peut accéder à vos données de journalisation que si vous les partagez.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Les journaux seront automatiquement supprimés après 30 jours. JAM IT & Design ne peut accéder à vos données de journalisation que si vous les partagez.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Pour connaître les informations qui sont ou ne sont pas enregistrées, consultez le **[centre d’aide JAM Vault](%1$@)**.";
 "ShowMore" = "Afficher plus";
 "ShowLess" = "Afficher moins";

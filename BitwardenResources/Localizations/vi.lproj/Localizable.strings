@@ -679,7 +679,7 @@
 "EmailVerified" = "Đã xác minh email";
 "AccountSuccessfullyCreated" = "Tạo tài khoản thành công!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Bằng cách tiếp tục, bạn đồng ý với **[Điều khoản Dịch vụ](%1$@)** và **[Chính sách Bảo mật](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Nhận đề xuất, thông báo và cơ hội nghiên cứu từ JAM Vault qua email. **[Hủy đăng ký](%1$@)** bất cứ lúc nào.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Nhận đề xuất, thông báo và cơ hội nghiên cứu từ JAM IT & Design qua email. **[Hủy đăng ký](%1$@)** bất cứ lúc nào.";
 "UserVerificationForPasskey" = "Xác minh người dùng cho mã khóa";
 "ExploreTheGenerator" = "Khám phá trình tạo";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Tìm hiểu thêm về cách tạo thông tin đăng nhập an toàn thông qua hướng dẫn.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Bật tính năng ghi nhật ký tạm thời để thu thập và kiểm tra cục bộ. Khi tính năng này được bật, trạng thái ứng dụng và các yêu cầu mạng có thể được ghi lại—không bao giờ bao gồm thông tin nhạy cảm trong kho lưu trữ.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Để bắt đầu, hãy thiết lập thời gian ghi nhật ký. Ghi nhật ký sẽ tự động tắt sau khoảng thời gian này, cho phép bạn ghi lại hoạt động trong quá trình tái hiện các vấn đề.";
 "LoggingDuration" = "Thời gian ghi nhật ký";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Nhật ký sẽ được tự động xóa sau 30 ngày. JAM Vault chỉ có thể truy cập dữ liệu nhật ký của bạn khi bạn chia sẻ nó.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Nhật ký sẽ được tự động xóa sau 30 ngày. JAM IT & Design chỉ có thể truy cập dữ liệu nhật ký của bạn khi bạn chia sẻ nó.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Để biết chi tiết về những gì được và không được ghi lại, hãy truy cập **[Trung tâm hỗ trợ JAM Vault](%1$@)**.";
 "ShowMore" = "Xem thêm";
 "ShowLess" = "Thu gọn";

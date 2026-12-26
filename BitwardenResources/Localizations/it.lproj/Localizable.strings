@@ -679,7 +679,7 @@
 "EmailVerified" = "Email verificata";
 "AccountSuccessfullyCreated" = "Account creato con successo.";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Continuando, accetti i **[Termini di servizio](%1$@)** e l'**[Informativa sulla privacy](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Ottieni consigli, annunci e opportunità di ricerca da JAM Vault nella tua casella di posta. **[Annulla l'iscrizione](%1$@)** in qualsiasi momento.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Ottieni consigli, annunci e opportunità di ricerca da JAM IT & Design nella tua casella di posta. **[Annulla l'iscrizione](%1$@)** in qualsiasi momento.";
 "UserVerificationForPasskey" = "Verifica utente per la passkey";
 "ExploreTheGenerator" = "Esplora il generatore";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Scopri di più sulla generazione di credenziali di accesso sicure con un tour guidato.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Abilita il tracciamento (log) temporaneo di stati dell'app e chiamate di rete, che saranno memorizzati localmente: se richiesti, potrai inviarli all'assistenza per la risoluzione di problemi. Non saranno memorizzati o inviati dati sensibili né contenuti della cassaforte.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Per iniziare, imposta una durata della registrazione. Questa si disattiverà automaticamente dopo il periodo indicato, dandoti il tempo di acquisire informazioni durante la riproduzione del problema.";
 "LoggingDuration" = "Durata del tracciamento (log)";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Le registrazioni (log) saranno eliminate automaticamente dopo 30 giorni. JAM Vault può accedere ai dati dei log solo quando li condividi.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Le registrazioni (log) saranno eliminate automaticamente dopo 30 giorni. JAM IT & Design può accedere ai dati dei log solo quando li condividi.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Per maggiori dettagli sui dati memorizzati dal tracciamento, visita il **[Centro di aiuto JAM Vault](%1$@)**.";
 "ShowMore" = "Mostra altro";
 "ShowLess" = "Mostra meno";

@@ -679,7 +679,7 @@
 "EmailVerified" = "ఇమెయిల్ ధృవీకరించబడింది";
 "AccountSuccessfullyCreated" = "ఖాతా విజయవంతంగా సృష్టించబడింది!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "కొనసాగించడం ద్వారా, మీరు **[సేవా నిబంధనలు](%1$@)** మరియు **[గోప్యతా విధానం](%2$@)**కి అంగీకరిస్తున్నారు";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "మీ ఇన్‌బాక్స్‌లో JAM Vault నుండి సలహా, ప్రకటనలు మరియు పరిశోధన అవకాశాలను పొందండి. ఎప్పుడైనా **[అన్‌సబ్‌స్క్రయిబ్](%1$@)** చేయండి.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "మీ ఇన్‌బాక్స్‌లో JAM IT & Design నుండి సలహా, ప్రకటనలు మరియు పరిశోధన అవకాశాలను పొందండి. ఎప్పుడైనా **[అన్‌సబ్‌స్క్రయిబ్](%1$@)** చేయండి.";
 "UserVerificationForPasskey" = "పాస్‌కీ కోసం వినియోగదారు ధృవీకరణ";
 "ExploreTheGenerator" = "జనరేటర్ అన్వేషించండి";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "గైడెడ్ టూర్‌తో సురక్షిత లాగిన్ ధృవీకరణ పత్రాలను రూపొందించడం గురించి మరింత తెలుసుకోండి.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "లాగ్‌లను సేకరించడానికి మరియు స్థానికంగా తనిఖీ చేయడానికి తాత్కాలిక లాగింగ్ ప్రారంభించండి. ప్రారంభించినప్పుడు, అప్లికేషన్ స్థితులు మరియు నెట్‌వర్క్ కాల్‌లు లాగ్ చేయబడవచ్చు—సున్నితమైన ఖజానా సమాచారం ఎప్పుడూ లాగ్ చేయబడదు.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "ప్రారంభించడానికి, లాగింగ్ వ్యవధిని సెట్ చేయండి. ఈ వ్యవధి తర్వాత లాగింగ్ ఆటోమేటిక్‌గా ఆఫ్ అవుతుంది, ఏవైనా సమస్యలను పునరుత్పత్తి చేస్తున్నప్పుడు కార్యాచరణను సంగ్రహించడానికి మీకు సమయం ఇస్తుంది.";
 "LoggingDuration" = "లాగింగ్ వ్యవధి";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 రోజుల తర్వాత లాగ్‌లు ఆటోమేటిక్‌గా తొలగించబడతాయి. మీరు భాగస్వామ్యం చేసినప్పుడు మాత్రమే JAM Vault మీ లాగ్ డేటాను యాక్సెస్ చేయగలదు.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 రోజుల తర్వాత లాగ్‌లు ఆటోమేటిక్‌గా తొలగించబడతాయి. మీరు భాగస్వామ్యం చేసినప్పుడు మాత్రమే JAM IT & Design మీ లాగ్ డేటాను యాక్సెస్ చేయగలదు.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "ఏది లాగ్ చేయబడుతుంది మరియు ఏది లాగ్ చేయబడదు అనే వివరాల కోసం, **[JAM Vault సహాయ కేంద్రం](%1$@)** సందర్శించండి.";
 "ShowMore" = "మరిన్ని చూపించు";
 "ShowLess" = "తక్కువ చూపించు";

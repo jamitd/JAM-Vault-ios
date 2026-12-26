@@ -679,7 +679,7 @@
 "EmailVerified" = "E-post bekreftet";
 "AccountSuccessfullyCreated" = "Kontoen ble vellykket opprettet!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Ved å fortsette godtar du **[Vilkår for bruk](%1$@)** og **[Personvernerklæring](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, kunngjøringer og forskningsmuligheter fra JAM Vault i innboksen. **[Avslutt abonnement](%1$@)** når som helst.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, kunngjøringer og forskningsmuligheter fra JAM IT & Design i innboksen. **[Avslutt abonnement](%1$@)** når som helst.";
 "UserVerificationForPasskey" = "Brukerverifisering for passnøkkel";
 "ExploreTheGenerator" = "Explore the generator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Learn more about generating secure login credentials with a guided tour.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Enable temporary logging to collect and inspect logs locally. When enabled, application states and network calls may be logged—never sensitive vault information.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "For å komme i gang, sett en loggvarighet. Logging vil automatisk slås av etter denne perioden, noe som gir deg tid til å fange opp aktivitet mens du reproduserer eventuelle problemer.";
 "LoggingDuration" = "Logging duration";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logs will be automatically deleted after 30 days. JAM Vault is only able to access your log data when you share it.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logs will be automatically deleted after 30 days. JAM IT & Design is only able to access your log data when you share it.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "For detaljer om hva som logges og ikke, besøk **[JAM Vault hjelpesenter](%1$@)**.";
 "ShowMore" = "Vis mer";
 "ShowLess" = "Vis mindre";

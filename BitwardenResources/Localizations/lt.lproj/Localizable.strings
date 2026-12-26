@@ -679,7 +679,7 @@
 "EmailVerified" = "Patvirtintas el. paštas";
 "AccountSuccessfullyCreated" = "Paskyra sėkmingai sukurta!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Tęsdami sutinkate su **[Paslaugų teikimo sąlygomis](%1$@)** ir **[Privatumo politika](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Gaukite patarimų, pranešimų ir galimybių dalyvauti tyrimuose iš „JAM Vault“ savo pašto dėžutėje. **[Atsisakyti prenumeratos](%1$@)** galite bet kada.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Gaukite patarimų, pranešimų ir galimybių dalyvauti tyrimuose iš „JAM IT & Design“ savo pašto dėžutėje. **[Atsisakyti prenumeratos](%1$@)** galite bet kada.";
 "UserVerificationForPasskey" = "Naudotojo patikrinimas dėl prieigos rakto";
 "ExploreTheGenerator" = "Naršyti generatorių";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Sužinokite daugiau apie saugių prisijungimo duomenų generavimą naudodami vadovaujamą ekskursiją.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Įjunkite laikiną registravimą, kad galėtumėte rinkti ir peržiūrėti žurnalus vietoje. Kai įjungta, gali būti registruojamos programos būsenos ir tinklo užklausos – niekada jautri saugyklos informacija.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Norėdami pradėti, nustatykite registravimo trukmę. Registravimas automatiškai išsijungs pasibaigus šiam laikotarpiui, suteikdamas jums laiko užfiksuoti veiklą atkuriant problemas.";
 "LoggingDuration" = "Registravimo trukmė";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Žurnalai bus automatiškai ištrinti po 30 dienų. „JAM Vault“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Žurnalai bus automatiškai ištrinti po 30 dienų. „JAM IT & Design“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Išsamią informaciją apie tai, kas ir kas nėra registruojama, rasite **[„JAM Vault“ pagalbos centre](%1$@)**.";
 "ShowMore" = "Rodyti daugiau";
 "ShowLess" = "Rodyti mažiau";

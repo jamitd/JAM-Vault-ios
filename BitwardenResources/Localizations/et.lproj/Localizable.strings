@@ -679,7 +679,7 @@
 "EmailVerified" = "Email kinnitatud";
 "AccountSuccessfullyCreated" = "Konto edukalt loodud!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Jätkates nõustute **[Kasutustingimustega](%1$@)** ja **[Privaatsuspoliitikaga](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Saate JAM Vaultilt oma postkasti nõuandeid, teadaandeid ja teadusvõimalusi. **[Loobuge tellimusest](%1$@)** igal ajal.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Saate JAM IT & Designilt oma postkasti nõuandeid, teadaandeid ja teadusvõimalusi. **[Loobuge tellimusest](%1$@)** igal ajal.";
 "UserVerificationForPasskey" = "Pääsukoodi kasutaja kinnitamine";
 "ExploreTheGenerator" = "Avasta generaator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Lisateave turvaliste sisselogimismandaatide genereerimise kohta juhendatud ringkäiguga.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Lubage ajutine logimine, et koguda ja uurida logisid kohapeal. Kui see on lubatud, võidakse logida rakenduse olekuid ja võrgupäringuid – kunagi tundlikke varateavet.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Alustamiseks määrake logimise kestus. Logimine lülitub pärast seda perioodi automaatselt välja, andes teile aega tegevuste jäädvustamiseks probleemide taasesitamise ajal.";
 "LoggingDuration" = "Logimise kestus";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logid kustutatakse automaatselt 30 päeva pärast. JAM Vault pääseb teie logiandmetele juurde ainult siis, kui te neid jagate.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logid kustutatakse automaatselt 30 päeva pärast. JAM IT & Design pääseb teie logiandmetele juurde ainult siis, kui te neid jagate.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Lisateabe saamiseks selle kohta, mida logitakse ja mida mitte, külastage **[JAM Vaulti abikeskust](%1$@)**.";
 "ShowMore" = "Näita rohkem";
 "ShowLess" = "Näita vähem";

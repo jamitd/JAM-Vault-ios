@@ -679,7 +679,7 @@
 "EmailVerified" = "E-pošta preverjena";
 "AccountSuccessfullyCreated" = "Račun je bil uspešno ustvarjen!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Z nadaljevanjem se strinjate z **[Pogoji storitve](%1$@)** in **[Pravilnikom o zasebnosti](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Prejemajte nasvete, obvestila in raziskovalne priložnosti od JAM Vault v svoj nabiralnik. Kadar koli se lahko **[odjavite](%1$@)**.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Prejemajte nasvete, obvestila in raziskovalne priložnosti od JAM IT & Design v svoj nabiralnik. Kadar koli se lahko **[odjavite](%1$@)**.";
 "UserVerificationForPasskey" = "Preverjanje uporabnika za varnostni ključ";
 "ExploreTheGenerator" = "Raziščite generator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Več o ustvarjanju varnih prijavnih podatkov izveste z vodenim ogledom.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Omogočite začasno beleženje za zbiranje in pregledovanje dnevnikov lokalno. Ko je omogočeno, se lahko beležijo stanja aplikacij in omrežni klici – nikoli občutljivi podatki iz trezorja.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Za začetek nastavite trajanje beleženja. Beleženje se bo po tem obdobju samodejno izklopilo, kar vam bo dalo čas za zajemanje dejavnosti med reprodukcijo morebitnih težav.";
 "LoggingDuration" = "Trajanje beleženja";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Dnevniki bodo samodejno izbrisani po 30 dneh. JAM Vault lahko dostopa do vaših dnevniških podatkov samo, ko jih delite.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Dnevniki bodo samodejno izbrisani po 30 dneh. JAM IT & Design lahko dostopa do vaših dnevniških podatkov samo, ko jih delite.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Za podrobnosti o tem, kaj se beleži in kaj ne, obiščite **[JAM Vault center za pomoč](%1$@)**.";
 "ShowMore" = "Pokaži več";
 "ShowLess" = "Pokaži manj";

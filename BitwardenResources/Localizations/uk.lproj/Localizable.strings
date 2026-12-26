@@ -679,7 +679,7 @@
 "EmailVerified" = "Електронну пошту підтверджено";
 "AccountSuccessfullyCreated" = "Обліковий запис успішно створено!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Продовжуючи, ви погоджуєтеся з **[Умовами використання](%1$@)** і **[Політикою приватності](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Отримуйте поради, оголошення та інформацію щодо можливості участі в дослідженнях від JAM Vault у вашій поштовій скриньці. **[Відпишіться](%1$@)** коли завгодно.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Отримуйте поради, оголошення та інформацію щодо можливості участі в дослідженнях від JAM IT & Design у вашій поштовій скриньці. **[Відпишіться](%1$@)** коли завгодно.";
 "UserVerificationForPasskey" = "Перевірка для використання ключа доступу";
 "ExploreTheGenerator" = "Ознайомитися з генератором";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Дізнайтеся про те, як генерувати надійні облікові дані для входу, пройшовши ознайомлення.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Увімкніть тимчасовий запис подій, щоб вивчити їх локально. Можуть записуватись дані про стан програм і мережеві виклики. Конфіденційна інформація сховища ніколи не записується.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Для початку встановіть тривалість запису. Запис автоматично вимкнеться після вказаного періоду, забезпечивши час на виявлення дій, що могли спричинити проблеми.";
 "LoggingDuration" = "Тривалість запису";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Записи автоматично видаляться через 30 днів. JAM Vault може отримати до них доступ лише якщо ви ними поділитесь.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Записи автоматично видаляться через 30 днів. JAM IT & Design може отримати до них доступ лише якщо ви ними поділитесь.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Щоб дізнатися про те, які дані записуються, відвідайте **[Довідковий центр JAM Vault](%1$@)**.";
 "ShowMore" = "Розгорнути";
 "ShowLess" = "Згорнути";

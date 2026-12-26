@@ -680,7 +680,7 @@
 "EmailVerified" = "Correo electrónico verificado";
 "AccountSuccessfullyCreated" = "¡Cuenta creada con éxito!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Al continuar, aceptas los **[Términos de Servicio](%1$@)** y la **[Política de Privacidad](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Recibe consejos, anuncios y oportunidades de investigación de JAM Vault en tu bandeja de entrada. **[Cancela la suscripción](%1$@)** en cualquier momento.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Recibe consejos, anuncios y oportunidades de investigación de JAM IT & Design en tu bandeja de entrada. **[Cancela la suscripción](%1$@)** en cualquier momento.";
 "UserVerificationForPasskey" = "Verificación de usuario para passkey";
 "ExploreTheGenerator" = "Explora el generador";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Saber más acerca de generar credenciales seguras de inicio de sesión con un tour guiado.";
@@ -905,7 +905,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Activa el registro temporal para recopilar e inspeccionar registros localmente. Cuando está activado, se pueden registrar estados de la aplicación y llamadas de red, nunca información sensible de la caja fuerte.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Para comenzar, establece una duración del registro. El registro se desactivará automáticamente después de este período, dándote tiempo para capturar la actividad mientras reproduces cualquier problema.";
 "LoggingDuration" = "Duración del registro";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Los registros se eliminarán automáticamente después de 30 días. JAM Vault solo puede acceder a tus datos de registro cuando los compartes.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Los registros se eliminarán automáticamente después de 30 días. JAM IT & Design solo puede acceder a tus datos de registro cuando los compartes.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Para obtener detalles sobre lo que se registra y lo que no, visita el **[centro de ayuda de JAM Vault](%1$@)**.";
 "ShowMore" = "Mostrar más";
 "ShowLess" = "Mostrar menos";

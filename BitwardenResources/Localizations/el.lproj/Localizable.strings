@@ -679,7 +679,7 @@
 "EmailVerified" = "Η διεύθυνση ηλ. ταχυδρομείου επιβεβαιώθηκε";
 "AccountSuccessfullyCreated" = "Επιτυχής δημιουργία λογαριασμού!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Συνεχίζοντας, συμφωνείτε με τους **[Όρους Χρήσης](%1$@)** και την **[Πολιτική Απορρήτου](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Λάβετε συμβουλές, ανακοινώσεις και ευκαιρίες έρευνας από το JAM Vault στα εισερχόμενά σας. **[Ακύρωση συνδρομής](%1$@)** ανά πάσα στιγμή.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Λάβετε συμβουλές, ανακοινώσεις και ευκαιρίες έρευνας από το JAM IT & Design στα εισερχόμενά σας. **[Ακύρωση συνδρομής](%1$@)** ανά πάσα στιγμή.";
 "UserVerificationForPasskey" = "Επαλήθευση χρήστη για κλειδί πρόσβασης";
 "ExploreTheGenerator" = "Εξερευνήστε τη γεννήτρια";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Μάθετε περισσότερα σχετικά με τη δημιουργία ασφαλών διαπιστευτηρίων σύνδεσης μέσω μιας ξενάγησης.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Ενεργοποιήστε την προσωρινή καταγραφή για να συλλέξετε και να επιθεωρήσετε αρχεία καταγραφής τοπικά. Όταν είναι ενεργοποιημένη, μπορεί να καταγράφονται καταστάσεις εφαρμογής και κλήσεις δικτύου — ποτέ ευαίσθητες πληροφορίες θησαυροφυλακίου.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Για να ξεκινήσετε, ορίστε μια διάρκεια καταγραφής. Η καταγραφή θα απενεργοποιηθεί αυτόματα μετά από αυτό το διάστημα, δίνοντάς σας χρόνο να καταγράψετε δραστηριότητα κατά την αναπαραγωγή τυχόν προβλημάτων.";
 "LoggingDuration" = "Διάρκεια καταγραφής";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το JAM Vault μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το JAM IT & Design μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Για λεπτομέρειες σχετικά με το τι καταγράφεται και τι όχι, επισκεφτείτε το **[Κέντρο βοήθειας JAM Vault](%1$@)**.";
 "ShowMore" = "Εμφάνιση περισσότερων";
 "ShowLess" = "Εμφάνιση λιγότερων";

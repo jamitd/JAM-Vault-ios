@@ -679,7 +679,7 @@
 "EmailVerified" = "E-mail verificat";
 "AccountSuccessfullyCreated" = "Cont creat cu succes!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Continuând, ești de acord cu **[Termenii de utilizare](%1$@)** și **[Politica de confidențialitate](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Primește sfaturi, anunțuri și oportunități de cercetare de la JAM Vault în căsuța ta de e-mail. **[Dezabonare](%1$@)** în orice moment.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Primește sfaturi, anunțuri și oportunități de cercetare de la JAM IT & Design în căsuța ta de e-mail. **[Dezabonare](%1$@)** în orice moment.";
 "UserVerificationForPasskey" = "Verificarea utilizatorului pentru cheia de acces";
 "ExploreTheGenerator" = "Explorează generatorul";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Află mai multe despre generarea de acreditări de autentificare sigure cu un tur ghidat.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Activează înregistrarea temporară pentru a colecta și inspecta jurnalele local. Când este activată, stările aplicației și apelurile de rețea pot fi înregistrate—niciodată informații sensibile din seif.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Pentru a începe, setează o durată de înregistrare. Înregistrarea se va opri automat după această perioadă, oferindu-ți timp să capturezi activitatea în timp ce reproduci orice problemă.";
 "LoggingDuration" = "Durata înregistrării";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Jurnalele vor fi șterse automat după 30 de zile. JAM Vault poate accesa datele tale de jurnal doar atunci când le distribui.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Jurnalele vor fi șterse automat după 30 de zile. JAM IT & Design poate accesa datele tale de jurnal doar atunci când le distribui.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Pentru detalii despre ce este și ce nu este înregistrat, vizitează **[centrul de ajutor JAM Vault](%1$@)**.";
 "ShowMore" = "Arată mai mult";
 "ShowLess" = "Arată mai puțin";

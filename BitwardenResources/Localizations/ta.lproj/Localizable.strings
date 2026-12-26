@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "கடவுச்சொற்றொடர்கள் சீரற்ற கடவுச்சொற்களைவிட பல நேரங்களில் நினைவில் வைத்துக் கொள்ளவும் தட்டச்சு செய்யவும் எளிதானவை. உங்கள் தொலைக்காட்சியிலுள்ள நிகழ்வோடைச் சேவை போன்ற தன்னிரப்பல் கிடைக்காத கணக்குகளில் உள்நுழைய அவை உதவியாக இருக்கும்.";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "தனித்துவமான பயனர்பெயர்கள் பாதுகாப்பிற்கு ஒரு கூடுதல் அடுக்கைச் சேர்த்து மென்தாக்குநர்கள் உங்கள் கணக்குகளைக் கண்டறிவதைத் தடுக்க உதவும்.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "உங்கள் கணக்கு வலைத்தளத்தின் தேவைகளைப் பூர்த்தி செய்ய உங்கள் கடவுச்சொல்லை சரிசெய்ய இந்த விருப்பங்களைப் பயன்படுத்தவும்.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "உங்கள் புதிய கடவுச்சொல்லை பிட்வார்டனில் சேமித்த பிறகு, உங்கள் கணக்கு வலைத்தளத்தில் அதைப் புதுப்பிக்க மறக்க வேண்டாம்.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "உங்கள் புதிய கடவுச்சொல்லை JAM Vault-இல் சேமித்த பிறகு, உங்கள் கணக்கு வலைத்தளத்தில் அதைப் புதுப்பிக்க மறக்க வேண்டாம்.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "இந்தக் கணக்கை அணுக தானாக நிரப்புதலைப் பயன்படுத்த நீங்கள் ஒரு இணைய முகவரியைச் சேர்க்க வேண்டும்.";
 "Username" = "பயனர்பெயர்";
 "ValidationFieldRequired" = "%1$@ புலம் தேவை.";
@@ -114,7 +114,7 @@
 "Immediately" = "உடனடியாக";
 "VaultTimeoutLogOutConfirmation" = "வெளியேறுதல் உமது பெட்டகத்திற்கான எல்லா அணுகலையுமகற்றும் மற்றும் நேரமுடிவு காலத்திற்குப் பிறகு இயங்கலை அங்கீகாரம் தேவைப்படுகிறது. இவ்வமைப்பை உறுதியாக பயன்படுத்த வேண்டுமா?";
 "LoggingIn" = "உள்நுழைகிறது…";
-"LogInToBitwarden" = "பிட்வார்டனில் உள்நுழை";
+"LogInToBitwarden" = "JAM Vault-இல் உள்நுழை";
 "MasterPasswordConfirmationValMessage" = "கடவுச்சொல் உறுதிப்படுத்தல் சரியானதல்ல.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "பிரதான கடவுச்சொல் என்பது உம் பெட்டகத்தை அணுக நீங்கள் பயன்படுத்தும் கடவுச்சொல் ஆகும்.";
 "MasterPasswordHint" = "பிரதான கடவுச்சொல் குறிப்பு";
@@ -262,7 +262,7 @@
 "ShowWebsiteIcons" = "வலைத்தள படவுருக்களைக் காட்டு";
 "ShowWebsiteIconsDescription" = "ஒவ்வொரு உள்நுழைவுக்கு அடுத்தும் அறியம்படியான படத்தைக் காட்டு.";
 "IconsUrl" = "படவுரு தேக்க உரலி";
-"AutofillWithBitwarden" = "பிட்வார்டனுடன் தானாக நிரப்பு";
+"AutofillWithBitwarden" = "JAM Vault-உடன் தானாக நிரப்பு";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "தொகுப்புகள்";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -680,19 +680,19 @@
 "EmailVerified" = "மின்னஞ்சல் சரிபார்க்கப்பட்டது";
 "AccountSuccessfullyCreated" = "கணக்கு வெற்றிகரமாக உருவாக்கப்பட்டது!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "தொடர்வதன் மூலம், நீங்கள் **[சேவை விதிமுறைகள்](%1$@)** மற்றும் **[தனியுரிமைக் கொள்கை](%2$@)** க்கு உடன்படுகிறீர்கள்";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "உங்கள் இன்பாக்ஸில் பிட்வார்டனிடமிருந்து ஆலோசனை, அறிவிப்புகள் மற்றும் ஆராய்ச்சி வாய்ப்புகளைப் பெறுங்கள். எந்த நேரத்திலும் **[குழுவிலகவும்](%1$@)**.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "உங்கள் இன்பாக்ஸில் JAM IT & Design-இடமிருந்து ஆலோசனை, அறிவிப்புகள் மற்றும் ஆராய்ச்சி வாய்ப்புகளைப் பெறுங்கள். எந்த நேரத்திலும் **[குழுவிலகவும்](%1$@)**.";
 "UserVerificationForPasskey" = "பாஸ்கீக்கான பயனர் சரிபார்ப்பு";
 "ExploreTheGenerator" = "ஜெனரேட்டரை ஆராயவும்";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "வழிகாட்டப்பட்ட சுற்றுப்பயணத்துடன் பாதுகாப்பான உள்நுழைவு சான்றுகளை உருவாக்குவது பற்றி மேலும் அறிக.";
 "ExportVaultFilePwProtectInfo" = "இந்த கோப்பு ஏற்றுமதி கடவுச்சொல் பாதுகாக்கப்படும், மேலும் கோப்பை மறையாக்கம் செய்ய கோப்பு கடவுச்சொல் தேவைப்படும்.";
 "IntroCarouselPage1Title" = "பாதுகாப்பிற்கு முன்னுரிமை";
-"IntroCarouselPage1Message" = "உள்நுழைவுகள், அட்டைகள் மற்றும் அடையாளங்களை உங்கள் பாதுகாப்பான பெட்டகத்தில் சேமிக்கவும். உங்களுக்கு முக்கியமானவற்றை பாதுகாக்க பிட்வார்டன் ஜீரோ-நாட்ஜ், எண்ட்-டு-எண்ட் என்க்ரிப்ஷனைப் பயன்படுத்துகிறது.";
+"IntroCarouselPage1Message" = "உள்நுழைவுகள், அட்டைகள் மற்றும் அடையாளங்களை உங்கள் பாதுகாப்பான பெட்டகத்தில் சேமிக்கவும். உங்களுக்கு முக்கியமானவற்றை பாதுகாக்க JAM Vault ஜீரோ-நாட்ஜ், எண்ட்-டு-எண்ட் என்க்ரிப்ஷனைப் பயன்படுத்துகிறது.";
 "IntroCarouselPage2Title" = "விரைவான மற்றும் எளிதான உள்நுழைவு";
 "IntroCarouselPage2Message" = "ஒரு எழுத்தையும் தட்டச்சு செய்யாமல் உங்கள் கணக்குகளில் உள்நுழைய பயோமெட்ரிக் திறப்பு மற்றும் தானாக நிரப்புதலை அமைக்கவும்.";
 "IntroCarouselPage3Title" = "உங்கள் உள்நுழைவுகளை மேம்படுத்துங்கள்";
 "IntroCarouselPage3Message" = "உங்கள் எல்லா கணக்குகளுக்கும் வலுவான, தனித்துவமான கடவுச்சொற்களை உருவாக்கவும் சேமிக்கவும் ஜெனரேட்டரைப் பயன்படுத்தவும்.";
 "IntroCarouselPage4Title" = "உங்கள் தரவு, உங்களுக்குத் தேவைப்படும்போது மற்றும் எங்கு வேண்டுமானாலும்";
-"IntroCarouselPage4Message" = "பிட்வார்டன் மொபைல், உலாவி மற்றும் டெஸ்க்டாப் பயன்பாடுகளுடன் வரம்பற்ற சாதனங்களில் வரம்பற்ற கடவுச்சொற்களை சேமிக்கவும்.";
+"IntroCarouselPage4Message" = "JAM Vault மொபைல், உலாவி மற்றும் டெஸ்க்டாப் பயன்பாடுகளுடன் வரம்பற்ற சாதனங்களில் வரம்பற்ற கடவுச்சொற்களை சேமிக்கவும்.";
 "AccountSetup" = "கணக்கு அமைப்பு";
 "SetUpUnlock" = "திறப்பு அமை";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "உங்கள் பெட்டகத்தை விரைவாக அணுகவும், உங்கள் உள்நுழைவுகளை தானாக நிரப்பவும் பயோமெட்ரிக்ஸை அமைக்கவும் அல்லது ஒரு PIN குறியீட்டைத் தேர்ந்தெடுக்கவும்.";
@@ -725,7 +725,7 @@
 "MasterPasswordRequired" = "பிரதான கடவுச்சொல் (தேவை)";
 "RetypeMasterPasswordRequired" = "பிரதான கடவுச்சொல்லை மீண்டும் உள்ளிடு (தேவை)";
 "RetypeNewMasterPasswordRequired" = "புதிய மாஸ்டர் கடவுச்சொல்லை மீண்டும் தட்டச்சு செய்யவும் (தேவை)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "இழந்த அல்லது மறந்த மாஸ்டர் கடவுச்சொல்லை பிட்வார்டனால் மீட்டமைக்க முடியாது.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "இழந்த அல்லது மறந்த மாஸ்டர் கடவுச்சொல்லை JAM Vault-ஆல் மீட்டமைக்க முடியாது.";
 "LearnAboutWaysToPreventAccountLockout" = "கணக்கு பூட்டுதலைத் தடுப்பதற்கான வழிகளைப் பற்றி அறிக";
 "RestartRegistration" = "பதிவை மறுதொடக்கம் செய்";
 "Expired" = "காலாவதியானது";
@@ -743,18 +743,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Duo சேவைடன் இணைப்பதில் பிழை ஏற்பட்டது. வேறு இரண்டு-படி உள்நுழைவு முறையைப் பயன்படுத்தவும் அல்லது உதவிக்கு Duo-வைத் தொடர்பு கொள்ளவும்.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "கணக்கு உருவாக்கத்தைத் தொடங்க, முன் அங்கீகார Url-களை ஏற்ற முடியவில்லை.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "உங்கள் சாதன அமைப்புகளில் இருந்து, **கடவுச்சொற்கள் மற்றும் பாஸ்கீகளுக்கான தானியங்கு நிரப்புதலை இயக்கவும்.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "பிட்வார்டனை உங்கள் இயல்புநிலை தானியங்கு நிரப்புதல் மூலமாக மாற்ற, **iCloud Keychain-ஐ அணைக்கவும்**.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "உங்கள் சேமிக்கப்பட்ட கடவுச்சொற்களைப் பயன்படுத்தி உங்கள் கணக்குகளில் உள்நுழைய **பிட்வார்டனை இயக்கவும்**.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "JAM Vault-ஐ உங்கள் இயல்புநிலை தானியங்கு நிரப்புதல் மூலமாக மாற்ற, **iCloud Keychain-ஐ அணைக்கவும்**.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "உங்கள் சேமிக்கப்பட்ட கடவுச்சொற்களைப் பயன்படுத்தி உங்கள் கணக்குகளில் உள்நுழைய **JAM Vault-ஐ இயக்கவும்**.";
 "TurnOnAutoFill" = "தானாக நிரப்புதலை இயக்கு";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "ஒற்றை தட்டலில் உங்கள் கணக்குகளில் உள்நுழைய தானாக நிரப்புதலைப் பயன்படுத்தவும்.";
 "NeedHelpCheckOutAutofillHelp" = "உதவி தேவையா? **[தானாக நிரப்புதல் உதவி](%1$@)** ஐ சரிபார்க்கவும்";
 "TurnOnLater" = "பிறகு இயக்கு";
 "TurnOnAutoFillLaterQuestion" = "தானாக நிரப்புதலை பிறகு இயக்கவா?";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "அமைப்புகளில் எந்த நேரத்திலும் இந்த படிநிலையை முடிக்க நீங்கள் திரும்ப வரலாம்.";
-"ContinueToBitwarden" = "பிட்வார்டனுக்குத் தொடரவும்";
+"ContinueToBitwarden" = "JAM Vault-க்குத் தொடரவும்";
 "BackToSettings" = "அமைப்புகளுக்குத் திரும்பு";
 "YoureAllSet" = "நீங்கள் தயாராக உள்ளீர்கள்!";
-"AutoFillActivatedDescriptionLong" = "உங்கள் சேமிக்கப்பட்ட கடவுச்சொற்களைப் பயன்படுத்தி பயன்பாடுகள் மற்றும் வலைத்தளங்களில் உள்நுழைய இப்போது நீங்கள் தானாக நிரப்புதலைப் பயன்படுத்தலாம். இப்போது, பிட்வார்டன் வழங்கும் மற்ற எல்லாவற்றையும் நீங்கள் ஆராயலாம்.";
+"AutoFillActivatedDescriptionLong" = "உங்கள் சேமிக்கப்பட்ட கடவுச்சொற்களைப் பயன்படுத்தி பயன்பாடுகள் மற்றும் வலைத்தளங்களில் உள்நுழைய இப்போது நீங்கள் தானாக நிரப்புதலைப் பயன்படுத்தலாம். இப்போது, JAM Vault வழங்கும் மற்ற எல்லாவற்றையும் நீங்கள் ஆராயலாம்.";
 "GetStarted" = "தொடங்கவும்";
 "Dismiss" = "நீக்கு";
 "SaveAndProtectYourData" = "உங்கள் தரவைச் சேமித்து பாதுகாக்கவும்";
@@ -789,7 +789,7 @@
 "ImportSavedLoginsDescriptionLong" = "இருக்கும் கடவுச்சொல் மேலாளரிடமிருந்து உள்நுழைவுகளை இறக்குமதி செய்ய ஒரு கணினியைப் பயன்படுத்தவும்.";
 "ImportLogins" = "உள்நுழைவுகளை இறக்குமதி செய்";
 "GiveYourVaultAHeadStart" = "உங்கள் பெட்டகத்திற்கு ஒரு தொடக்கத்தைக் கொடுங்கள்";
-"ImportLoginsDescriptionLong" = "உங்கள் கணினியிலிருந்து, உங்கள் உலாவி அல்லது பிற கடவுச்சொல் மேலாளரிடமிருந்து சேமிக்கப்பட்ட கடவுச்சொற்களை ஏற்றுமதி செய்ய இந்த வழிமுறைகளைப் பின்பற்றவும். பின்னர், அவற்றை பிட்வார்டனுக்கு பாதுகாப்பாக இறக்குமதி செய்யவும்.";
+"ImportLoginsDescriptionLong" = "உங்கள் கணினியிலிருந்து, உங்கள் உலாவி அல்லது பிற கடவுச்சொல் மேலாளரிடமிருந்து சேமிக்கப்பட்ட கடவுச்சொற்களை ஏற்றுமதி செய்ய இந்த வழிமுறைகளைப் பின்பற்றவும். பின்னர், அவற்றை JAM Vault-க்கு பாதுகாப்பாக இறக்குமதி செய்யவும்.";
 "ImportLoginsLater" = "உள்நுழைவுகளைப் பிறகு இறக்குமதி செய்";
 "ImportLoginsLaterQuestion" = "உள்நுழைவுகளைப் பிறகு இறக்குமதி செய்யவா?";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "அமைப்புகளின் கீழ் உள்ள பெட்டகத்தில் எந்த நேரத்திலும் இந்த படிநிலையை முடிக்க நீங்கள் திரும்ப வரலாம்.";
@@ -803,18 +803,18 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "இறக்குமதி முடிந்த பிறகு நீங்கள் இந்த கோப்பை நீக்குவீர்கள்.";
 "NeedHelpCheckOutImportHelp" = "உதவி தேவையா? **[இறக்குமதி உதவி](%1$@)** ஐ சரிபார்க்கவும்";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "உங்கள் கணினியில், ஒரு புதிய உலாவி தாவலைத் திறந்து **%1$@ க்குச் செல்லவும்**.";
-"LogInToTheBitwardenWebApp" = "**பிட்வார்டன் இணைய பயன்பாட்டில் உள்நுழையவும்.**";
-"ImportLoginsToBitwarden" = "பிட்வார்டனில் உள்நுழைவுகளை இறக்குமதி செய்";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "பிட்வார்டன் வழிசெலுத்தலில், **கருவிகள் விருப்பத்தைக் கண்டுபிடித்து, இறக்குமதி தரவு என்பதைத் தேர்ந்தெடுக்கவும்.**";
+"LogInToTheBitwardenWebApp" = "**JAM Vault இணைய பயன்பாட்டில் உள்நுழையவும்.**";
+"ImportLoginsToBitwarden" = "JAM Vault-இல் உள்நுழைவுகளை இறக்குமதி செய்";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "JAM Vault வழிசெலுத்தலில், **கருவிகள் விருப்பத்தைக் கண்டுபிடித்து, இறக்குமதி தரவு என்பதைத் தேர்ந்தெடுக்கவும்.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "படிவத்தை நிரப்பி, **உங்கள் சேமிக்கப்பட்ட கடவுச்சொல் கோப்பை இறக்குமதி செய்யுங்கள்.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "இணைய பயன்பாட்டில் **இறக்குமதி தரவைத் தேர்ந்தெடுத்து,** ஒத்திசைவை முடிக்க **முடிந்தது** என்பதைத் தேர்ந்தெடுக்கவும்.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "உங்கள் பாதுகாப்பிற்காக, **உங்கள் சேமிக்கப்பட்ட கடவுச்சொல் கோப்பை நீக்குவதை உறுதிப்படுத்திக் கொள்ளுங்கள்.**";
-"BitwardenTools" = "பிட்வார்டன் கருவிகள்";
+"BitwardenTools" = "JAM Vault கருவிகள்";
 "ImportSuccessful" = "இறக்குமதி வெற்றிகரமாக முடிந்தது!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "இணையம் மற்றும் டெஸ்க்டாப்பிற்கான பிட்வார்டன் கருவிகளுடன் எங்கிருந்தும் உங்கள் உள்நுழைவுகளை நிர்வகிக்கவும்.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "இணையம் மற்றும் டெஸ்க்டாப்பிற்கான JAM Vault கருவிகளுடன் எங்கிருந்தும் உங்கள் உள்நுழைவுகளை நிர்வகிக்கவும்.";
 "ManageYourSubscriptionPlanInTheBitwardenWebApp" = "JAM Vault இணைய பயன்பாட்டில் உங்கள் சந்தா திட்டத்தை நிர்வகிக்கவும்.";
 "DownloadTheBrowserExtension" = "உலாவி நீட்டிப்பைப் பதிவிறக்கு";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "தடையற்ற அனுபவத்திற்காக பிட்வார்டனை உங்களுக்கு பிடித்த உலாவியில் ஒருங்கிணைக்க jamitd.co.uk/download க்குச் செல்லவும்.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "தடையற்ற அனுபவத்திற்காக JAM Vault-ஐ உங்களுக்கு பிடித்த உலாவியில் ஒருங்கிணைக்க jamitd.co.uk/download க்குச் செல்லவும்.";
 "UseTheWebApp" = "இணைய பயன்பாட்டைப் பயன்படுத்தவும்";
 "LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "உங்கள் கணக்கை எளிதாக நிர்வகிக்கவும், அமைப்புகளைப் புதுப்பிக்கவும் vault.jamitd.co.uk இல் உள்நுழையவும்.";
 "AutofillPasswords" = "கடவுச்சொற்களை தானாக நிரப்பு";
@@ -831,7 +831,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "கணக்கு எதுவும் கிடைக்கவில்லை. இந்த பிழையை நீங்கள் தொடர்ந்து கண்டால் மீண்டும் உள்நுழையவும்.";
 "ImportError" = "இறக்குமதி பிழை";
 "NoLoginsWereImported" = "உள்நுழைவுகள் எதுவும் இறக்குமதி செய்யப்படவில்லை";
-"ThisIsNotARecognizedServerDescriptionLong" = "இது அங்கீகரிக்கப்பட்ட பிட்வார்டன் சேவையகம் அல்ல. நீங்கள் உங்கள் வழங்குநருடன் சரிபார்க்க வேண்டும் அல்லது உங்கள் சேவையகத்தைப் புதுப்பிக்க வேண்டும்.";
+"ThisIsNotARecognizedServerDescriptionLong" = "இது அங்கீகரிக்கப்பட்ட JAM Vault சேவையகம் அல்ல. நீங்கள் உங்கள் வழங்குநருடன் சரிபார்க்க வேண்டும் அல்லது உங்கள் சேவையகத்தைப் புதுப்பிக்க வேண்டும்.";
 "LoginsImported" = "உள்நுழைவுகள் இறக்குமதி செய்யப்பட்டன";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "உங்கள் கணினியிலிருந்து உங்கள் இறக்குமதி செய்யப்பட்ட கடவுச்சொல் கோப்பை நீக்க நினைவில் கொள்ளுங்கள்.";
 "SomethingWentWrong" = "ஏதோ தவறு நடந்தது";
@@ -905,8 +905,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "உள்ளூரில் பதிவுகளை சேகரிக்கவும் ஆய்வு செய்யவும் தற்காலிகப் பதிவை இயக்கவும். இயக்கப்படும்போது, பயன்பாட்டு நிலைகள் மற்றும் நெட்வொர்க் அழைப்புகள் பதிவு செய்யப்படலாம்—உணர்திறன் வாய்ந்த பெட்டகத் தகவல் ஒருபோதும் பதிவு செய்யப்படாது.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "தொடங்க, ஒரு பதிவின் காலத்தை அமைக்கவும். ஏதேனும் சிக்கல்களை மீண்டும் உருவாக்கும் போது செயல்பாட்டைப் பிடிக்க உங்களுக்கு நேரம் கொடுக்கும் வகையில் இந்த காலத்திற்குப் பிறகு பதிவு தானாகவே அணைக்கப்படும்.";
 "LoggingDuration" = "பதிவு கால அளவு";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "பதிவுகள் 30 நாட்களுக்குப் பிறகு தானாகவே நீக்கப்படும். நீங்கள் பகிரும்போது மட்டுமே பிட்வார்டன் உங்கள் பதிவுத் தரவை அணுக முடியும்.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "என்ன பதிவு செய்யப்படுகிறது மற்றும் என்ன பதிவு செய்யப்படுவதில்லை என்பது பற்றிய விவரங்களுக்கு, **[பிட்வார்டன் உதவி மையத்திற்கு](%1$@)** செல்லவும்.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "பதிவுகள் 30 நாட்களுக்குப் பிறகு தானாகவே நீக்கப்படும். நீங்கள் பகிரும்போது மட்டுமே JAM IT & Design உங்கள் பதிவுத் தரவை அணுக முடியும்.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "என்ன பதிவு செய்யப்படுகிறது மற்றும் என்ன பதிவு செய்யப்படுவதில்லை என்பது பற்றிய விவரங்களுக்கு, **[JAM Vault உதவி மையத்திற்கு](%1$@)** செல்லவும்.";
 "ShowMore" = "மேலும் காட்டு";
 "ShowLess" = "குறைவாக காட்டு";
 "ItemNameX" = "பொருள் பெயர், %1$@";
@@ -942,7 +942,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "தயவுசெய்து உங்கள் அமைப்பு நிர்வாகியுடன் கீழே உள்ள டொமைனை உறுதிப்படுத்தவும்.\n\nமுக்கிய இணைப்பான் டொமைன்:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "இந்த பதிவை நீங்கள் உண்மையிலேயே நீக்க விரும்புகிறீர்களா?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "பதிவு செய்யப்பட்ட எல்லா பதிவுகளையும் நீங்கள் உண்மையிலேயே நீக்க விரும்புகிறீர்களா?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "இந்த கணக்கு விரைவில் நீக்கப்படும். பிட்வார்டனைப் தொடர்ந்து பயன்படுத்த %1$@ இல் உள்நுழையவும்.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "இந்த கணக்கு விரைவில் நீக்கப்படும். JAM Vault-ஐப் தொடர்ந்து பயன்படுத்த %1$@ இல் உள்நுழையவும்.";
 "AppSettings" = "பயன்பாட்டு அமைப்புகள்";
 "ViewFileSend" = "கோப்பு அனுப்புதலைப் பார்";
 "ViewTextSend" = "உரை அனுப்புதலைப் பார்";
@@ -966,7 +966,7 @@
 "LastEdited" = "கடைசியாக திருத்தப்பட்டது: %1$@";
 "PasswordLastUpdated" = "கடவுச்சொல் கடைசியாக புதுப்பிக்கப்பட்டது: %1$@";
 "DecryptionError" = "மறையாக்கத் திறத்தல் பிழை";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "பிட்வார்டனால் இந்த பெட்டகப் பொருளை மறையாக்கத் திறக்க முடியவில்லை. கூடுதல் தரவு இழப்பைத் தவிர்க்க இந்த பிழை அறிக்கையை நகலெடுத்து வாடிக்கையாளர் வெற்றியுடன் பகிரவும்.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "JAM Vault-ஆல் இந்த பெட்டகப் பொருளை மறையாக்கத் திறக்க முடியவில்லை. கூடுதல் தரவு இழப்பைத் தவிர்க்க இந்த பிழை அறிக்கையை நகலெடுத்து வாடிக்கையாளர் வெற்றியுடன் பகிரவும்.";
 "CopyErrorReport" = "பிழை அறிக்கையை நகலெடு";
 "ErrorCannotDecrypt" = "[பிழை: மறையாக்கத் திறக்க முடியாது]";
 "AccountsSyncedFromBitwardenApp" = "JAM Vault பயன்பாட்டிலிருந்து ஒத்திசைக்கப்பட்ட கணக்குகள்";
@@ -1037,7 +1037,7 @@
 "SelectAccount" = "கணக்கைத் தேர்ந்தெடுக்கவும்";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "கணக்குகள்";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "பிட்வார்டன் தன்னியக்க நிரப்பு பரிந்துரைகளை எவ்வாறு அடையாளம் காட்டுகிறது என்பதை URI பொருத்தக் கண்டறிதல் கட்டுப்படுத்துகிறது.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "JAM Vault தன்னியக்க நிரப்பு பரிந்துரைகளை எவ்வாறு அடையாளம் காட்டுகிறது என்பதை URI பொருத்தக் கண்டறிதல் கட்டுப்படுத்துகிறது.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "\"தொடங்குகிறது\\\" என்பது சான்றுகளை வெளிப்படுத்தும் அபாயத்தை அதிகரிக்கும் ஒரு மேம்பட்ட விருப்பமாகும்.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "\"ரெகுலர் எக்ஸ்பிரஷன்\\” என்பது ஒரு மேம்பட்ட விருப்பமாகும், இது தவறாகப் பயன்படுத்தினால் சான்றுகளை வெளிப்படுத்தும் அபாயத்தை அதிகரிக்கிறது.";
 "StartsWithAdvanced" = "(மேம்பட்டது) உடன் தொடங்குகிறது";

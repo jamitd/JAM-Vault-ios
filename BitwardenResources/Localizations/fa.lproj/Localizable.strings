@@ -680,7 +680,7 @@
 "EmailVerified" = "ایمیل تأیید شد";
 "AccountSuccessfullyCreated" = "حساب کاربری با موفقیت ایجاد شد!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "با ادامه دادن، شما با **[شرایط خدمات](%1$@)** و **[سیاست حفظ حریم خصوصی](%2$@)** موافقت می‌کنید";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "مشاوره، اطلاعیه‌ها و فرصت‌های پژوهشی را از JAM Vault در صندوق ورودی خود دریافت کنید. **[لغو اشتراک](%1$@)** در هر زمان امکان‌پذیر است.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "مشاوره، اطلاعیه‌ها و فرصت‌های پژوهشی را از JAM IT & Design در صندوق ورودی خود دریافت کنید. **[لغو اشتراک](%1$@)** در هر زمان امکان‌پذیر است.";
 "UserVerificationForPasskey" = "تأیید هویت کاربر برای کلید عبور";
 "ExploreTheGenerator" = "تولید کننده را بررسی کنید";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "با یک راهنمای قدم به قدم، بیشتر درباره ایجاد اطلاعات ورود امن بیاموزید.";
@@ -905,7 +905,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "فعال‌سازی ثبت موقت گزارش‌ها برای جمع‌آوری و بررسی محلی آن‌ها. پس از فعال شدن، وضعیت‌های برنامه و تماس‌های شبکه ممکن است ثبت شوند — اطلاعات حساس موجود در گاوصندوق هرگز ثبت نخواهد شد.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "برای شروع، مدت زمان ثبت گزارش را تعیین کنید. پس از این مدت، ثبت گزارش به‌طور خودکار غیرفعال می‌شود و در این زمان می‌توانید فعالیت‌ها را در هنگام تکرار مشکلات ثبت کنید.";
 "LoggingDuration" = "مدت زمان ثبت گزارش‌ها";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "گزارش‌ها به‌صورت خودکار پس از ۳۰ روز حذف می‌شوند. JAM Vault تنها زمانی می‌تواند به داده‌های گزارش شما دسترسی پیدا کند که خودتان آن‌ها را به اشتراک بگذارید.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "گزارش‌ها به‌صورت خودکار پس از ۳۰ روز حذف می‌شوند. JAM IT & Design تنها زمانی می‌تواند به داده‌های گزارش شما دسترسی پیدا کند که خودتان آن‌ها را به اشتراک بگذارید.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "برای اطلاعات بیشتر درباره اینکه چه مواردی ثبت می‌شوند و چه مواردی ثبت نمی‌شوند، به **[مرکز راهنمای JAM Vault](%1$@)** مراجعه کنید.";
 "ShowMore" = "نمایش بیشتر";
 "ShowLess" = "نمایش کمتر";

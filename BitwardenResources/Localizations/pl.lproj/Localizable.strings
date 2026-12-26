@@ -679,7 +679,7 @@
 "EmailVerified" = "Adres e-mail został zweryfikowany";
 "AccountSuccessfullyCreated" = "Konto zostało utworzone!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Kontynuując, akceptujesz **[Regulamin](%1$@)** i **[Politykę prywatności](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Otrzymuj porady, ogłoszenia i możliwości badawcze od JAM Vault na swoją skrzynkę odbiorczą. **[Anuluj subskrypcję](%1$@)** w dowolnym momencie.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Otrzymuj porady, ogłoszenia i możliwości badawcze od JAM IT & Design na swoją skrzynkę odbiorczą. **[Anuluj subskrypcję](%1$@)** w dowolnym momencie.";
 "UserVerificationForPasskey" = "Weryfikacja użytkownika dla klucza dostępu";
 "ExploreTheGenerator" = "Zobacz generator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Dowiedz się więcej o generowaniu bezpiecznych danych logowania.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Włącz tymczasowy rejestrowanie, aby zbierać i sprawdzać logi lokalnie. Po włączeniu tej opcji możliwe jest rejestrowanie stanów aplikacji i żądań sieciowych — żadnych poufnych informacji z sejfu.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Aby rozpocząć, ustaw czas rejestrowania logów. Rejestrowanie zostanie automatycznie wyłączone po tym okresie, dając czas na zapisanie aktywności podczas odtwarzania wszelkich problemów.";
 "LoggingDuration" = "Czas rejestrowania logów";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logi zostaną automatycznie usunięte po 30 dniach. JAM Vault może uzyskać dostęp do logów tylko wtedy, gdy je udostępnisz.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logi zostaną automatycznie usunięte po 30 dniach. JAM IT & Design może uzyskać dostęp do logów tylko wtedy, gdy je udostępnisz.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Szczegółowe informacje na temat tego, co jest, a co nie jest rejestrowane, możesz znaleźć w **[centrum pomocy JAM Vault](%1$@)**.";
 "ShowMore" = "Pokaż więcej";
 "ShowLess" = "Pokaż mniej";

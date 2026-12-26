@@ -680,7 +680,7 @@
 "EmailVerified" = "דוא\"ל אומת";
 "AccountSuccessfullyCreated" = "החשבון נוצר בהצלחה!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "על ידי המשך, אתה מסכים ל**[תנאי השימוש](%1$@)** ו**[מדיניות הפרטיות](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "קבל עצות, הכרזות, והזדמנויות מחקר מאת JAM Vault בדואר הנכנס שלך. **[בטל הרשמה](%1$@)** בכל עת.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "קבל עצות, הכרזות, והזדמנויות מחקר מאת JAM IT & Design בדואר הנכנס שלך. **[בטל הרשמה](%1$@)** בכל עת.";
 "UserVerificationForPasskey" = "אימות משתמש עבור מפתח גישה";
 "ExploreTheGenerator" = "גלה את המחולל";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "למד עוד על יצירת אישורי כניסה מאובטחים עם סיור מודרך.";
@@ -905,7 +905,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "אפשר תיעוד זמני כדי לאסוף ולבחון יומנים באופן מקומי. כאשר מופעל, מצבי היישום וקריאות רשת עשויות להיות מתועדות—לעולם לא מידע כספת רגיש.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "כדי להתחיל בעבודה, הגדר משך זמן תיעוד. התיעוד יכובה באופן אוטומטי לאחר תקופה זו, מה שנותן לך זמן כדי ללכוד פעילות בזמן שחזור בעיות כלשהן.";
 "LoggingDuration" = "משך זמן התיעוד";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "היומנים יימחקו באופן אוטומטי לאחר 30 ימים. JAM Vault יכול לגשת לנתוני היומנים שלך רק כאשר אתה משתף אותם.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "היומנים יימחקו באופן אוטומטי לאחר 30 ימים. JAM IT & Design יכול לגשת לנתוני היומנים שלך רק כאשר אתה משתף אותם.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "לפרטים על מה שמתועד ומה שלא מתועד, בקר את **[מרכז העזרה של JAM Vault](%1$@)**.";
 "ShowMore" = "הצג עוד";
 "ShowLess" = "הצג פחות";

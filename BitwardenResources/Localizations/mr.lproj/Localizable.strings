@@ -679,7 +679,7 @@
 "EmailVerified" = "ईमेल सत्यापित";
 "AccountSuccessfullyCreated" = "खाते यशस्वीरित्या तयार!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "सुरू ठेवल्यास, तुम्ही **[Terms of Service](%1$@)** आणि **[Privacy Policy](%2$@)** शी सहमत आहात";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM Vault कडून सल्ला, घोषणा आणि संशोधन संधी तुमच्या इनबॉक्समध्ये मिळवा. कधीही **[Unsubscribe](%1$@)** करा.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM IT & Design कडून सल्ला, घोषणा आणि संशोधन संधी तुमच्या इनबॉक्समध्ये मिळवा. कधीही **[Unsubscribe](%1$@)** करा.";
 "UserVerificationForPasskey" = "पासकीसाठी वापरकर्ता सत्यापन";
 "ExploreTheGenerator" = "जनरेटर एक्सप्लोर करा";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "मार्गदर्शित दौऱ्यासह सुरक्षित लॉगिन क्रेडेन्शियल्स तयार करण्याबद्दल अधिक जाणून घ्या.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "स्थानिक पातळीवर लॉग गोळा करण्यासाठी आणि तपासण्यासाठी तात्पुरते लॉगिंग सक्षम करा. सक्षम केल्यावर, अनुप्रयोग अवस्था आणि नेटवर्क कॉल्स लॉग केले जाऊ शकतात—कधीही संवेदनशील तिजोरी माहिती नाही.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "सुरू करण्यासाठी, लॉगिंग कालावधी सेट करा. या कालावधीनंतर लॉगिंग स्वयंचलितपणे बंद होईल, ज्यामुळे तुम्हाला कोणत्याही समस्या पुनरुत्पादित करताना क्रियाकलाप कॅप्चर करण्यासाठी वेळ मिळेल.";
 "LoggingDuration" = "लॉगिंग कालावधी";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "३० दिवसांनी लॉग स्वयंचलितपणे हटवले जातील. तुम्ही ते सामायिक केल्यावरच JAM Vault तुमच्या लॉग डेटामध्ये प्रवेश करू शकतो.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "३० दिवसांनी लॉग स्वयंचलितपणे हटवले जातील. तुम्ही ते सामायिक केल्यावरच JAM IT & Design तुमच्या लॉग डेटामध्ये प्रवेश करू शकतो.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "काय लॉग केले जाते आणि काय नाही याच्या तपशीलांसाठी, **[JAM Vault help center](%1$@)** ला भेट द्या.";
 "ShowMore" = "अधिक दाखवा";
 "ShowLess" = "कमी दाखवा";

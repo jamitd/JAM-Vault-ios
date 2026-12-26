@@ -679,7 +679,7 @@
 "EmailVerified" = "E-pos geverifieer";
 "AccountSuccessfullyCreated" = "Rekening suksesvol geskep!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Deur voort te gaan, stem u in tot die **[Diensbepalings](%1$@)** en **[Privaatheidsbeleid](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Ontvang advies, aankondigings en navorsingsgeleenthede van JAM Vault in u posbus. **[Teken uit](%1$@)** te eniger tyd.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Ontvang advies, aankondigings en navorsingsgeleenthede van JAM IT & Design in u posbus. **[Teken uit](%1$@)** te eniger tyd.";
 "UserVerificationForPasskey" = "Gebruikersverifikasie vir sleutelpas";
 "ExploreTheGenerator" = "Verken die genereerder";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Kom meer te wete oor die generering van veilige aanmeldingsbewyse met 'n begeleide toer.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktiveer tydelike logging om logs plaaslik te versamel en te inspekteer. Wanneer geaktiveer, kan programtoestande en netwerkoproepe gelog word—nooit sensitiewe kluisinligting nie.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Om te begin, stel 'n logduur. Logging sal outomaties afskakel na hierdie tydperk, wat u tyd gee om aktiwiteit vas te lê terwyl u enige probleme herhaal.";
 "LoggingDuration" = "Logduur";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logs sal outomaties na 30 dae uitgevee word. JAM Vault kan slegs toegang tot u logdata kry wanneer u dit deel.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logs sal outomaties na 30 dae uitgevee word. JAM IT & Design kan slegs toegang tot u logdata kry wanneer u dit deel.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Vir besonderhede oor wat wel en nie gelog word nie, besoek die **[JAM Vault-hulpsentrum](%1$@)**.";
 "ShowMore" = "Wys meer";
 "ShowLess" = "Wys minder";

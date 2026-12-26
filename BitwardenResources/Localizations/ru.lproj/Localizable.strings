@@ -679,7 +679,7 @@
 "EmailVerified" = "Email подтвержден";
 "AccountSuccessfullyCreated" = "Аккаунт успешно создан!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Продолжая, вы принимаете **[Условия использования](%1$@)** и **[Политику конфиденциальности](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Получайте советы, объявления и исследования от JAM Vault в свой почтовый ящик. **[Отписаться](%1$@)** можно в любое время.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Получайте советы, объявления и исследования от JAM IT & Design в свой почтовый ящик. **[Отписаться](%1$@)** можно в любое время.";
 "UserVerificationForPasskey" = "Верификация пользователя по passskey";
 "ExploreTheGenerator" = "Исследуйте генератор";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Узнайте больше о создании надежных учетных данных, просмотрев гид.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Включите временное логирование для сбора и изучения логов локально. Если эта опция включена, в журнал могут записываться состояния приложений и сетевые вызовы, но не конфиденциальная информация хранилища.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Чтобы начать работу, задайте продолжительность записи логов. По истечении этого периода запись логов автоматически отключится, что обеспечит вам возможность зафиксировать действия при воспроизведении любых проблем.";
 "LoggingDuration" = "Продолжительность записи логов";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Логи автоматически удаляются через 30 дней. JAM Vault может получить доступ к данным журнала только в том случае, если вы их предоставите.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Логи автоматически удаляются через 30 дней. JAM IT & Design может получить доступ к данным журнала только в том случае, если вы их предоставите.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Для получения подробной информации о том, что логируется, а что нет, посетите **[Справочный центр JAM Vault](%1$@)**.";
 "ShowMore" = "Больше";
 "ShowLess" = "Меньше";

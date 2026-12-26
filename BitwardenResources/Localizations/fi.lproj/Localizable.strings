@@ -679,7 +679,7 @@
 "EmailVerified" = "Sähköpostiosoite on vahvistettu";
 "AccountSuccessfullyCreated" = "Tilin luonti onnistui!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Jatkamalla hyväksyt **[Käyttöehdot](%1$@)** ja **[Tietosuojakäytännön](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Saat JAM Vaultilta neuvoja, ilmoituksia ja tutkimusmahdollisuuksia postilaatikkoosi. **[Peru tilaus](%1$@)** milloin tahansa.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Saat JAM IT & Designilta neuvoja, ilmoituksia ja tutkimusmahdollisuuksia postilaatikkoosi. **[Peru tilaus](%1$@)** milloin tahansa.";
 "UserVerificationForPasskey" = "Vahvista pääsyavaimen käyttö";
 "ExploreTheGenerator" = "Tutustu generaattoriin";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Tutustu opastetusti turvallisten kirjautumistietojen luontiin.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktivoi tilapäinen lokikirjaus paikallista tallennusta ja tarkastelua varten. Kun käytössä, sovelluksen tilat ja verkkopyynnöt saatetaan kirjata – ei koskaan arkaluonteisia holvin tietoja.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Aloita asettamalla kirjauksen kesto. Kirjaus päättyy automaattisesti tämän ajan kuluttua, antaen sinulla aikaa mahdollisten ongelmien toistoon ja niihin johtaneiden tapahtumien tallennukseen.";
 "LoggingDuration" = "Lokikirjauksen kesto";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. JAM Vault voi tarkastella lokitietojasi vain, jos jaat ne.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. JAM IT & Design voi tarkastella lokitietojasi vain, jos jaat ne.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Näet lokiin kirjatattavat tiedot **[JAM Vaultin tukikeskuksesta](%1$@)**.";
 "ShowMore" = "Näytä enemmän";
 "ShowLess" = "Näytä vähemmän";

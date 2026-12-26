@@ -679,7 +679,7 @@
 "EmailVerified" = "Email пацверджаны";
 "AccountSuccessfullyCreated" = "Уліковы запіс паспяхова створаны!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Працягваючы, вы згаджаецеся з **[Умовамі абслугоўвання](%1$@)** і **[Палітыкай прыватнасці](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Атрымлівайце парады, аб'явы і магчымасці даследаванняў ад JAM Vault у сваю паштоўку. **[Адпісацца](%1$@)** можна ў любы час.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Атрымлівайце парады, аб'явы і магчымасці даследаванняў ад JAM IT & Design у сваю паштоўку. **[Адпісацца](%1$@)** можна ў любы час.";
 "UserVerificationForPasskey" = "Праверка карыстальніка для ключа доступу";
 "ExploreTheGenerator" = "Даследаваць генератар";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Даведайцеся больш пра стварэнне бяспечных уліковых дадзеных з дапамогай экскурсіі.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Уключыце часовае лагаванне, каб збіраць і праглядаць лагі лакальна. Пры ўключэнні могуць лагавацца станы праграмы і сеткавыя выклікі — ніколі канфідэнцыйная інфармацыя з сховішча.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Каб пачаць, усталюйце працягласць лагавання. Лагаванне аўтаматычна выключыцца пасля гэтага перыяду, даючы вам час зафіксаваць актыўнасць падчас узнаўлення праблем.";
 "LoggingDuration" = "Працягласць лагавання";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Лагі будуць аўтаматычна выдалены праз 30 дзён. JAM Vault можа атрымаць доступ да вашых лагаў толькі калі вы імі падзяліцеся.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Лагі будуць аўтаматычна выдалены праз 30 дзён. JAM IT & Design можа атрымаць доступ да вашых лагаў толькі калі вы імі падзяліцеся.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Падрабязней пра тое, што лагуецца, а што не, глядзіце ў **[Цэнтры дапамогі JAM Vault](%1$@)**.";
 "ShowMore" = "Паказаць яшчэ";
 "ShowLess" = "Паказаць менш";

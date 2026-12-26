@@ -679,7 +679,7 @@
 "EmailVerified" = "Surel telah diverifikasi";
 "AccountSuccessfullyCreated" = "Akun berhasil dibuat!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Dengan melanjutkan, Anda menyetujui **[Ketentuan Layanan](%1$@)** dan **[Kebijakan Privasi](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Dapatkan saran, pengumuman, dan peluang riset dari JAM Vault di kotak masuk Anda. **[Berhenti berlangganan](%1$@)** kapan saja.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Dapatkan saran, pengumuman, dan peluang riset dari JAM IT & Design di kotak masuk Anda. **[Berhenti berlangganan](%1$@)** kapan saja.";
 "UserVerificationForPasskey" = "Verifikasi pengguna untuk kunci sandi";
 "ExploreTheGenerator" = "Jelajahi pembuat sandi";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Pelajari lebih lanjut tentang membuat kredensial login yang aman dengan tur panduan.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktifkan pencatatan sementara untuk mengumpulkan dan memeriksa log secara lokal. Saat diaktifkan, status aplikasi dan panggilan jaringan mungkin dicatat—tidak pernah termasuk informasi brankas yang sensitif.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Untuk memulai, atur durasi pencatatan. Pencatatan akan otomatis berhenti setelah periode ini, memberi Anda waktu untuk menangkap aktivitas saat mereproduksi masalah.";
 "LoggingDuration" = "Durasi pencatatan log";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Log akan otomatis dihapus setelah 30 hari. JAM Vault hanya dapat mengakses data log Anda ketika Anda membagikannya.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Log akan otomatis dihapus setelah 30 hari. JAM IT & Design hanya dapat mengakses data log Anda ketika Anda membagikannya.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Untuk detail tentang apa yang dicatat dan tidak, kunjungi **[pusat bantuan JAM Vault](%1$@)**.";
 "ShowMore" = "Lihat selengkapnya";
 "ShowLess" = "Lihat lebih sedikit";

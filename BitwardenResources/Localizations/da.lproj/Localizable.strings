@@ -679,7 +679,7 @@
 "EmailVerified" = "E-mail bekræftet";
 "AccountSuccessfullyCreated" = "Kontoen er hermed oprettet!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Ved at fortsætte, accepterer du **[Vilkår for Tjeneste](%1$@)** og **[Fortrolighedspolitik](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, bekendtgørelser og forskningsmuligheder fra JAM Vault i indbakken. **[Afmeld](%1$@)** til enhver tid.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, bekendtgørelser og forskningsmuligheder fra JAM IT & Design i indbakken. **[Afmeld](%1$@)** til enhver tid.";
 "UserVerificationForPasskey" = "Brugerbekræftelse for adgangsnøgle";
 "ExploreTheGenerator" = "Tjek generatoren ud";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Find ud af mere om generering af sikre loginoplysninger med en guidet tur.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktivér midlertidig logning for at indsamle og inspicere logs lokalt. Når aktiveret, kan applikationstilstande og netværkskald blive logget – aldrig følsomme vault-oplysninger.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "For at komme i gang skal du indstille en logningsvarighed. Logningen slukker automatisk efter denne periode, hvilket giver dig tid til at indfange aktivitet, mens du gengiver eventuelle problemer.";
 "LoggingDuration" = "Logningsvarighed";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logs slettes automatisk efter 30 dage. JAM Vault har kun adgang til dine logdata, når du deler dem.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logs slettes automatisk efter 30 dage. JAM IT & Design har kun adgang til dine logdata, når du deler dem.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "For detaljer om, hvad der logges og ikke logges, besøg **[JAM Vault hjælpecenter](%1$@)**.";
 "ShowMore" = "Vis mere";
 "ShowLess" = "Vis mindre";

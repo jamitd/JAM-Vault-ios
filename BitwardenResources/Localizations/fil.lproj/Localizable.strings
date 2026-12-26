@@ -679,7 +679,7 @@
 "EmailVerified" = "Na-verify ang email";
 "AccountSuccessfullyCreated" = "Matagumpay na nagawa ang account!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Sa pagpapatuloy, sumasang-ayon ka sa **[Terms of Service](%1$@)** at **[Privacy Policy](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Makatanggap ng mga payo, anunsyo, at mga pagkakataon sa pananaliksik mula sa JAM Vault sa iyong inbox. **[Mag-unsubscribe](%1$@)** anumang oras.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Makatanggap ng mga payo, anunsyo, at mga pagkakataon sa pananaliksik mula sa JAM IT & Design sa iyong inbox. **[Mag-unsubscribe](%1$@)** anumang oras.";
 "UserVerificationForPasskey" = "Pag-verify ng user para sa passkey";
 "ExploreTheGenerator" = "Tuklasin ang generator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Matuto pa tungkol sa pagbuo ng mga secure na kredensyal sa pag-login sa pamamagitan ng isang guided tour.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "I-enable ang pansamantalang pag-log upang mangolekta at siyasatin ang mga log nang lokal. Kapag naka-enable, maaaring ma-log ang mga estado ng application at mga network call—hindi kailanman sensitibong impormasyon ng baul.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Upang magsimula, magtakda ng tagal ng pag-log. Awtomatikong mag-o-off ang pag-log pagkatapos ng panahong ito, na nagbibigay sa iyo ng oras upang makuha ang aktibidad habang ginagaya ang anumang mga isyu.";
 "LoggingDuration" = "Tagal ng pag-log";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Awtomatikong tatanggalin ang mga log pagkatapos ng 30 araw. Ang JAM Vault ay makaka-access lamang sa iyong log data kapag ibinahagi mo ito.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Awtomatikong tatanggalin ang mga log pagkatapos ng 30 araw. Ang JAM IT & Design ay makaka-access lamang sa iyong log data kapag ibinahagi mo ito.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Para sa mga detalye kung ano ang nalo-log at hindi, bisitahin ang **[JAM Vault help center](%1$@)**.";
 "ShowMore" = "Ipakita pa";
 "ShowLess" = "Ipakita ang mas kaunti";

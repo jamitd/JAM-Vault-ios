@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Optic ID দিয়ে আনলক করুন";
 "UnlockWithPIN" = "PIN কোড দিয়ে আনলক করুন";
 "VerificationCode" = "যাচাইকরণ কোড";
-"WebVault" = "বিটওয়ার্ডেন ওয়েব ভল্ট";
+"WebVault" = "JAM Vault ওয়েব ভল্ট";
 "Items" = "আইটেম";
 "ExtensionActivated" = "এক্সটেনশন সক্রিয় করা হয়েছে!";
 "ItemsForUri" = "%1$@ এর জন্য আইটেম";
@@ -679,7 +679,7 @@
 "EmailVerified" = "ইমেল যাচাই করা হয়েছে";
 "AccountSuccessfullyCreated" = "অ্যাকাউন্ট সফলভাবে তৈরি করা হয়েছে!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "চালিয়ে যাওয়ার মাধ্যমে, আপনি **[পরিষেবার শর্তাবলী](%1$@)** এবং **[গোপনীয়তা নীতি](%2$@)**-তে সম্মত হন";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "আপনার ইনবক্সে JAM Vault থেকে পরামর্শ, ঘোষণা এবং গবেষণার সুযোগ পান। যেকোনো সময় **[আনসাবস্ক্রাইব](%1$@)** করুন।";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "আপনার ইনবক্সে JAM IT & Design থেকে পরামর্শ, ঘোষণা এবং গবেষণার সুযোগ পান। যেকোনো সময় **[আনসাবস্ক্রাইব](%1$@)** করুন।";
 "UserVerificationForPasskey" = "পাসকীর জন্য ব্যবহারকারী যাচাইকরণ";
 "ExploreTheGenerator" = "জেনারেটর অন্বেষণ করুন";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "একটি গাইডেড ট্যুরের মাধ্যমে সুরক্ষিত লগইন শংসাপত্র তৈরি সম্পর্কে আরও জানুন।";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "স্থানীয়ভাবে লগ সংগ্রহ এবং পরিদর্শন করতে অস্থায়ী লগিং সক্ষম করুন। সক্ষম করা হলে, অ্যাপ্লিকেশন অবস্থা এবং নেটওয়ার্ক কলগুলি লগ হতে পারে—কখনও সংবেদনশীল ভল্ট তথ্য নয়।";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "শুরু করতে, একটি লগিং সময়কাল সেট করুন। এই সময়কালের পরে লগিং স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যাবে, যেকোনো সমস্যা পুনরুত্পাদন করার সময় কার্যকলাপ ক্যাপচার করার জন্য আপনাকে সময় দেবে।";
 "LoggingDuration" = "লগিং সময়কাল";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "লগগুলি 30 দিন পরে স্বয়ংক্রিয়ভাবে মুছে ফেলা হবে। JAM Vault শুধুমাত্র তখনই আপনার লগ ডেটা অ্যাক্সেস করতে পারে যখন আপনি এটি শেয়ার করেন।";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "লগগুলি 30 দিন পরে স্বয়ংক্রিয়ভাবে মুছে ফেলা হবে। JAM IT & Design শুধুমাত্র তখনই আপনার লগ ডেটা অ্যাক্সেস করতে পারে যখন আপনি এটি শেয়ার করেন।";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "কী লগ করা হয় এবং কী হয় না তার বিবরণের জন্য, **[JAM Vault সহায়তা কেন্দ্র](%1$@)** দেখুন।";
 "ShowMore" = "আরও দেখান";
 "ShowLess" = "কম দেখান";

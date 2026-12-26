@@ -3,7 +3,7 @@
 "AddFolder" = "ಫೋಲ್ಡರ್ ಸೇರಿಸಿ";
 "AnErrorHasOccurred" = "ದೋಷ ಸಂಭವಿಸಿದೆ";
 "Back" = "ಹಿಂದಕ್ಕೆ";
-"Bitwarden" = "ಬಿಟ್ವಾರ್ಡೆನ್";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "ರದ್ದು";
 "Copy" = "ನಕಲಿಸಿ";
 "CopyLicenseNumber" = "ಲೈಸೆನ್ಸ್ ಸಂಖ್ಯೆಯನ್ನು ನಕಲಿಸಿ";
@@ -94,16 +94,16 @@
 "CreatingAccount" = "ಖಾತೆಯನ್ನು ರಚಿಸಲಾಗುತ್ತಿದೆ…";
 "EditItem" = "ವಸ್ತುಗಳನ್ನು ಸಂಪಾದಿಸಿ";
 "EnableAutomaticSyncing" = "ಸ್ವಯಂಚಾಲಿತ ಸಿಂಕ್ ಮಾಡುವುದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ";
-"EnterEmailForHint" = "ವಿಸ್ತರಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು ಮೆನುವಿನಲ್ಲಿರುವ ಬಿಟ್‌ವಾರ್ಡೆನ್ ಐಕಾನ್ ಟ್ಯಾಪ್ ಮಾಡಿ.";
+"EnterEmailForHint" = "ವಿಸ್ತರಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು ಮೆನುವಿನಲ್ಲಿರುವ JAM Vault ಐಕಾನ್ ಟ್ಯಾಪ್ ಮಾಡಿ.";
 "ReactivateAppExtension" = "ಅಪ್ಲಿಕೇಶನ್ ವಿಸ್ತರಣೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ";
 "ExtensionAlmostDone" = "ಬಹುತೇಕ ಮುಗಿದಿದೆ!";
 "ExtensionEnable" = "ಅಪ್ಲಿಕೇಶನ್ ವಿಸ್ತರಣೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ";
-"ExtensionInSafari" = "ಸಫಾರಿ ಯಲ್ಲಿ, ಹಂಚಿಕೆ ಐಕಾನ್ ಬಳಸಿ ಬಿಟ್‌ವಾರ್ಡೆನ್ ಅನ್ನು ಹುಡುಕಿ (ಸುಳಿವು: ಮೆನುವಿನ ಕೆಳಗಿನ ಸಾಲಿನಲ್ಲಿ ಬಲಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ).";
+"ExtensionInSafari" = "ಸಫಾರಿ ಯಲ್ಲಿ, ಹಂಚಿಕೆ ಐಕಾನ್ ಬಳಸಿ JAM Vault ಅನ್ನು ಹುಡುಕಿ (ಸುಳಿವು: ಮೆನುವಿನ ಕೆಳಗಿನ ಸಾಲಿನಲ್ಲಿ ಬಲಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ).";
 "ExtensionInstantAccess" = "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ಗಳಿಗೆ ತ್ವರಿತ ಪ್ರವೇಶವನ್ನು ಪಡೆಯಿರಿ!";
 "ExtensionReady" = "ನೀವು ಲಾಗಿನ್ ಮಾಡಲು ಸಿದ್ಧರಾಗಿದ್ದೀರಿ!";
 "ExtensionSetup" = "ನಿಮ್ಮ ಲಾಗಿನ್‌ಗಳನ್ನು ಈಗ ಸಫಾರಿ, ಕ್ರೋಮ್ ಮತ್ತು ಇತರ ಬೆಂಬಲಿತ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಂದ ಸುಲಭವಾಗಿ ಪ್ರವೇಶಿಸಬಹುದು.";
-"ExtensionSetup2" = "ಸಫಾರಿ ಮತ್ತು ಕ್ರೋಮ್‌ನಲ್ಲಿ, ಹಂಚಿಕೆ ಐಕಾನ್ ಬಳಸಿ ಬಿಟ್‌ವಾರ್ಡೆನ್ ಅನ್ನು ಹುಡುಕಿ (ಸುಳಿವು: ಹಂಚಿಕೆ ಮೆನುವಿನ ಕೆಳಗಿನ ಸಾಲಿನಲ್ಲಿ ಬಲಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ).";
-"ExtensionTapIcon" = "ವಿಸ್ತರಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು ಮೆನುವಿನಲ್ಲಿರುವ ಬಿಟ್‌ವಾರ್ಡೆನ್ ಐಕಾನ್ ಟ್ಯಾಪ್ ಮಾಡಿ.";
+"ExtensionSetup2" = "ಸಫಾರಿ ಮತ್ತು ಕ್ರೋಮ್‌ನಲ್ಲಿ, ಹಂಚಿಕೆ ಐಕಾನ್ ಬಳಸಿ JAM Vault ಅನ್ನು ಹುಡುಕಿ (ಸುಳಿವು: ಹಂಚಿಕೆ ಮೆನುವಿನ ಕೆಳಗಿನ ಸಾಲಿನಲ್ಲಿ ಬಲಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ).";
+"ExtensionTapIcon" = "ವಿಸ್ತರಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು ಮೆನುವಿನಲ್ಲಿರುವ JAM Vault ಐಕಾನ್ ಟ್ಯಾಪ್ ಮಾಡಿ.";
 "ExtensionTurnOn" = "Safari ಮತ್ತು ಇತರ ಅಪ್ಲಿಕೇಶನ್ಗಳಲ್ಲಿ JAM Vault ಅನ್ನು ಆನ್ ಮಾಡಲು, ಮೆನುವಿನ ಕೆಳಗಿನ ಸಾಲಿನಲ್ಲಿರುವ “ಹೆಚ್ಚು” ಐಕಾನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.";
 "Favorite" = "ಮೆಚ್ಚಿನ";
 "Fingerprint" = "ಫಿಂಗರ್‌ಪ್ರಿಂಟ್";
@@ -147,7 +147,7 @@
 "UnlockWithOpticID" = "Optic ID ಯೊಂದಿಗೆ ಅನ್ಲಾಕ್ ಮಾಡಿ";
 "UnlockWithPIN" = "ಪಿನ್ ಕೋಡ್‌ನೊಂದಿಗೆ ಅನ್ಲಾಕ್ ಮಾಡಿ";
 "VerificationCode" = "ಪರಿಶೀಲನಾ ಕೋಡ್‌ಗಳು";
-"WebVault" = "ಬಿಟ್ವಾರ್ಡೆನ್ ವೆಬ್ ವಾಲ್ಟ್";
+"WebVault" = "JAM Vault ವೆಬ್ ವಾಲ್ಟ್";
 "Items" = "ಐಟಂಗಳು";
 "ExtensionActivated" = "ವಿಸ್ತರಣೆ ಸಕ್ರಿಯಗೊಂಡಿದೆ!";
 "ItemsForUri" = "%1$@ಗಾಗಿ ಐಟಂಗಳು";
@@ -200,7 +200,7 @@
 "EnvironmentSaved" = "ಪರಿಸರ URL ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ.";
 "IdentityUrl" = "ಗುರುತಿನ ಸರ್ವರ್ URL";
 "SelfHostedEnvironment" = "ಸ್ವಯಂ ಆತಿಥೇಯ ಪರಿಸರ";
-"SelfHostedEnvironmentFooter" = "ನಿಮ್ಮ ಆನ್-ಪ್ರಮೇಯ ಹೋಸ್ಟ್ ಮಾಡಿದ ಬಿಟ್‌ವಾರ್ಡೆನ್ ಸ್ಥಾಪನೆಯ ಮೂಲ URL ಅನ್ನು ನಿರ್ದಿಷ್ಟಪಡಿಸಿ.";
+"SelfHostedEnvironmentFooter" = "ನಿಮ್ಮ ಆನ್-ಪ್ರಮೇಯ ಹೋಸ್ಟ್ ಮಾಡಿದ JAM Vault ಸ್ಥಾಪನೆಯ ಮೂಲ URL ಅನ್ನು ನಿರ್ದಿಷ್ಟಪಡಿಸಿ.";
 "ServerUrl" = "ಸರ್ವರ್ URL";
 "WebVaultUrl" = "ವೆಬ್ ವಾಲ್ಟ್ ಸರ್ವರ್ URL";
 "CustomFields" = "ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರಗಳು";
@@ -680,7 +680,7 @@
 "EmailVerified" = "ಇಮೇಲ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ";
 "AccountSuccessfullyCreated" = "ಖಾತೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಚಿಸಲಾಗಿದೆ!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "ಮುಂದುವರಿಯುವ ಮೂಲಕ, ನೀವು **[ಸೇವಾ ನಿಯಮಗಳು](%1$@)** ಮತ್ತು **[ಗೌಪ್ಯತಾ ನೀತಿ](%2$@)** ಗೆ ಸಮ್ಮತಿಸುತ್ತೀರಿ";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "ನಿಮ್ಮ ಇನ್ಬಾಕ್ಸ್ನಲ್ಲಿ JAM Vault ನಿಂದ ಸಲಹೆ, ಘೋಷಣೆಗಳು ಮತ್ತು ಸಂಶೋಧನಾ ಅವಕಾಶಗಳನ್ನು ಪಡೆಯಿರಿ. ಯಾವುದೇ ಸಮಯದಲ್ಲಿ **[ಅನ್ಸಬ್ಸ್ಕ್ರೈಬ್](%1$@)** ಮಾಡಿ.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "ನಿಮ್ಮ ಇನ್ಬಾಕ್ಸ್ನಲ್ಲಿ JAM IT & Design ನಿಂದ ಸಲಹೆ, ಘೋಷಣೆಗಳು ಮತ್ತು ಸಂಶೋಧನಾ ಅವಕಾಶಗಳನ್ನು ಪಡೆಯಿರಿ. ಯಾವುದೇ ಸಮಯದಲ್ಲಿ **[ಅನ್ಸಬ್ಸ್ಕ್ರೈಬ್](%1$@)** ಮಾಡಿ.";
 "UserVerificationForPasskey" = "ಪಾಸ್ಕೀಗಾಗಿ ಬಳಕೆದಾರ ಪರಿಶೀಲನೆ";
 "ExploreTheGenerator" = "ಜನರೇಟರ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "ಮಾರ್ಗದರ್ಶಿತ ಪ್ರವಾಸದೊಂದಿಗೆ ಸುರಕ್ಷಿತ ಲಾಗಿನ್ ರುಜುವಾತುಗಳನ್ನು ರಚಿಸುವ ಬಗ್ಗೆ ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ.";
@@ -905,7 +905,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "ಲಾಗ್ಗಳನ್ನು ಸ್ಥಳೀಯವಾಗಿ ಸಂಗ್ರಹಿಸಲು ಮತ್ತು ಪರಿಶೀಲಿಸಲು ತಾತ್ಕಾಲಿಕ ಲಾಗಿಂಗ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ. ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ಅಪ್ಲಿಕೇಶನ್ ಸ್ಥಿತಿಗಳು ಮತ್ತು ನೆಟ್ವರ್ಕ್ ಕರೆಗಳನ್ನು ಲಾಗ್ ಮಾಡಬಹುದು—ಸೂಕ್ಷ್ಮ ವಾಲ್ಟ್ ಮಾಹಿತಿಯನ್ನು ಎಂದಿಗೂ ಅಲ್ಲ.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "ಪ್ರಾರಂಭಿಸಲು, ಲಾಗಿಂಗ್ ಅವಧಿಯನ್ನು ಹೊಂದಿಸಿ. ಈ ಅವಧಿಯ ನಂತರ ಲಾಗಿಂಗ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಫ್ ಆಗುತ್ತದೆ, ಯಾವುದೇ ಸಮಸ್ಯೆಗಳನ್ನು ಪುನರುತ್ಪಾದಿಸುವಾಗ ಚಟುವಟಿಕೆಯನ್ನು ಸೆರೆಹಿಡಿಯಲು ನಿಮಗೆ ಸಮಯವನ್ನು ನೀಡುತ್ತದೆ.";
 "LoggingDuration" = "ಲಾಗಿಂಗ್ ಅವಧಿ";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ಲಾಗ್ಗಳನ್ನು 30 ದಿನಗಳ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ. ನೀವು ಅದನ್ನು ಹಂಚಿಕೊಂಡಾಗ ಮಾತ್ರ JAM Vault ನಿಮ್ಮ ಲಾಗ್ ಡೇಟಾವನ್ನು ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ಲಾಗ್ಗಳನ್ನು 30 ದಿನಗಳ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ. ನೀವು ಅದನ್ನು ಹಂಚಿಕೊಂಡಾಗ ಮಾತ್ರ JAM IT & Design ನಿಮ್ಮ ಲಾಗ್ ಡೇಟಾವನ್ನು ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "ಏನು ಲಾಗ್ ಮಾಡಲಾಗಿದೆ ಮತ್ತು ಲಾಗ್ ಮಾಡಲಾಗಿಲ್ಲ ಎಂಬುದರ ವಿವರಗಳಿಗಾಗಿ, **[JAM Vault ಸಹಾಯ ಕೇಂದ್ರ](%1$@)** ಗೆ ಭೇಟಿ ನೀಡಿ.";
 "ShowMore" = "ಹೆಚ್ಚು ತೋರಿಸು";
 "ShowLess" = "ಕಡಿಮೆ ತೋರಿಸು";

@@ -679,7 +679,7 @@
 "EmailVerified" = "Az email cím ellenőrzésre került.";
 "AccountSuccessfullyCreated" = "A fiók sikeresen létrehozásra került.";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "A folytatással elfogadjuk a **[Használati feltételeket](%1$@)** és az **[Adatvédelmi szabályokat](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Tanácsokat, bejelentéseket és kutatási lehetőségeket kaphatunk a JAM Vaulttől a postaládába. **[Leiratkozás](%1$@)** bármikor.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Tanácsokat, bejelentéseket és kutatási lehetőségeket kaphatunk a JAM IT & Designtól a postaládába. **[Leiratkozás](%1$@)** bármikor.";
 "UserVerificationForPasskey" = "Használjon megerősítést a belépőkulcshoz";
 "ExploreTheGenerator" = "A generátor felfedezése";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Tudjunk meg többet a biztonságos bejelentkezési hitelesítő adatok létrehozásáról egy vezetett bemutatóval.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "Mesterjelszó (kötelező)";
 "RetypeMasterPasswordRequired" = "Mesterjelszó ismételt megadása (kötelező)";
 "RetypeNewMasterPasswordRequired" = "Mesterjelszó ismételt megadása (kötelező)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "A Bitward nem tudja visszaállítani az elveszett vagy elfelejtett mesterjelszót.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "A JAM Vault nem tudja visszaállítani az elveszett vagy elfelejtett mesterjelszót.";
 "LearnAboutWaysToPreventAccountLockout" = "További információ a fiókzárolás megelőzésének módjairól";
 "RestartRegistration" = "Regisztráció újra indítása";
 "Expired" = "Lejárt";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Az ideiglenes naplózás engedélyezése a naplók helyi gyűjtéséhez és ellenőrzéséhez. Ha engedélyezve van, előfordulhat, hogy az alkalmazások állapotai és a hálózati hívások naplózásra kerülnek – soha nem érzékeny széf információk.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "A kezdéshez állítsuk be a naplózás időtartamát. A naplózás ezen időszak letelte után automatikusan kikapcsol, így időt hagyva a tevékenységek rögzítésére a problémákat reprodukálása mellett.";
 "LoggingDuration" = "Naplózási időtartaam";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "A naplók 30 nap elteltével automatikusan törlődnek. A JAM Vault csak akkor fér hozzá a naplóadatokhoz, ha megosztjuk vele azokat.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "A naplók 30 nap elteltével automatikusan törlődnek. A JAM IT & Design csak akkor fér hozzá a naplóadatokhoz, ha megosztjuk vele azokat.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "A naplózott és nem naplózott részletekért keressük fel a **[JAM Vault súgóját](%1$@)**.";
 "ShowMore" = "Több mutatása";
 "ShowLess" = "Kevesebb mutatása";

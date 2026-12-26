@@ -679,7 +679,7 @@
 "EmailVerified" = "इमेल प्रमाणित गरियो";
 "AccountSuccessfullyCreated" = "खाता सफलतापूर्वक सिर्जना गरियो!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "जारी राखेर, तपाईं **[सेवा सर्तहरू](%1$@)** र **[गोपनीयता नीति](%2$@)** मा सहमत हुनुहुन्छ";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM Vault बाट सल्लाह, घोषणाहरू, र अनुसन्धान अवसरहरू आफ्नो इनबक्समा प्राप्त गर्नुहोस्। कुनै पनि समयमा **[सदस्यता रद्द गर्नुहोस्](%1$@)**।";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "JAM IT & Design बाट सल्लाह, घोषणाहरू, र अनुसन्धान अवसरहरू आफ्नो इनबक्समा प्राप्त गर्नुहोस्। कुनै पनि समयमा **[सदस्यता रद्द गर्नुहोस्](%1$@)**।";
 "UserVerificationForPasskey" = "पासकीको लागि प्रयोगकर्ता प्रमाणीकरण";
 "ExploreTheGenerator" = "जेनरेटर अन्वेषण गर्नुहोस्";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "निर्देशित यात्राको साथ सुरक्षित लगइन प्रमाणहरू उत्पन्न गर्ने बारे थप जान्नुहोस्।";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "लगहरू स्थानीय रूपमा सङ्कलन र निरीक्षण गर्न अस्थायी लगिङ सक्षम गर्नुहोस्। सक्षम गर्दा, एप्लिकेसन अवस्थाहरू र नेटवर्क कलहरू लग गर्न सकिन्छ—कहिल्यै संवेदनशील भल्ट जानकारी होइन।";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "सुरु गर्न, लगिङ अवधि सेट गर्नुहोस्। यस अवधि पछि लगिङ स्वचालित रूपमा बन्द हुनेछ, जसले तपाईंलाई कुनै पनि समस्या पुन: उत्पन्न गर्दा गतिविधि क्याप्चर गर्न समय दिन्छ।";
 "LoggingDuration" = "लगिङ अवधि";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "३० दिन पछि लगहरू स्वचालित रूपमा मेटिनेछन्। JAM Vault ले तपाईंको लग डाटा तपाईंले साझेदारी गर्दा मात्र पहुँच गर्न सक्छ।";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "३० दिन पछि लगहरू स्वचालित रूपमा मेटिनेछन्। JAM IT & Design ले तपाईंको लग डाटा तपाईंले साझेदारी गर्दा मात्र पहुँच गर्न सक्छ।";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "के लग गरिन्छ र के गरिँदैन भन्ने विवरणको लागि, **[JAM Vault सहायता केन्द्र](%1$@)** मा जानुहोस्।";
 "ShowMore" = "थप देखाउनुहोस्";
 "ShowLess" = "कम देखाउनुहोस्";

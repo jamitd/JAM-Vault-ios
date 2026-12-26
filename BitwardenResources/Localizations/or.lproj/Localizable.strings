@@ -679,7 +679,7 @@
 "EmailVerified" = "ଇମେଲ ଯାଞ୍ଚ";
 "AccountSuccessfullyCreated" = "ଖାତା ସଫଳତାର ସହ ତିଆରି!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "ଜାରି ରଖିବା ଦ୍ୱାରା, ଆପଣ **[ସେବା ଶର୍ତ୍ତ](%1$@)** ଏବଂ **[ଗୋପନୀୟତା ନୀତି](%2$@)** ରେ ସହମତ।";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "ଆପଣଙ୍କ ଇନବକ୍ସରେ JAM Vault ଠାରୁ ପରାମର୍ଶ, ଘୋଷଣା, ଏବଂ ଗବେଷଣା ସୁଯୋଗ ପାଆନ୍ତୁ। ଯେ କୌଣସି ସମୟରେ **[ସବସ୍କ୍ରିପସନ୍ ବନ୍ଦ](%1$@)** କରନ୍ତୁ।";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "ଆପଣଙ୍କ ଇନବକ୍ସରେ JAM IT & Design ଠାରୁ ପରାମର୍ଶ, ଘୋଷଣା, ଏବଂ ଗବେଷଣା ସୁଯୋଗ ପାଆନ୍ତୁ। ଯେ କୌଣସି ସମୟରେ **[ସବସ୍କ୍ରିପସନ୍ ବନ୍ଦ](%1$@)** କରନ୍ତୁ।";
 "UserVerificationForPasskey" = "ପାସକୀ ପାଇଁ ବ୍ୟବହାରକାରୀ ଯାଞ୍ଚ";
 "ExploreTheGenerator" = "ଜେନେରେଟର୍ ଅନୁସନ୍ଧାନ";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "ଏକ ଗାଇଡେଡ୍ ଟୁର୍ ସହ ସୁରକ୍ଷିତ ପ୍ରବେଶ ପ୍ରମାଣପତ୍ର ସୃଷ୍ଟି ବିଷୟରେ ଅଧିକ ଜାଣନ୍ତୁ।";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "ସ୍ଥାନୀୟ ଭାବରେ ଲଗ୍ ସଂଗ୍ରହ ଏବଂ ପରୀକ୍ଷା କରିବାକୁ ଅସ୍ଥାୟୀ ଲଗିଂ ସକ୍ରିୟ। ସକ୍ରିୟ ହେଲେ, ଆପ୍ଲିକେସନ୍ ଅବସ୍ଥା ଏବଂ ନେଟୱର୍କ କଲ୍ ଲଗ୍ ହୋଇପାରେ—କେବେ ମଧ୍ୟ ସମ୍ବେଦନଶୀଳ ତିଜୋରି ସୂଚନା ନୁହେଁ।";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "ଆରମ୍ଭ କରିବାକୁ, ଏକ ଲଗିଂ ଅବଧି ସେଟ୍ କରନ୍ତୁ। ଏହି ସମୟ ପରେ ଲଗିଂ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ବନ୍ଦ ହୋଇଯିବ, ଯେଉଁଥିରେ ଆପଣଙ୍କୁ କୌଣସି ସମସ୍ୟା ପୁନଃସୃଷ୍ଟି କରୁଥିବାବେଳେ କାର୍ଯ୍ୟକଳାପ କ୍ୟାପଚର୍ କରିବାକୁ ସମୟ ମିଳିବ।";
 "LoggingDuration" = "ଲଗିଂ ଅବଧି";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 ଦିନ ପରେ ଲଗ୍ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଲିଭାଯିବ। JAM Vault କେବଳ ଆପଣ ବାଣ୍ଟିଲାବେଳେ ଆପଣଙ୍କ ଲଗ୍ ଡାଟା ପ୍ରବେଶ କରିପାରିବ।";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "30 ଦିନ ପରେ ଲଗ୍ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଲିଭାଯିବ। JAM IT & Design କେବଳ ଆପଣ ବାଣ୍ଟିଲାବେଳେ ଆପଣଙ୍କ ଲଗ୍ ଡାଟା ପ୍ରବେଶ କରିପାରିବ।";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "କ'ଣ ଲଗ୍ ହୁଏ ଏବଂ କ'ଣ ଲଗ୍ ହୁଏ ନାହିଁ ତାହାର ବିବରଣୀ ପାଇଁ, **[JAM Vault ସାହାଯ୍ୟ କେନ୍ଦ୍ର](%1$@)** କୁ ଯାଆନ୍ତୁ।";
 "ShowMore" = "ଅଧିକ ଦେଖାନ୍ତୁ";
 "ShowLess" = "ଅଳ୍ପ ଦେଖାନ୍ତୁ";

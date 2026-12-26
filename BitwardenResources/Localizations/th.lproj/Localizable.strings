@@ -679,7 +679,7 @@
 "EmailVerified" = "ยืนยันอีเมลแล้ว";
 "AccountSuccessfullyCreated" = "สร้างบัญชีสำเร็จแล้ว!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "เมื่อดำเนินการต่อ ถือว่าคุณยอมรับ **[ข้อกำหนดในการให้บริการ](%1$@)** และ **[นโยบายความเป็นส่วนตัว](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "รับคำแนะนำ ประกาศ และโอกาสในการวิจัยจาก JAM Vault ในกล่องจดหมายของคุณ **[ยกเลิกการรับข่าวสาร](%1$@)** ได้ทุกเมื่อ";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "รับคำแนะนำ ประกาศ และโอกาสในการวิจัยจาก JAM IT & Design ในกล่องจดหมายของคุณ **[ยกเลิกการรับข่าวสาร](%1$@)** ได้ทุกเมื่อ";
 "UserVerificationForPasskey" = "การยืนยันผู้ใช้สำหรับพาสคีย์";
 "ExploreTheGenerator" = "สำรวจตัวสร้าง";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "เรียนรู้เพิ่มเติมเกี่ยวกับการสร้างข้อมูลเข้าสู่ระบบที่ปลอดภัยด้วยคำแนะนำแบบทีละขั้นตอน";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "เปิดใช้งานการบันทึกชั่วคราวเพื่อรวบรวมและตรวจสอบบันทึกภายในเครื่อง เมื่อเปิดใช้งาน สถานะของแอปพลิเคชันและการเรียกเครือข่ายอาจถูกบันทึก—แต่จะไม่บันทึกข้อมูลตู้นิรภัยที่สำคัญ";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "ในการเริ่มต้น ให้กำหนดระยะเวลาการบันทึก การบันทึกจะปิดโดยอัตโนมัติหลังจากช่วงเวลานี้ เพื่อให้คุณมีเวลาจับภาพกิจกรรมขณะจำลองปัญหา";
 "LoggingDuration" = "ระยะเวลาการบันทึก";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "บันทึกจะถูกลบโดยอัตโนมัติหลังจาก 30 วัน JAM Vault สามารถเข้าถึงข้อมูลบันทึกของคุณได้เมื่อคุณแชร์เท่านั้น";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "บันทึกจะถูกลบโดยอัตโนมัติหลังจาก 30 วัน JAM IT & Design สามารถเข้าถึงข้อมูลบันทึกของคุณได้เมื่อคุณแชร์เท่านั้น";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "สำหรับรายละเอียดเกี่ยวกับสิ่งที่ถูกบันทึกและไม่ถูกบันทึก เยี่ยมชม **[ศูนย์ช่วยเหลือ JAM Vault](%1$@)**";
 "ShowMore" = "แสดงเพิ่มเติม";
 "ShowLess" = "แสดงน้อยลง";

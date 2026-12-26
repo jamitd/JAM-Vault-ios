@@ -679,7 +679,7 @@
 "EmailVerified" = "E-post stadfesta";
 "AccountSuccessfullyCreated" = "Konto oppretta!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Ved å halde fram, godtek du **[Vilkåra for bruk](%1$@)** og **[Personvernspolicyen](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, kunngjeringar og forskingsmoglegheiter frå JAM Vault i innboksen. **[Avslutt abonnement](%1$@)** når som helst.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, kunngjeringar og forskingsmoglegheiter frå JAM IT & Design i innboksen. **[Avslutt abonnement](%1$@)** når som helst.";
 "UserVerificationForPasskey" = "Brukerstadfesting for passnøkkel";
 "ExploreTheGenerator" = "Utforsk generatoren";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Lær meir om å generere sikre påloggingsdokumentasjon med ein omvising.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktiver mellombels logging for å samle og inspisere loggar lokalt. Når aktivert, kan applikasjonstilstandar og nettverkskall bli logga – aldri sensitiv kvelvinformasjon.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "For å komme i gang, set ein loggvarigheit. Logginga vil automatisk slå seg av etter denne perioden, og gi deg tid til å fange aktivitet medan du reproduserer eventuelle problem.";
 "LoggingDuration" = "Loggvarigheit";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Loggar blir automatisk sletta etter 30 dagar. JAM Vault kan berre få tilgang til loggdataa dine når du deler dei.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Loggar blir automatisk sletta etter 30 dagar. JAM IT & Design kan berre få tilgang til loggdataa dine når du deler dei.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "For detaljar om kva som blir logga og ikkje, besøk **[JAM Vault hjelpesenter](%1$@)**.";
 "ShowMore" = "Vis meir";
 "ShowLess" = "Vis mindre";

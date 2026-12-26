@@ -679,7 +679,7 @@
 "EmailVerified" = "Helbide elektronikoa egiaztatuta";
 "AccountSuccessfullyCreated" = "Kontua zuzen sortu da!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Jarraitzean, **[Zerbitzu-baldintzak](%1$@)** eta **[Pribatutasun-politika](%2$@)** onartzen dituzu";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Jaso aholkuak, iragarpenak eta ikerketa-aukera JAM Vault-en zure sarrerako ontzian. **[Harpidetza kendu](%1$@)** nahi duzunean.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Jaso aholkuak, iragarpenak eta ikerketa-aukera JAM IT & Design-en zure sarrerako ontzian. **[Harpidetza kendu](%1$@)** nahi duzunean.";
 "UserVerificationForPasskey" = "Erabiltzailearen egiaztapena pasagiltzarako";
 "ExploreTheGenerator" = "Arakatu sortzailea";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Ikasi gehiago saio-kredentzial seguruak sortzeari buruz gidatutako bisita batekin.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Gaitu aldi baterako erregistroa logak tokian biltzeko eta ikuskatzeko. Gaituta dagoenean, aplikazioaren egoerak eta sare-deiak erregistra daitezke—inoiz kutxako informazio sentikorra.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Hasteko, ezarri erregistroaren iraupena. Erregistroa automatikoki itzaliko da epe hori igaro ondoren, jarduera harrapatzeko eta arazoak erreproduzitzeko denbora emanez.";
 "LoggingDuration" = "Erregistroaren iraupena";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Erregistroak automatikoki ezabatuko dira 30 egunen buruan. JAM Vault-ek zure erregistro-datuak atzi ditzake soilik partekatzen dituzunean.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Erregistroak automatikoki ezabatuko dira 30 egunen buruan. JAM IT & Design-ek zure erregistro-datuak atzi ditzake soilik partekatzen dituzunean.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Zer erregistratzen den eta zer ez jakiteko, bisitatu **[JAM Vault laguntza-zentroa](%1$@)**.";
 "ShowMore" = "Erakutsi gehiago";
 "ShowLess" = "Erakutsi gutxiago";

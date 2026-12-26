@@ -3,7 +3,7 @@
 "AddFolder" = "බහාලුම එකතු කරන්න";
 "AnErrorHasOccurred" = "දෝෂයක් ඇතිවිය.";
 "Back" = "ආපසු";
-"Bitwarden" = "බිට්වාඩන්";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "අවලංගු කරන්න";
 "Copy" = "පිටපත්";
 "CopyLicenseNumber" = "බලපත්‍ර අංකය පිටපත් කරන්න";
@@ -679,7 +679,7 @@
 "EmailVerified" = "විද්‍යුත් තැපෑල සත්‍යාපනය කරන ලදී";
 "AccountSuccessfullyCreated" = "ගිණුම සාර්ථකව සාදන ලදී!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "ඉදිරියට යාමෙන්, ඔබ **[සේවා කොන්දේසි](%1$@)** සහ **[රහස්‍යතා ප්‍රතිපත්තිය](%2$@)** සමඟ එකඟ වේ";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "ඔබගේ ඇතුළු පෙට්ටියට JAM Vault වෙතින් උපදෙස්, නිවේදන සහ පර්යේෂණ අවස්ථා ලබා ගන්න. ඕනෑම වේලාවක **[දායකත්වය අවලංගු කරන්න](%1$@)**.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "ඔබගේ ඇතුළු පෙට්ටියට JAM IT & Design වෙතින් උපදෙස්, නිවේදන සහ පර්යේෂණ අවස්ථා ලබා ගන්න. ඕනෑම වේලාවක **[දායකත්වය අවලංගු කරන්න](%1$@)**.";
 "UserVerificationForPasskey" = "පාස්කී සඳහා පරිශීලක සත්‍යාපනය";
 "ExploreTheGenerator" = "උත්පාදක යන්ත්‍රය ගවේෂණය කරන්න";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "මඟ පෙන්වූ සංචාරයක් සමඟ ආරක්ෂිත පිවිසුම් අක්තපත්‍ර ජනනය කිරීම ගැන වැඩිදුර ඉගෙන ගන්න.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "දේශීයව ලොග එකතු කිරීමට සහ පරීක්ෂා කිරීමට තාවකාලික ලොග්කිරීම සක්‍රිය කරන්න. සක්‍රිය කළ විට, යෙදුම් තත්ත්ව සහ ජාල ඇමතුම් ලොග් කළ හැක—කිසිදු සංවේදී සුරක්ෂිතාගාර තොරතුරු නොවේ.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "ආරම්භ කිරීමට, ලොග්කිරීමේ කාල සීමාවක් සකසන්න. මෙම කාලයෙන් පසු ලොග්කිරීම ස්වයංක්‍රීයව අක්‍රිය වන අතර, ගැටළු ප්‍රතිනිෂ්පාදනය කරන අතරතුර ක්‍රියාකාරකම් ග්‍රහණය කර ගැනීමට ඔබට කාලය ලබා දෙයි.";
 "LoggingDuration" = "ලොග්කිරීමේ කාල සීමාව";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "දින 30 කට පසු ලොග් ස්වයංක්‍රීයව මකා දමනු ලැබේ. JAM Vault ට ඔබගේ ලොග් දත්ත වෙත ප්‍රවේශ විය හැක්කේ ඔබ එය බෙදාගන්නා විට පමණි.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "දින 30 කට පසු ලොග් ස්වයංක්‍රීයව මකා දමනු ලැබේ. JAM IT & Design ට ඔබගේ ලොග් දත්ත වෙත ප්‍රවේශ විය හැක්කේ ඔබ එය බෙදාගන්නා විට පමණි.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "ලොග් කරනු ලබන සහ නොලැබෙන දේ පිළිබඳ විස්තර සඳහා, **[JAM Vault උපකාරක මධ්‍යස්ථානය](%1$@)** වෙත පිවිසෙන්න.";
 "ShowMore" = "තවත් පෙන්වන්න";
 "ShowLess" = "අඩුවෙන් පෙන්වන්න";

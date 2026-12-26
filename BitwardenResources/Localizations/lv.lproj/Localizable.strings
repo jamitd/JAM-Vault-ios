@@ -679,7 +679,7 @@
 "EmailVerified" = "E-pasta adrese ir apliecināta";
 "AccountSuccessfullyCreated" = "Konts ir veiksmīgi izveidots.";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Turpinot Tu piekrīti **[pakalpojuma izmantošanas nosacījumiem](%1$@)** un **[privātuma politikai](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Iegūt savā iesūtnē padomus, paziņojumus un izpētes iespējas no JAM Vault. **[Atrakstīties](%1$@)** var jebkurā brīdī.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Iegūt savā iesūtnē padomus, paziņojumus un izpētes iespējas no JAM IT & Design. **[Atrakstīties](%1$@)** var jebkurā brīdī.";
 "UserVerificationForPasskey" = "Lietotāja apliecināšana piekļuves atslēgai";
 "ExploreTheGenerator" = "Izpētīt veidotāju";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Drošas pieteikšanās informācijas izveidošanas iepazīšana soli pa solim.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Iespējot pagaidu žurnalēšanu, lai vietēji savāktu un izpētītu žurnālus. Kad iespējota, var tik žurnalēti lietotnes stāvokļi un tīkla izsaukumi, nekad jūtīga glabātavas informācija.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Lai uzsāktu, jāiestata žunalēšanas ilgums. Žurnalēšana automātiski izslēsies pēc šī laika posma, dodot laiku tvert darbības, kamēr tiek atkārtotas jebkādas nebūšanas.";
 "LoggingDuration" = "Žurnalēšanas ilgums";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Žurnāli tiks automātiski izdzēsti pēc 30 dienām. JAM Vault var piekļūt žurnālu datiem tikai tad, kad tos kopīgo.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Žurnāli tiks automātiski izdzēsti pēc 30 dienām. JAM IT & Design var piekļūt žurnālu datiem tikai tad, kad tos kopīgo.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Lai uzzinātu vairāk par to, kas tiek un netiek žurnalēts, jāapmeklē **[JAM Vault palīdzības centrs](%1$@)**.";
 "ShowMore" = "Rādīt vairāk";
 "ShowLess" = "Rādīt mazāk";

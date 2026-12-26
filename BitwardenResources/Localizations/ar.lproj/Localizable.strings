@@ -679,7 +679,7 @@
 "EmailVerified" = "تم التحقق من البريد الإلكتروني";
 "AccountSuccessfullyCreated" = "تم إنشاء الحساب بنجاح!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "من خلال المتابعة، أنت توافق على **[شروط الخدمة](%1$@)** و **[سياسة الخصوصية](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "احصل على النصائح والإعلانات وفرص البحث من JAM Vault في بريدك الإلكتروني. **[إلغاء الاشتراك](%1$@)** في أي وقت.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "احصل على النصائح والإعلانات وفرص البحث من JAM IT & Design في بريدك الإلكتروني. **[إلغاء الاشتراك](%1$@)** في أي وقت.";
 "UserVerificationForPasskey" = "التحقق من هوية المستخدم لمفتاح المرور";
 "ExploreTheGenerator" = "استكشف المولد";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "تعرف على المزيد حول إنشاء بيانات حساب آمنة من خلال جولة إرشادية.";
@@ -904,7 +904,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "قم بتفعيل التسجيل المؤقت لجمع السجلات وفحصها محليا. عند تفعيل هذا الخيار، قد يتم تسجيل حالات التطبيق ومكالمات الشبكة، ولكن لن يتم تسجيل معلومات الخزنة الحساسة أبدا.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "للبدء، قم بتعيين مدة تسجيل السجلات. سيتم إيقاف التسجيل تلقائيا بعد هذه الفترة، مما يتيح لك الوقت لالتقاط النشاط في حالة تكرر حدوث أي مشاكل.";
 "LoggingDuration" = "مدة تسجيل الأخطاء";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "سيتم حذف السجلات تلقائيا بعد 30 يوما. ولا يمكن لـ JAM Vault الوصول إلى بيانات السجلات الخاصة بك إلا عند مشاركها.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "سيتم حذف السجلات تلقائيا بعد 30 يوما. ولا يمكن لـ JAM IT & Design الوصول إلى بيانات السجلات الخاصة بك إلا عند مشاركها.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "للحصول على تفاصيل حول ما يتم تسجيله وما لا يتم تسجيله، تفضل بزيارة **[مركز مساعدة JAM Vault](%1$@)**.";
 "ShowMore" = "إظهار المزيد";
 "ShowLess" = "إظهار أقل";
