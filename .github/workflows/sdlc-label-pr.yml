@@ -37,7 +37,7 @@ jobs:
   label-pr:
     name: Label PR by Changed Files
     # only auto-label when PR is opened or new commits are pushed
-    if: ${{ inputs.label-pr || contains(fromJSON('["opened","reopened","synchronize"]'), github.event.action) }}
+    if: ${{ github.repository_owner == 'bitwarden' && (inputs.label-pr || contains(fromJSON('["opened","reopened","synchronize"]'), github.event.action)) }}
     runs-on: ubuntu-24.04
     permissions:
       pull-requests: write # required to update labels
@@ -103,7 +103,7 @@ jobs:
     name: Enforce PR labels
     # label-pr is skipped on label events, so !cancelled() lets this job run after a skipped job
     needs: label-pr
-    if: ${{ !cancelled() && !inputs.dry-run }}
+    if: ${{ github.repository_owner == 'bitwarden' && !cancelled() && !inputs.dry-run }}
     permissions:
       pull-requests: read
     uses: ./.github/workflows/sdlc-enforce-labels.yml

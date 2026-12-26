@@ -70,8 +70,8 @@ env:
 jobs:
   test:
     name: Test
-    runs-on: xcode-27-xlarge
-    timeout-minutes: 50
+    runs-on: xcode-27 # standard runner, free for public repositories
+    timeout-minutes: 180
     permissions:
       contents: read
 
@@ -251,7 +251,7 @@ jobs:
     permissions:
       issues: write
       pull-requests: write
-    if: success()
+    if: ${{ success() && github.repository_owner == 'bitwarden' }} # uploads coverage to Bitwarden's codecov.io account
 
     steps:
       - name: Check out repo

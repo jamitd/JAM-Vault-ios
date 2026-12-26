@@ -15,6 +15,7 @@ permissions: {}
 jobs:
   respond:
     name: Respond
+    if: ${{ github.repository_owner == 'bitwarden' }} # needs Bitwarden's Azure secrets
     uses: bitwarden/gh-actions/.github/workflows/_respond.yml@main
     secrets:
       AZURE_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
