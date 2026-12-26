@@ -4,8 +4,8 @@ import SwiftUI
 // MARK: - LegalNoticesView
 
 /// The "Appropriate Legal Notices" that section 5(d) of the GPL v3.0 asks for: the copyright
-/// notices, the lack of warranty, the right to pass the app on under the license, and where to
-/// read the license. It also says where to get the source code.
+/// notices, the lack of warranty, the right to pass the app on under the license, and the
+/// text of the license. It also says where to get the source code.
 ///
 /// Bitwarden's copyright notice must stay in this view.
 ///
@@ -14,6 +14,9 @@ public struct LegalNoticesView: View {
 
     /// An object used to open urls from this view.
     @Environment(\.openURL) private var openURL
+
+    /// Whether the full text of the license is shown.
+    @State private var isLicenseShown = false
 
     /// The year shown in the copyright notices.
     private let year: Int
@@ -28,8 +31,21 @@ public struct LegalNoticesView: View {
             notice(Localizations.legalNoticesLicenseDescriptionLong)
             notice(Localizations.legalNoticesSourceCodeDescriptionLong)
 
+            ContentBlock {
+                SettingsListItem(Localizations.readTheGNUGeneralPublicLicense) {
+                    isLicenseShown.toggle()
+                } trailingContent: {
+                    SharedAsset.Icons.chevronDown24.swiftUIImage
+                        .imageStyle(.rowIcon)
+                        .rotationEffect(.degrees(isLicenseShown ? 180 : 0))
+                }
+            }
+
+            if isLicenseShown {
+                notice(GPLLicenseText.version3)
+            }
+
             ContentBlock(dividerLeadingPadding: 16) {
-                linkRow(Localizations.readTheGNUGeneralPublicLicense, url: LegalNoticesLinks.license)
                 linkRow(Localizations.sourceCodeForThisApp, url: LegalNoticesLinks.appSourceCode)
                 linkRow(Localizations.sourceCodeForTheServer, url: LegalNoticesLinks.serverSourceCode)
             }
@@ -91,9 +107,6 @@ public struct LegalNoticesView: View {
 enum LegalNoticesLinks {
     /// The source code of the iOS apps.
     static let appSourceCode = URL(string: "https://github.com/jamitd/JAM-Vault-ios")!
-
-    /// The text of the GPL v3.0.
-    static let license = URL(string: "https://www.gnu.org/licenses/gpl-3.0.html")!
 
     /// The source code of the server.
     static let serverSourceCode = URL(string: "https://github.com/jamitd/JAM-Vault-Server")!

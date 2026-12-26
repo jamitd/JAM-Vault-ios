@@ -1,9 +1,10 @@
 // swiftlint:disable:this file_name
-import BitwardenKit
 import BitwardenKitMocks
 import BitwardenResources
 import ViewInspectorTestHelpers
 import XCTest
+
+@testable import BitwardenKit
 
 // MARK: - LegalNoticesViewTests
 
@@ -31,5 +32,11 @@ class LegalNoticesViewTests: BitwardenTestCase {
         XCTAssertNoThrow(try view.find(button: Localizations.readTheGNUGeneralPublicLicense))
         XCTAssertNoThrow(try view.find(button: Localizations.sourceCodeForThisApp))
         XCTAssertNoThrow(try view.find(button: Localizations.sourceCodeForTheServer))
+    }
+
+    /// The license text that ships with the app is complete.
+    func test_licenseText() {
+        XCTAssertTrue(GPLLicenseText.version3.hasPrefix("GNU GENERAL PUBLIC LICENSE\nVersion 3, 29 June 2007"))
+        XCTAssertTrue(GPLLicenseText.version3.contains("END OF TERMS AND CONDITIONS"))
     }
 }
