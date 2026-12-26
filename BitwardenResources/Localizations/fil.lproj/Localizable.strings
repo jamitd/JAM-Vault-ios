@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Gusto mo ba talaga itong itapon?";
 "EnableSyncOnRefresh" = "Payagan ang pag-sync pagka-refresh";
 "EnableSyncOnRefreshDescription" = "Mag-sync ng vault sa pamamagitan ng paghila sa screen pababa.";
-"LogInSso" = "Isahang sign-on para sa enterprise";
 "LogInSsoSummary" = "Mabilis na mag-log in gamit ang single sign-on portal ng iyong organisasyon. Pakilagay ang identifier ng iyong organisasyon upang magsimula.";
 "OrgIdentifier" = "Identifier ng organisasyon";
 "SetMasterPassword" = "Itakda ang master password";

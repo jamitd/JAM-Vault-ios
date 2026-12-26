@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Ali res želite poslati v koš?";
 "EnableSyncOnRefresh" = "Dovoli sihnronizacijo ob osvežitvi";
 "EnableSyncOnRefreshDescription" = "Sinhroniziraj ob potegu navzdol";
-"LogInSso" = "Enotna prijava za podjetja";
 "LogInSsoSummary" = "Hitro se prijavite prek portala za enotno prijavo vaše organizacije. Za začetek vnesite identifikator svoje organizacije.";
 "OrgIdentifier" = "Identifikator organizacije ";
 "SetMasterPassword" = "Nastavite glavno geslo";

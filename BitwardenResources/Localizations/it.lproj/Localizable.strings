@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Sei sicuro di voler eliminare l'elemento?";
 "EnableSyncOnRefresh" = "Gesto di sincronizzazione";
 "EnableSyncOnRefreshDescription" = "Sincronizza la cassaforte trascinando verso il basso.";
-"LogInSso" = "Single Sign-On aziendale";
 "LogInSsoSummary" = "Effettua l'accesso in modo più comodo, veloce e centralizzato con l'SSO della tua organizzazione. Inserisci il tuo identificativo per iniziare.";
 "OrgIdentifier" = "Identificativo dell'organizzazione";
 "SetMasterPassword" = "Imposta password principale";

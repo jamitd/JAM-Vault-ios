@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Bu kaydı çöp kutusuna göndermek istediğinizden emin misiniz?";
 "EnableSyncOnRefresh" = "Yenileme sırasında eşitlemeye izin ver";
 "EnableSyncOnRefreshDescription" = "Parmağımla aşağı çektiğimde kasayı eşitle.";
-"LogInSso" = "Kurumsal çoklu oturum açma";
 "LogInSsoSummary" = "Kuruluşunuzun çoklu oturum açma portalını kullanarak hızlıca giriş yapabilirsiniz. Başlamak için lütfen kuruluşunuzun tanımlayıcısını girin.";
 "OrgIdentifier" = "Kuruluş tanımlayıcı";
 "SetMasterPassword" = "Ana parolayı belirle";

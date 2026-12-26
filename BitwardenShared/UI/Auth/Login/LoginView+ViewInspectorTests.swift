@@ -42,10 +42,18 @@ class LoginViewTests: BitwardenTestCase {
         XCTAssertEqual(processor.effects.last, .loginWithMasterPasswordPressed)
     }
 
-    /// Tapping the enterprise single sign-on button dispatches the `.enterpriseSingleSignOnPressed` action.
+    /// The sign in with Microsoft button isn't visible if the server doesn't support it.
     @MainActor
-    func test_enterpriseSingleSignOnButton_tap() throws {
-        let button = try subject.inspect().find(button: Localizations.logInSso)
+    func test_signInWithMicrosoftButton_isMicrosoftSignInVisible_false() {
+        processor.state.isMicrosoftSignInVisible = false
+        XCTAssertThrowsError(try subject.inspect().find(button: Localizations.signInWithMicrosoft))
+    }
+
+    /// Tapping the sign in with Microsoft button dispatches the `.enterpriseSingleSignOnPressed` action.
+    @MainActor
+    func test_signInWithMicrosoftButton_tap() throws {
+        processor.state.isMicrosoftSignInVisible = true
+        let button = try subject.inspect().find(button: Localizations.signInWithMicrosoft)
         try button.tap()
         XCTAssertEqual(processor.dispatchedActions.last, .enterpriseSingleSignOnPressed)
     }

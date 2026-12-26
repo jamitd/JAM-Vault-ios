@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "कचरे में डालें?";
 "EnableSyncOnRefresh" = "रिफ्रेश पर सिंक करने दें";
 "EnableSyncOnRefreshDescription" = "नीचे खींचने के इशारे के साथ वॉल्ट सिंक करना।";
-"LogInSso" = "बिज़नेस सिंगल साइन-ऑन";
 "LogInSsoSummary" = "अपने संगठन के सिंगल साइन-ऑन पोर्टल का उपयोग करके त्वरित रूप से लॉग इन करें। शुरू करने के लिए कृपया अपने संगठन का पहचानकर्ता दर्ज करें।";
 "OrgIdentifier" = "संगठन पहचानकर्ता";
 "SetMasterPassword" = "मास्टर पासवर्ड सेट करें";

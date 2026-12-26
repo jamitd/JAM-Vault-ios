@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "ยืนยันที่จะส่งลงถังขยะหรือไม่";
 "EnableSyncOnRefresh" = "อนุญาตการซิงค์เมื่อรีเฟรช";
 "EnableSyncOnRefreshDescription" = "ซิงค์ตู้นิรภัยด้วยการดึงหน้าจอลง";
-"LogInSso" = "การเข้าสู่ระบบครั้งเดียว (SSO) ระดับองค์กร";
 "LogInSsoSummary" = "เข้าสู่ระบบอย่างรวดเร็วโดยใช้พอร์ทัล SSO ขององค์กร โปรดระบุตัวระบุองค์กรเพื่อเริ่มต้น";
 "OrgIdentifier" = "ตัวระบุองค์กร";
 "SetMasterPassword" = "ตั้งรหัสผ่านหลัก";

@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Oled kindel, et soovid kirje(d) prügikasti teisaldada?";
 "EnableSyncOnRefresh" = "Luba allatõmbel sünkroniseerimine";
 "EnableSyncOnRefreshDescription" = "Hoidla sünkroonimine ekraanil allatõmbamisel.";
-"LogInSso" = "Enterprise Single Sign-On";
 "LogInSsoSummary" = "Logige kiiresti sisse oma organisatsiooni ühekordse sisselogimise portaali kaudu. Alustamiseks sisestage oma organisatsiooni identifikaator.";
 "OrgIdentifier" = "Organisatsiooni identifikaator";
 "SetMasterPassword" = "Määra ülemparool";

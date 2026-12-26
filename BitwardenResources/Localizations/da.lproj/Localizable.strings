@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Er du sikker på, at du sende til papirkurven?";
 "EnableSyncOnRefresh" = "Tillad synk ved opfriskning";
 "EnableSyncOnRefreshDescription" = "Synkronisering af boks med træk nedad-gestus.";
-"LogInSso" = "Virksomheds Single Sign-On";
 "LogInSsoSummary" = "Log hurtigt ind via din organisations single sign-on-portal. Indtast din organisations identifikator for at begynde.";
 "OrgIdentifier" = "Organisationsidentifikator";
 "SetMasterPassword" = "Indstil hovedadgangskode";

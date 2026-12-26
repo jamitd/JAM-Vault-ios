@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "本当にごみ箱に入れますか？";
 "EnableSyncOnRefresh" = "更新時に同期を有効化";
 "EnableSyncOnRefreshDescription" = "プルダウンジェスチャーで保管庫を同期します";
-"LogInSso" = "組織のシングルサインオン";
 "LogInSsoSummary" = "組織のシングルサインオンポータルを使用して迅速にログインします。開始するには、組織の識別子を入力してください。";
 "OrgIdentifier" = "組織識別子";
 "SetMasterPassword" = "マスターパスワードを設定";

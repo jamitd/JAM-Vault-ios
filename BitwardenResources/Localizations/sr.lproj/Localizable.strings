@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Стварно послати у отпад?";
 "EnableSyncOnRefresh" = "Омогући синхронизацију при освежавању";
 "EnableSyncOnRefreshDescription" = "Синхронизација сефа с покретом према доле.";
-"LogInSso" = "Enterprise Једна Пријава";
 "LogInSsoSummary" = "Брзо се пријавите помоћу портала за јединствену пријаву ваше организације. Унесите идентификатор организације да бисте започели.";
 "OrgIdentifier" = "Идентификатор организације";
 "SetMasterPassword" = "Постави Главну Лозинку";

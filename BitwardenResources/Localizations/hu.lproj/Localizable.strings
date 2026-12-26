@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Biztosan a lomtárba kerüljön?";
 "EnableSyncOnRefresh" = "Szinkronizálás engedélyezése frissítéskor";
 "EnableSyncOnRefreshDescription" = "A széf szinkronizálása lehúzó művelettel.";
-"LogInSso" = "Vállalati egyszeri bejelentkezés";
 "LogInSsoSummary" = "Quickly log in using your organization’s single sign-on portal. Please enter your organization’s identifier to begin.";
 "OrgIdentifier" = "Szervezeti azonosító";
 "SetMasterPassword" = "Mesterjelszó beállítása";

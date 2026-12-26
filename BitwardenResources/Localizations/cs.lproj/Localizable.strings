@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Opravdu chcete položku přesunout do koše?";
 "EnableSyncOnRefresh" = "Povolit synchronizaci při obnovení";
 "EnableSyncOnRefreshDescription" = "Trezor se synchronizuje gestem potažení dolů.";
-"LogInSso" = "Jednotné podnikové přihlášení";
 "LogInSsoSummary" = "Rychle se přihlaste pomocí přihlašovacího portálu Vaší organizace. Chcete-li začít, zadejte identifikátor Vaší organizace.";
 "OrgIdentifier" = "Identifikátor organizace";
 "SetMasterPassword" = "Nastavit hlavní heslo";

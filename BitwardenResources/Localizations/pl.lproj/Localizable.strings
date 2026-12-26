@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Czy na pewno chcesz to usunąć?";
 "EnableSyncOnRefresh" = "Włącz synchronizację podczas odświeżenia";
 "EnableSyncOnRefreshDescription" = "Synchronizuje sejf podczas gestu przeciągnięcia w dół";
-"LogInSso" = "Logowanie jednokrotne";
 "LogInSsoSummary" = "Zaloguj się szybko za pomocą logowania jednokrotnego swojej organizacji. Aby rozpocząć, wpisz swój identyfikator organizacji.";
 "OrgIdentifier" = "Identyfikator organizacji";
 "SetMasterPassword" = "Ustaw hasło główne";

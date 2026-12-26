@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Haluatko varmasti siirtää roskakoriin?";
 "EnableSyncOnRefresh" = "Synkronoi holvi päivityksen yhteydessä";
 "EnableSyncOnRefreshDescription" = "Holvi synkronoidaan myös alasveto-eleellä suoritettavan päivityksen yhteydessä.";
-"LogInSso" = "Yrityksen kertakirjautuminen (SSO)";
 "LogInSsoSummary" = "Kirjaudu nopeasti sisään organisaatiosi kertakirjautumisportaalin kautta. Aloita antamalla organisaatiosi tunniste.";
 "OrgIdentifier" = "Organisaation tunniste";
 "SetMasterPassword" = "Aseta pääsalasana";

@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Pretende realmente mover este item para o lixo?";
 "EnableSyncOnRefresh" = "Permitir a sincronização ao atualizar";
 "EnableSyncOnRefreshDescription" = "Sincronizar o cofre com o gesto de deslizar para baixo.";
-"LogInSso" = "Início de sessão único para empresas";
 "LogInSsoSummary" = "Inicie sessão rapidamente através do portal de início de sessão único da sua organização. Introduza o identificador da sua organização para começar.";
 "OrgIdentifier" = "Identificador da organização";
 "SetMasterPassword" = "Definir a palavra-passe mestra";

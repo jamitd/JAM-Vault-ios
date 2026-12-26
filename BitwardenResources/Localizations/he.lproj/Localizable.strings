@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "האם אתה בטוח שברצונך לשלוח פריט זה לסל המחזור?";
 "EnableSyncOnRefresh" = "אפשר סנכרון בעת רענון";
 "EnableSyncOnRefreshDescription" = "סנכרן את הכספת במחוות משיכה כלפי מטה.";
-"LogInSso" = "כניסה יחידה ארגונית";
 "LogInSsoSummary" = "כנס במהירות באמצעות הפורטל לכניסה יחידה של הארגון שלך. אנא הזן את המזהה של הארגון שלך כדי להתחיל.";
 "OrgIdentifier" = "מזהה ארגון";
 "SetMasterPassword" = "הגדר סיסמה ראשית";

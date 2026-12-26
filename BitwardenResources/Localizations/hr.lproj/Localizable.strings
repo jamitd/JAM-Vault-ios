@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Želite li zaista poslati u smeće?";
 "EnableSyncOnRefresh" = "Uključi sinkronizaciju pri osvježavanju";
 "EnableSyncOnRefreshDescription" = "Sinkronizacija trezora povlačenjem prema dolje.";
-"LogInSso" = "Jedinstvena prijava na razini tvrtke (SSO)";
 "LogInSsoSummary" = "Prijavi se koristeći SSO portal tvoje tvrtke. Za nastavak unesi identifikator organizacije.";
 "OrgIdentifier" = "Identifikator organizacije";
 "SetMasterPassword" = "Postavi glavnu lozinku";

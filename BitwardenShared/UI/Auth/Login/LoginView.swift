@@ -97,17 +97,19 @@ struct LoginView: View {
                 .buttonStyle(.secondary())
             }
 
-            Button {
-                store.send(.enterpriseSingleSignOnPressed)
-            } label: {
-                HStack(spacing: 8) {
-                    Image(decorative: SharedAsset.Icons.provider16)
-                        .imageStyle(.accessoryIcon16(scaleWithFont: true))
-                    Text(Localizations.logInSso)
+            if store.state.isMicrosoftSignInVisible {
+                Button {
+                    store.send(.enterpriseSingleSignOnPressed)
+                } label: {
+                    HStack(spacing: 8) {
+                        Image(decorative: SharedAsset.Icons.provider16)
+                            .imageStyle(.accessoryIcon16(scaleWithFont: true))
+                        Text(Localizations.signInWithMicrosoft)
+                    }
                 }
+                .accessibilityIdentifier("LogInWithSsoButton")
+                .buttonStyle(.secondary())
             }
-            .accessibilityIdentifier("LogInWithSsoButton")
-            .buttonStyle(.secondary())
         }
     }
 
@@ -148,13 +150,14 @@ struct LoginView: View {
     }
 }
 
-#Preview("With Device") {
+#Preview("With Device and Microsoft") {
     NavigationView {
         LoginView(
             store: Store(
                 processor: StateProcessor(
                     state: LoginState(
                         isLoginWithDeviceVisible: true,
+                        isMicrosoftSignInVisible: true,
                     ),
                 ),
             ),

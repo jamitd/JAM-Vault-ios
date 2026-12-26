@@ -11,7 +11,8 @@
         "sso": "https://sso.qa.bitwarden.pw"
     },
     "settings": {
-        "disableUserRegistration": true
+        "disableUserRegistration": true,
+        "enableMicrosoftSso": true
     },
     "featureStates": {},
     "object": "config"

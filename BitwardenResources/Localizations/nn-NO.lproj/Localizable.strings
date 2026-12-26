@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Vil du verkeleg flytta denne til papirkorga?";
 "EnableSyncOnRefresh" = "Tillat synkronisering ved oppdatering";
 "EnableSyncOnRefreshDescription" = "Synkroniser kvelv med dra-ned-geste.";
-"LogInSso" = "Føretakseinskaps-pålogging";
 "LogInSsoSummary" = "Logg raskt inn via organisasjonen sin enkeltpåloggingsportal. Skriv inn identifikatoren til organisasjonen for å byrje.";
 "OrgIdentifier" = "Samskipnadsidentifikator";
 "SetMasterPassword" = "Set hovudpassord";
