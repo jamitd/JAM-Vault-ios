@@ -977,7 +977,7 @@
 "Backup" = "Sikkerhetskopi";
 "BitwardenAuthenticator" = "JAM Vault-autentiserer";
 "BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "JAM Vault Authenticator data is backed up and can be restored with your regularly scheduled device backups.";
-"CopyToBitwardenVault" = "Copy to JAM Vault vault";
+"CopyToBitwardenVault" = "Copy to JAM Vault";
 "CreateVerificationCode" = "Opprett verifiseringskode";
 "Data" = "Data";
 "DefaultSaveOption" = "Default save option";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Free Premium Trial";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault vault";
+"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Archive items you don’t need without deleting them";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */

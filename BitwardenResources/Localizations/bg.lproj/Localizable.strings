@@ -679,7 +679,7 @@
 "EmailVerified" = "Е-пощата е потвърдена";
 "AccountSuccessfullyCreated" = "Регистрацията е създадена успешно!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Ако продължите, Вие се съгласявате с **[Условията за ползване](%1$@)** и **[Политиката за поверителност](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Получавайте съвети, обявления и предложения за участия в проучвания от Битоурден в е-пощата си. Можете да се **[отпишете](%1$@)** по всяко време.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Получавайте съвети, обявления и предложения за участия в проучвания от JAM IT & Design в е-пощата си. Можете да се **[отпишете](%1$@)** по всяко време.";
 "UserVerificationForPasskey" = "Потвърждение на потребителя за секретен ключ";
 "ExploreTheGenerator" = "Разгледайте генератора";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Научете повече относно генерирането на сигурни данни за вписване, като преминете през стъпките на демонстрацията.";
@@ -743,7 +743,7 @@
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Пред-удостоверителните адреси не могат да бъдат заредени, за да започне създаването на регистрация.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "От настройките на устройството, **включете автоматичното попълване на пароли и секретни ключове.**";
 "ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Изключете ключодържателя на iCloud**, за да направите JAM Vault своя източник за авт. попълване по подразбиране.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Включете Биуторден**, за да използвате запазените си пароли за вписване в регистрациите си.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Включете JAM Vault**, за да използвате запазените си пароли за вписване в регистрациите си.";
 "TurnOnAutoFill" = "Включете автоматичното попълване";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Използвайте автоматичното попълване, за да се вписвате с едно докосване.";
 "NeedHelpCheckOutAutofillHelp" = "Имате ли нужда от помощ? Прегледайте **[помощта за автоматичното попълване](%1$@)**";
@@ -804,14 +804,14 @@
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Отворете нов раздел в браузъра на компютъра си и **отидете в %1$@**";
 "LogInToTheBitwardenWebApp" = "**Впишете се в приложението по уеб на JAM Vault.**";
 "ImportLoginsToBitwarden" = "Внасяне на данните за вписване в JAM Vault";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "В навигацията на Биуорден **намерете раздела Инструменти** и **изберете функцията за Внасяне на данни**.";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "В навигацията на JAM Vault **намерете раздела Инструменти** и **изберете функцията за Внасяне на данни**.";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Попълнете формуляра и **внесете файла със запазените пароли**.";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "**Изберете възможността за Внасяне на данни** в приложението по уеб, а след това натиснете **Готово**, за да завършите синхронизирането.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "За по-сигурно **изтрийте файла със запазените пароли**.";
 "BitwardenTools" = "Инструменти на JAM Vault";
 "ImportSuccessful" = "Внасянето е успешно!";
 "ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Управлявайте данните си за вписване, където и да се намирате, с инструментите на JAM Vault налични в уеб и настолното приложение.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Управлявайте абонаментния си план в приложението по уеб на Битоурден.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Управлявайте абонаментния си план в приложението по уеб на JAM Vault.";
 "DownloadTheBrowserExtension" = "Свалете добавката за браузър";
 "GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Посетете jamitd.co.uk/download, за да вградите JAM Vault в любимия си браузър и да използвате възможностите му по-лесно.";
 "UseTheWebApp" = "Използвайте приложението по уеб";
@@ -1026,7 +1026,7 @@
 "SyncWithTheBitwardenApp" = "Синхронизиране с приложението на JAM Vault";
 "TakeMeToTheAppSettings" = "Към настройките на приложението";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "Предоставеният формат на данните не отговаря на това, което се очаква. Моля, проверете файла и се уверете, че се ползват правилните типове данни.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Кодовете не могат да бъдат синхронизирани с приложението на JAM Vault. Уверете се, че и двете приложения са актуализиран до последна версия. Все още имате достъп до текущите си кодове в приложението на Битурден.";
+"UnableToSyncCodesFromTheBitwardenApp" = "Кодовете не могат да бъдат синхронизирани с приложението на JAM Vault. Уверете се, че и двете приложения са актуализиран до последна версия. Все още имате достъп до текущите си кодове в приложението на JAM Vault.";
 "UnexpectedDataFormat" = "Неочакван формат на данните";
 "UseYourDeviceCameraToScanCodes" = "Използвайте камерата на устройството си, за да сканирате кодовете";
 "VerificationCodeAdded" = "Добавен е код за потвърждаване";
