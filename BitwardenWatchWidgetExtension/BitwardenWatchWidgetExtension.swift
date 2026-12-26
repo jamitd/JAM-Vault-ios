@@ -67,7 +67,7 @@ struct BitwardenWatchWidgetExtension: Widget {
                     .background()
             }
         }
-        .configurationDisplayName("Bitwarden")
+        .configurationDisplayName("JAM Vault")
         .supportedFamilies([.accessoryCircular, .accessoryCorner, .accessoryInline])
     }
 }

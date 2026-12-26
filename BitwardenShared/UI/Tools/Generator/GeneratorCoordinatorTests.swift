@@ -101,14 +101,14 @@ class GeneratorCoordinatorTests: BitwardenTestCase {
     /// stack navigator.
     @MainActor
     func test_navigateTo_generator_withEmailType() throws {
-        subject.navigate(to: .generator(emailWebsite: "bitwarden.com"))
+        subject.navigate(to: .generator(emailWebsite: "jamitd.co.uk"))
 
         let action = try XCTUnwrap(stackNavigator.actions.last)
         XCTAssertEqual(action.type, .replaced)
         XCTAssertTrue(action.view is GeneratorView)
 
         let store = try XCTUnwrap((action.view as? GeneratorView)?.store)
-        XCTAssertEqual(store.state.usernameState.emailWebsite, "bitwarden.com")
+        XCTAssertEqual(store.state.usernameState.emailWebsite, "jamitd.co.uk")
     }
 
     /// `navigate(to:)` with `.generator` and `.password` pushes the generator view onto the stack

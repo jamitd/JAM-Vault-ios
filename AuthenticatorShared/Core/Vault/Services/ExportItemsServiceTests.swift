@@ -118,7 +118,7 @@ final class ExportItemsServiceTests: BitwardenTestCase {
     ///
     func test_fileName_json() {
         let fileType = ExportFileType.json
-        let expectedName = "bitwarden_authenticator_export_20240214000000.json"
+        let expectedName = "jamvault_authenticator_export_20240214000000.json"
         let name = subject.generateExportFileName(format: fileType)
         XCTAssertEqual(name, expectedName)
     }

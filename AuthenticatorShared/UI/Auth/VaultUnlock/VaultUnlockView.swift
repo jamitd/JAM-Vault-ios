@@ -35,10 +35,11 @@ struct VaultUnlockView: View {
 
             Image(decorative: Asset.Images.authenticatorLogo)
                 .resizable()
-                .frame(width: 232, height: 63)
+                .scaledToFit()
+                .frame(width: 232, height: 128)
 
             biometricAuthButton
-                .offset(y: 63 + 48)
+                .offset(y: 128 + 16)
                 .padding(16)
         }
         .ignoresSafeArea()

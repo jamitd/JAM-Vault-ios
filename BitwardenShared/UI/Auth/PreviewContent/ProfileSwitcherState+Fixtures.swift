@@ -21,7 +21,7 @@ extension ProfileSwitcherItem {
         isUnlocked: false,
         userId: "2",
         userInitials: "AA",
-        webVault: "bitwarden.com",
+        webVault: "jamitd.co.uk",
     )
 
     static let fixtureLoggedOut = ProfileSwitcherItem.fixture(
@@ -31,7 +31,7 @@ extension ProfileSwitcherItem {
         isUnlocked: false,
         userId: "2",
         userInitials: "AA",
-        webVault: "bitwarden.com",
+        webVault: "jamitd.co.uk",
     )
 
     static let fixtureUnlocked = ProfileSwitcherItem.fixture(
@@ -41,7 +41,7 @@ extension ProfileSwitcherItem {
         isUnlocked: true,
         userId: "2",
         userInitials: "AA",
-        webVault: "bitwarden.com",
+        webVault: "jamitd.co.uk",
     )
 }
 
@@ -54,7 +54,7 @@ extension ProfileSwitcherItem {
         isUnlocked: Bool = false,
         userId: String = UUID().uuidString,
         userInitials: String? = nil,
-        webVault: String = "vault.bitwarden.com",
+        webVault: String = "vault.jamitd.co.uk",
     ) -> ProfileSwitcherItem {
         ProfileSwitcherItem(
             canBeLocked: canBeLocked,

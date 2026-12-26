@@ -18,7 +18,7 @@ class SyncWithBrowserViewSnapshotTests: BitwardenTestCase {
         super.setUp()
 
         processor = MockProcessor(state: SyncWithBrowserState(
-            vaultUrl: "https://example.bitwarden.com",
+            vaultUrl: "https://example.jamitd.co.uk",
         ))
         let store = Store(processor: processor)
 

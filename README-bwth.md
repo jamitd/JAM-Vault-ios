@@ -1,10 +1,10 @@
 # Test Harness
 
-A playground application for testing and demonstrating various Bitwarden iOS features and flows.
+A playground application for testing and demonstrating various JAM Vault iOS features and flows.
 
 ## Overview
 
-The Test Harness app provides a simple interface to trigger and test different scenarios within the Bitwarden iOS ecosystem, including:
+The Test Harness app provides a simple interface to trigger and test different scenarios within the JAM Vault iOS apps, including:
 
 - Password Autofill flows
 - Passkey Autofill flows (coming soon)
@@ -20,7 +20,7 @@ This app is designed for:
 
 ## Structure
 
-The app follows the same architectural patterns as the main Bitwarden apps:
+The app follows the same architectural patterns as the main JAM Vault apps:
 - Coordinator-based navigation
 - Processor/State/Action/Effect pattern for views
 - Service container for dependency injection

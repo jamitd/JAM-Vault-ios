@@ -98,7 +98,8 @@ class StartRegistrationProcessor: StateProcessor<
         switch effect {
         case .appeared:
             await regionHelper.loadRegion()
-            state.isReceiveMarketingToggleOn = state.region == .unitedStates
+            // Marketing emails are opt-in: UK rules don't allow consent to be switched on by default.
+            state.isReceiveMarketingToggleOn = false
         case .regionTapped:
             await regionHelper.presentRegionSelectorAlert(
                 title: Localizations.creatingOn,

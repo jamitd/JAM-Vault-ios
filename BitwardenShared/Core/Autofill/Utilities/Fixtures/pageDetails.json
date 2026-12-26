@@ -1,15 +1,15 @@
 {
   "documentUUID": "oneshotUUID",
   "title": "Bitwarden Web vault",
-  "url": "https://vault.bitwarden.com/#/lock",
-  "documentUrl": "https://vault.bitwarden.com/#/lock",
-  "tabUrl": "https://vault.bitwarden.com/#/lock",
+  "url": "https://vault.jamitd.co.uk/#/lock",
+  "documentUrl": "https://vault.jamitd.co.uk/#/lock",
+  "tabUrl": "https://vault.jamitd.co.uk/#/lock",
   "forms": {
     "__form__0": {
       "opid": "__form__0",
       "htmlName": "",
       "htmlID": "",
-      "htmlAction": "https://vault.bitwarden.com/#/lock",
+      "htmlAction": "https://vault.jamitd.co.uk/#/lock",
       "htmlMethod": "get"
     }
   },

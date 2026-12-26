@@ -3,7 +3,7 @@
 "AddFolder" = "პაპკის დამატება";
 "AnErrorHasOccurred" = "დაფიქსირდა შეცდომა.";
 "Back" = "უკან";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "გაუქმება";
 "Copy" = "კოპირება";
 "CopyLicenseNumber" = "ლიცენზიის ნომრის კოპირება";
@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "ფრაზები ხშირად უფრო ადვილი დასამახსოვრებელი და ასაკრეფია, ვიდრე შემთხვევითი პაროლები. ისინი გამოსადეგია, როცა გჭირდებათ ანგარიშებში შესვლა, სადაც ავტოშევსება მიუწვდომელია, მაგალითად, ტელევიზორის სტრიმინგ სერვისი.";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "უნიკალური მომხმარებლის სახელები დამატებით უსაფრთხოებას ქმნის და ხელს უშლის ჰაკერებს თქვენი ანგარიშების პოვნაში.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "გამოიყენეთ ეს პარამეტრები თქვენი პაროლის ანგარიშის ვებსაიტის მოთხოვნებთან შესატყვისად.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "მას შემდეგ, რაც ახალ პაროლს Bitwarden-ში შეინახავთ, არ დაგავიწყდეთ მისი განახლება ანგარიშის ვებსაიტზე.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "მას შემდეგ, რაც ახალ პაროლს JAM Vault-ში შეინახავთ, არ დაგავიწყდეთ მისი განახლება ანგარიშის ვებსაიტზე.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "ამ ანგარიშზე წვდომისთვის ავტოშევსების გამოსაყენებლად, უნდა დაამატოთ ვებ-მისამართი.";
 "Username" = "მომხმარებლის სახელი";
 "ValidationFieldRequired" = "ველი %1$@ სავალდებულოა.";
@@ -97,13 +97,13 @@
 "ReactivateAppExtension" = "აპლიკაციის გაფართოების ხელახალი აქტივაცია";
 "ExtensionAlmostDone" = "თითქმის მზადაა!";
 "ExtensionEnable" = "აპლიკაციის გაფართოების გააქტიურება";
-"ExtensionInSafari" = "Safari-ში, იპოვეთ Bitwarden გაზიარების ხატის გამოყენებით (მინიშნება: გადააფურცლეთ მარჯვნივ მენიუს ქვედა რიგში).";
+"ExtensionInSafari" = "Safari-ში, იპოვეთ JAM Vault გაზიარების ხატის გამოყენებით (მინიშნება: გადააფურცლეთ მარჯვნივ მენიუს ქვედა რიგში).";
 "ExtensionInstantAccess" = "მყისიერი წვდომა თქვენს პაროლებზე!";
 "ExtensionReady" = "მზად ხართ შესასვლელად!";
 "ExtensionSetup" = "ახლა თქვენი შესვლის მონაცემები ადვილად ხელმისაწვდომია Safari, Chrome და სხვა მხარდაჭერილი აპლიკაციებიდან.";
-"ExtensionSetup2" = "Safari-სა და Chrome-ში, იპოვეთ Bitwarden გაზიარების ხატის გამოყენებით (მინიშნება: გადააფურცლეთ მარჯვნივ გაზიარების მენიუს ქვედა რიგში).";
-"ExtensionTapIcon" = "გაფართოების გასაშვებად, შეეხეთ Bitwarden-ის ხატს მენიუში.";
-"ExtensionTurnOn" = "Safari-სა და სხვა აპებში Bitwarden-ის ჩასართავად, შეეხეთ \"მეტი\" ხატს მენიუს ქვედა რიგში.";
+"ExtensionSetup2" = "Safari-სა და Chrome-ში, იპოვეთ JAM Vault გაზიარების ხატის გამოყენებით (მინიშნება: გადააფურცლეთ მარჯვნივ გაზიარების მენიუს ქვედა რიგში).";
+"ExtensionTapIcon" = "გაფართოების გასაშვებად, შეეხეთ JAM Vault-ის ხატს მენიუში.";
+"ExtensionTurnOn" = "Safari-სა და სხვა აპებში JAM Vault-ის ჩასართავად, შეეხეთ \"მეტი\" ხატს მენიუს ქვედა რიგში.";
 "Favorite" = "რჩეულში დამატება";
 "Fingerprint" = "თითის ანაბეჭდი";
 "GeneratePassword" = "პაროლის გენერირება";
@@ -114,7 +114,7 @@
 "Immediately" = "დაუყოვნებლივ";
 "VaultTimeoutLogOutConfirmation" = "გასვლა წაშლის სეიფზე ყველა წვდომას და დროის ამოწურვის შემდეგ საჭიროებს ონლაინ ავთენტიფიკაციას. დარწმუნებული ხართ, რომ გსურთ ამ პარამეტრის გამოყენება?";
 "LoggingIn" = "შესვლა…";
-"LogInToBitwarden" = "Bitwarden-ში შესვლა";
+"LogInToBitwarden" = "JAM Vault-ში შესვლა";
 "MasterPasswordConfirmationValMessage" = "პაროლის დადასტურება არასწორია.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "მთავარი პაროლი არის პაროლი, რომელსაც იყენებთ თქვენს სეიფზე წვდომისთვის.";
 "MasterPasswordHint" = "მთავარი პაროლის მინიშნება";
@@ -131,7 +131,7 @@
 "PasswordHint" = "პაროლის მინიშნება";
 "PasswordHintAlert" = "ჩვენ გამოგიგზავნეთ ელ. წერილი თქვენი მთავარი პაროლის მინიშნებით.";
 "PasswordOverrideAlert" = "დარწმუნებული ხართ, რომ გსურთ მიმდინარე პაროლის ჩანაცვლება?";
-"PushNotificationAlert" = "Bitwarden ინახავს თქვენს სეიფს ავტომატურად სინქრონიზებულს პუშ-შეტყობინებების გამოყენებით. საუკეთესო გამოცდილებისთვის, გთხოვთ, აირჩიოთ \"ნებადართული\" შემდეგ მოთხოვნაზე, როცა გთხოვენ პუშ-შეტყობინებების დაშვებას.";
+"PushNotificationAlert" = "JAM Vault ინახავს თქვენს სეიფს ავტომატურად სინქრონიზებულს პუშ-შეტყობინებების გამოყენებით. საუკეთესო გამოცდილებისთვის, გთხოვთ, აირჩიოთ \"ნებადართული\" შემდეგ მოთხოვნაზე, როცა გთხოვენ პუშ-შეტყობინებების დაშვებას.";
 "Security" = "უსაფრთხოება";
 "ItemUpdated" = "ჩანაწერი შენახულია";
 "Submitting" = "გაგზავნა…";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "განბლოკვა Optic ID-ით";
 "UnlockWithPIN" = "განბლოკვა PIN კოდით";
 "VerificationCode" = "დადასტურების კოდი";
-"WebVault" = "Bitwarden ვებ-სეიფი";
+"WebVault" = "JAM Vault ვებ-სეიფი";
 "Items" = "ჩანაწერები";
 "ExtensionActivated" = "გაფართოება გააქტიურებულია!";
 "ItemsForUri" = "ჩანაწერები %1$@-ისთვის";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "გარემოს URL-ები შენახულია.";
 "IdentityUrl" = "იდენტობის სერვერის URL";
 "SelfHostedEnvironment" = "საკუთარ სერვერზე განთავსებული გარემო";
-"SelfHostedEnvironmentFooter" = "მიუთითეთ თქვენი ლოკალური Bitwarden ინსტალაციის ძირითადი URL.";
+"SelfHostedEnvironmentFooter" = "მიუთითეთ თქვენი ლოკალური JAM Vault ინსტალაციის ძირითადი URL.";
 "ServerUrl" = "სერვერის URL";
 "WebVaultUrl" = "ვებ-სეიფის სერვერის URL";
 "CustomFields" = "მორგებული ველები";
@@ -261,7 +261,7 @@
 "ShowWebsiteIcons" = "ვებსაიტის ხატულების ჩვენება";
 "ShowWebsiteIconsDescription" = "აჩვენეთ ცნობადი სურათი თითოეულ შესვლასთან.";
 "IconsUrl" = "ხატულების სერვერის URL";
-"AutofillWithBitwarden" = "ავტოშევსება Bitwarden-ით";
+"AutofillWithBitwarden" = "ავტოშევსება JAM Vault-ით";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "კოლექციები";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -302,9 +302,9 @@
 "AutofillTurnOn2" = "2. შეეხეთ \"პაროლები\"";
 "AutofillTurnOn3" = "3. შეეხეთ \"პაროლების ავტოშევსება\"";
 "AutofillTurnOn4" = "4. ჩართეთ ავტოშევსება";
-"AutofillTurnOn5" = "5. აირჩიეთ \"Bitwarden\"";
+"AutofillTurnOn5" = "5. აირჩიეთ \"JAM Vault\"";
 "PasswordAutofill" = "პაროლის ავტოშევსება";
-"BitwardenAutofillAlert2" = "ახალი შესვლების სეიფში დამატების ყველაზე მარტივი გზაა Bitwarden-ის პაროლის ავტოშევსების გაფართოების გამოყენება. გაიგეთ მეტი Bitwarden-ის პაროლის ავტოშევსების გაფართოების გამოყენების შესახებ \"პარამეტრების\" ეკრანზე გადასვლით.";
+"BitwardenAutofillAlert2" = "ახალი შესვლების სეიფში დამატების ყველაზე მარტივი გზაა JAM Vault-ის პაროლის ავტოშევსების გაფართოების გამოყენება. გაიგეთ მეტი JAM Vault-ის პაროლის ავტოშევსების გაფართოების გამოყენების შესახებ \"პარამეტრების\" ეკრანზე გადასვლით.";
 "InvalidEmail" = "არასწორი ელ. ფოსტის მისამართი.";
 "InvalidEmailAddresses" = "არასწორი ელ. ფოსტის მისამართები";
 "NoEmailAddressesEntered" = "ელ. ფოსტის მისამართები არ არის შეყვანილი";
@@ -631,7 +631,7 @@
 "Vault" = "სეიფი";
 "Appearance" = "გარეგნობა";
 "AccountSecurity" = "ანგარიშის უსაფრთხოება";
-"BitwardenHelpCenter" = "Bitwarden-ის დახმარების ცენტრი";
+"BitwardenHelpCenter" = "JAM Vault-ის დახმარების ცენტრი";
 "SyncNow" = "ახლავე სინქრონიზაცია";
 "UnlockOptions" = "განბლოკვის ვარიანტები";
 "SessionTimeout" = "სესიის ვადის ამოწურვა";
@@ -642,12 +642,12 @@
 "ContinueToPrivacyPolicy" = "კონფიდენციალურობის პოლიტიკაზე გადასვლა?";
 "ContinueToAppStore" = "აპლიკაციების მაღაზიაში გაგრძელება?";
 "ContinueWithoutSyncing" = "სინქრონიზაციის გარეშე გაგრძელება";
-"TwoStepLoginDescriptionLong" = "გახადეთ თქვენი ანგარიში უფრო უსაფრთხო ორსაფეხურიანი შესვლის დაყენებით Bitwarden-ის ვებ-აპში.";
+"TwoStepLoginDescriptionLong" = "გახადეთ თქვენი ანგარიში უფრო უსაფრთხო ორსაფეხურიანი შესვლის დაყენებით JAM Vault-ის ვებ-აპში.";
 "YouCanImportDataToYourVaultOnX" = "თქვენ შეგიძლიათ მონაცემების იმპორტი თქვენს სეიფში %1$@-ზე.";
-"PrivacyPolicyDescriptionLong" = "გაეცანით ჩვენს კონფიდენციალურობის პოლიტიკას bitwarden.com-ზე.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "გაეცანით თქვენი Bitwarden ანგარიშის მეტ ფუნქციას ვებ-აპში.";
-"LearnAboutOrganizationsDescriptionLong" = "Bitwarden საშუალებას გაძლევთ გაუზიაროთ თქვენი სეიფის ჩანაწერები სხვებს ორგანიზაციის გამოყენებით. გაიგეთ მეტი bitwarden.com ვებსაიტზე.";
-"RateAppDescriptionLong" = "დაეხმარეთ სხვებს გაიგონ, არის თუ არა Bitwarden მათთვის შესაფერისი. ეწვიეთ აპლიკაციების მაღაზიას და დატოვეთ შეფასება ახლავე.";
+"PrivacyPolicyDescriptionLong" = "გაეცანით ჩვენს კონფიდენციალურობის პოლიტიკას jamitd.co.uk-ზე.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "გაეცანით თქვენი JAM Vault ანგარიშის მეტ ფუნქციას ვებ-აპში.";
+"LearnAboutOrganizationsDescriptionLong" = "JAM Vault საშუალებას გაძლევთ გაუზიაროთ თქვენი სეიფის ჩანაწერები სხვებს ორგანიზაციის გამოყენებით. გაიგეთ მეტი jamitd.co.uk ვებსაიტზე.";
+"RateAppDescriptionLong" = "დაეხმარეთ სხვებს გაიგონ, არის თუ არა JAM Vault მათთვის შესაფერისი. ეწვიეთ აპლიკაციების მაღაზიას და დატოვეთ შეფასება ახლავე.";
 "CreatedX" = "შეიქმნა %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "თქვენი ორგანიზაციის ნებართვები განახლდა, რაც მოითხოვს მთავარი პაროლის დაყენებას.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "თქვენი ორგანიზაცია მოითხოვს მთავარი პაროლის დაყენებას.";
@@ -679,19 +679,19 @@
 "EmailVerified" = "ელფოსტა გადამოწმებულია";
 "AccountSuccessfullyCreated" = "ანგარიში წარმატებით შეიქმნა!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "გაგრძელებით, თქვენ ეთანხმებით **[მომსახურების პირობებს](%1$@)** და **[კონფიდენციალურობის პოლიტიკას](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "მიიღეთ რჩევები, განცხადებები და კვლევის შესაძლებლობები Bitwarden-ისგან თქვენს ელ. ფოსტაზე. **[გამოწერა](%1$@)** ნებისმიერ დროს შეგიძლიათ.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "მიიღეთ რჩევები, განცხადებები და კვლევის შესაძლებლობები JAM IT & Design-ისგან თქვენს ელ. ფოსტაზე. **[გამოწერა](%1$@)** ნებისმიერ დროს შეგიძლიათ.";
 "UserVerificationForPasskey" = "მომხმარებლის ვერიფიკაცია passkey-სთვის";
 "ExploreTheGenerator" = "გენერატორის დათვალიერება";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "გაიგეთ მეტი უსაფრთხო შესვლის მონაცემების გენერირების შესახებ ინტერაქტიული ტურით.";
 "ExportVaultFilePwProtectInfo" = "ეს ფაილის ექსპორტი დაცული იქნება პაროლით და გაშიფვრისთვის საჭირო იქნება ფაილის პაროლი.";
 "IntroCarouselPage1Title" = "უსაფრთხოება, პრიორიტეტული";
-"IntroCarouselPage1Message" = "შეინახეთ შესვლები, ბარათები და პირადობები თქვენს უსაფრთხო სეიფში. Bitwarden იყენებს ნულოვანი ცოდნის, ბოლომდე დაშიფვრას, რათა დაიცვას ის, რაც თქვენთვის მნიშვნელოვანია.";
+"IntroCarouselPage1Message" = "შეინახეთ შესვლები, ბარათები და პირადობები თქვენს უსაფრთხო სეიფში. JAM Vault იყენებს ნულოვანი ცოდნის, ბოლომდე დაშიფვრას, რათა დაიცვას ის, რაც თქვენთვის მნიშვნელოვანია.";
 "IntroCarouselPage2Title" = "სწრაფი და მარტივი შესვლა";
 "IntroCarouselPage2Message" = "დააყენეთ ბიომეტრიული განბლოკვა და ავტოშევსება, რათა შეხვიდეთ თქვენს ანგარიშებში არც ერთი სიმბოლოს აკრეფის გარეშე.";
 "IntroCarouselPage3Title" = "გააუმჯობესეთ თქვენი შესვლები";
 "IntroCarouselPage3Message" = "გამოიყენეთ გენერატორი ძლიერი, უნიკალური პაროლების შესაქმნელად და შესანახად ყველა თქვენი ანგარიშისთვის.";
 "IntroCarouselPage4Title" = "თქვენი მონაცემები, როცა და სადაც გჭირდებათ";
-"IntroCarouselPage4Message" = "შეინახეთ შეუზღუდავი პაროლები შეუზღუდავ მოწყობილობაზე Bitwarden-ის მობილური, ბრაუზერის და დესკტოპის აპლიკაციებით.";
+"IntroCarouselPage4Message" = "შეინახეთ შეუზღუდავი პაროლები შეუზღუდავ მოწყობილობაზე JAM Vault-ის მობილური, ბრაუზერის და დესკტოპის აპლიკაციებით.";
 "AccountSetup" = "ანგარიშის დაყენება";
 "SetUpUnlock" = "განბლოკვის დაყენება";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "დააყენეთ ბიომეტრია ან აირჩიეთ PIN კოდი თქვენს სეიფზე სწრაფი წვდომისა და შესვლების ავტომატური შევსებისთვის.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "მთავარი პაროლი (სავალდებულო)";
 "RetypeMasterPasswordRequired" = "ხელახლა შეიყვანეთ მთავარი პაროლი (სავალდებულო)";
 "RetypeNewMasterPasswordRequired" = "ხელახლა შეიყვანეთ ახალი მთავარი პაროლი (სავალდებულო)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Bitwarden ვერ აღადგენს დაკარგულ ან დავიწყებულ მთავარ პაროლს.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "JAM Vault ვერ აღადგენს დაკარგულ ან დავიწყებულ მთავარ პაროლს.";
 "LearnAboutWaysToPreventAccountLockout" = "გაეცანით ანგარიშის დაბლოკვის თავიდან აცილების გზებს";
 "RestartRegistration" = "რეგისტრაციის ხელახლა დაწყება";
 "Expired" = "ვადაგასული";
@@ -742,18 +742,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "შეცდომა Duo-ს სერვისთან დაკავშირებისას. გამოიყენეთ სხვა ორსაფეხურიანი შესვლის მეთოდი ან დახმარებისთვის დაუკავშირდით Duo-ს.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "ანგარიშის შექმნის დასაწყებად Pre Auth URL-ების ჩატვირთვა ვერ მოხერხდა.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "თქვენი მოწყობილობის პარამეტრებიდან, **ჩართეთ ავტოშევსება პაროლებისა და Passkeys-ისთვის.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**გამორთეთ iCloud Keychain**, რათა Bitwarden იყოს თქვენი ნაგულისხმევი ავტოშევსების წყარო.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**ჩართეთ Bitwarden**, რათა გამოიყენოთ თქვენი შენახული პაროლები ანგარიშებში შესასვლელად.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**გამორთეთ iCloud Keychain**, რათა JAM Vault იყოს თქვენი ნაგულისხმევი ავტოშევსების წყარო.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**ჩართეთ JAM Vault**, რათა გამოიყენოთ თქვენი შენახული პაროლები ანგარიშებში შესასვლელად.";
 "TurnOnAutoFill" = "ავტოშევსების ჩართვა";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "გამოიყენეთ ავტოშევსება თქვენს ანგარიშებში ერთი შეხებით შესასვლელად.";
 "NeedHelpCheckOutAutofillHelp" = "გჭირდებათ დახმარება? გაეცანით **[ავტოშევსების დახმარებას](%1$@)**";
 "TurnOnLater" = "მოგვიანებით ჩართვა";
 "TurnOnAutoFillLaterQuestion" = "ავტოშევსების მოგვიანებით ჩართვა?";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "თქვენ შეგიძლიათ დაბრუნდეთ ამ ნაბიჯის დასასრულებლად ნებისმიერ დროს პარამეტრებში.";
-"ContinueToBitwarden" = "Bitwarden-ში გაგრძელება";
+"ContinueToBitwarden" = "JAM Vault-ში გაგრძელება";
 "BackToSettings" = "პარამეტრებში დაბრუნება";
 "YoureAllSet" = "ყველაფერი მზადაა!";
-"AutoFillActivatedDescriptionLong" = "ახლა შეგიძლიათ გამოიყენოთ ავტოშევსება აპლიკაციებსა და ვებსაიტებზე შესასვლელად თქვენი შენახული პაროლების გამოყენებით. ახლა შეგიძლიათ გაეცნოთ ყველაფერს, რასაც Bitwarden გთავაზობთ.";
+"AutoFillActivatedDescriptionLong" = "ახლა შეგიძლიათ გამოიყენოთ ავტოშევსება აპლიკაციებსა და ვებსაიტებზე შესასვლელად თქვენი შენახული პაროლების გამოყენებით. ახლა შეგიძლიათ გაეცნოთ ყველაფერს, რასაც JAM Vault გთავაზობთ.";
 "GetStarted" = "დაწყება";
 "Dismiss" = "დახურვა";
 "SaveAndProtectYourData" = "მონაცემების შენახვა და დაცვა";
@@ -788,7 +788,7 @@
 "ImportSavedLoginsDescriptionLong" = "გამოიყენეთ კომპიუტერი არსებული პაროლების მენეჯერიდან შესვლების იმპორტისთვის.";
 "ImportLogins" = "შესვლების იმპორტი";
 "GiveYourVaultAHeadStart" = "მიეცით თქვენს სეიფს თავდაპირველი ბიძგი";
-"ImportLoginsDescriptionLong" = "თქვენი კომპიუტერიდან, მიჰყევით ამ ინსტრუქციებს, რათა ექსპორტი გაუკეთოთ შენახულ პაროლებს თქვენი ბრაუზერიდან ან სხვა პაროლების მენეჯერიდან. შემდეგ, უსაფრთხოდ შემოიტანეთ ისინი Bitwarden-ში.";
+"ImportLoginsDescriptionLong" = "თქვენი კომპიუტერიდან, მიჰყევით ამ ინსტრუქციებს, რათა ექსპორტი გაუკეთოთ შენახულ პაროლებს თქვენი ბრაუზერიდან ან სხვა პაროლების მენეჯერიდან. შემდეგ, უსაფრთხოდ შემოიტანეთ ისინი JAM Vault-ში.";
 "ImportLoginsLater" = "შესვლების მოგვიანებით იმპორტი";
 "ImportLoginsLaterQuestion" = "შესვლების მოგვიანებით იმპორტი?";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "თქვენ შეგიძლიათ დაბრუნდეთ ამ ნაბიჯის დასასრულებლად ნებისმიერ დროს სეიფში პარამეტრების ქვეშ.";
@@ -802,20 +802,20 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "თქვენ წაშლით ამ ფაილს იმპორტის დასრულების შემდეგ.";
 "NeedHelpCheckOutImportHelp" = "გჭირდებათ დახმარება? გაეცანით **[იმპორტის დახმარებას](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "თქვენს კომპიუტერზე, გახსენით ბრაუზერის ახალი ჩანართი და **გადადით %1$@-ზე**.";
-"LogInToTheBitwardenWebApp" = "**შედით Bitwarden-ის ვებ-აპში.**";
-"ImportLoginsToBitwarden" = "Bitwarden-ში შესვლების იმპორტი";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Bitwarden-ის ნავიგაციაში, **იპოვეთ Tools ვარიანტი** და **აირჩიეთ Import data.**";
+"LogInToTheBitwardenWebApp" = "**შედით JAM Vault-ის ვებ-აპში.**";
+"ImportLoginsToBitwarden" = "JAM Vault-ში შესვლების იმპორტი";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "JAM Vault-ის ნავიგაციაში, **იპოვეთ Tools ვარიანტი** და **აირჩიეთ Import data.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "შეავსეთ ფორმა და **შემოიტანეთ თქვენი შენახული პაროლის ფაილი.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "ვებ-აპში **აირჩიეთ Import data**, შემდეგ **Done** სინქრონიზაციის დასასრულებლად.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "თქვენი უსაფრთხოებისთვის, დარწმუნდით, რომ **წაშალეთ თქვენი შენახული პაროლის ფაილი.**";
-"BitwardenTools" = "Bitwarden-ის ხელსაწყოები";
+"BitwardenTools" = "JAM Vault-ის ხელსაწყოები";
 "ImportSuccessful" = "იმპორტი წარმატებულია!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "მართეთ თქვენი შესვლები ნებისმიერი ადგილიდან Bitwarden-ის ვებ და დესკტოპ ხელსაწყოებით.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "მართეთ თქვენი გამოწერის გეგმა Bitwarden-ის ვებ-აპში.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "მართეთ თქვენი შესვლები ნებისმიერი ადგილიდან JAM Vault-ის ვებ და დესკტოპ ხელსაწყოებით.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "მართეთ თქვენი გამოწერის გეგმა JAM Vault-ის ვებ-აპში.";
 "DownloadTheBrowserExtension" = "ბრაუზერის გაფართოების ჩამოტვირთვა";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "გადადით bitwarden.com/download-ზე, რათა Bitwarden ინტეგრირდეს თქვენს საყვარელ ბრაუზერში უწყვეტი გამოცდილებისთვის.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "გადადით jamitd.co.uk/download-ზე, რათა JAM Vault ინტეგრირდეს თქვენს საყვარელ ბრაუზერში უწყვეტი გამოცდილებისთვის.";
 "UseTheWebApp" = "ვებ-აპის გამოყენება";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "შედით bitwarden.com-ზე, რათა მარტივად მართოთ თქვენი ანგარიში და განაახლოთ პარამეტრები.";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "შედით vault.jamitd.co.uk-ზე, რათა მარტივად მართოთ თქვენი ანგარიში და განაახლოთ პარამეტრები.";
 "AutofillPasswords" = "პაროლების ავტოშევსება";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "დააყენეთ ავტოშევსება ყველა თქვენს მოწყობილობაზე, რათა შეხვიდეთ ერთი შეხებით ნებისმიერ ადგილას.";
 "GotIt" = "გავიგე";
@@ -830,7 +830,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "ანგარიში არ მოიძებნა. გთხოვთ, ხელახლა შეხვიდეთ, თუ ეს შეცდომა კვლავ გამოჩნდება.";
 "ImportError" = "შემოტანის შეცდომა";
 "NoLoginsWereImported" = "არც ერთი შესვლა არ იქნა იმპორტირებული";
-"ThisIsNotARecognizedServerDescriptionLong" = "ეს არ არის აღიარებული Bitwarden სერვერი. შესაძლოა, დაგჭირდეთ თქვენს პროვაიდერთან შემოწმება ან სერვერის განახლება.";
+"ThisIsNotARecognizedServerDescriptionLong" = "ეს არ არის აღიარებული JAM Vault სერვერი. შესაძლოა, დაგჭირდეთ თქვენს პროვაიდერთან შემოწმება ან სერვერის განახლება.";
 "LoginsImported" = "შესვლები იმპორტირებულია";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "გახსოვდეთ, რომ წაშალოთ იმპორტირებული პაროლის ფაილი თქვენი კომპიუტერიდან.";
 "SomethingWentWrong" = "რაღაც არასწორად მოხდა";
@@ -904,8 +904,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "ჩართეთ დროებითი ჟურნალირება ჟურნალების ადგილობრივად შესაგროვებლად და შესამოწმებლად. ჩართვისას, აპლიკაციის მდგომარეობები და ქსელური გამოძახებები შეიძლება ჩაიწეროს — არასოდეს მგრძნობიარე სეიფის ინფორმაცია.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "დასაწყებად, დააყენეთ ჟურნალირების ხანგრძლივობა. ჟურნალირება ავტომატურად გამოირთვება ამ პერიოდის შემდეგ, რაც მოგცემთ დროს აქტივობის ჩასაწერად ნებისმიერი პრობლემის რეპროდუცირებისას.";
 "LoggingDuration" = "ჟურნალირების ხანგრძლივობა";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ჟურნალები ავტომატურად წაიშლება 30 დღის შემდეგ. Bitwarden-ს შეუძლია წვდომა თქვენს ჟურნალის მონაცემებზე მხოლოდ მაშინ, როცა თქვენ გააზიარებთ მას.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "დეტალებისთვის, თუ რა ჩაიწერება და არ ჩაიწერება, ეწვიეთ **[Bitwarden-ის დახმარების ცენტრს](%1$@)**.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "ჟურნალები ავტომატურად წაიშლება 30 დღის შემდეგ. JAM IT & Design-ს შეუძლია წვდომა თქვენს ჟურნალის მონაცემებზე მხოლოდ მაშინ, როცა თქვენ გააზიარებთ მას.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "დეტალებისთვის, თუ რა ჩაიწერება და არ ჩაიწერება, ეწვიეთ **[JAM Vault-ის დახმარების ცენტრს](%1$@)**.";
 "ShowMore" = "მეტის ჩვენება";
 "ShowLess" = "ნაკლების ჩვენება";
 "ItemNameX" = "ჩანაწერის სახელი, %1$@";
@@ -941,7 +941,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "გთხოვთ, დაადასტუროთ ქვემოთ მოცემული დომენი თქვენი ორგანიზაციის ადმინისტრატორთან.\n\nKey Connector დომენი:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "ნამდვილად გსურთ ამ ჟურნალის წაშლა?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "ნამდვილად გსურთ ყველა ჩაწერილი ჟურნალის წაშლა?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "ეს ანგარიში მскоро წაიშლება. Bitwarden-ის გამოყენების გასაგრძელებლად, შედით %1$@-ზე.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "ეს ანგარიში მскоро წაიშლება. JAM Vault-ის გამოყენების გასაგრძელებლად, შედით %1$@-ზე.";
 "AppSettings" = "აპლიკაციის პარამეტრები";
 "ViewFileSend" = "ფაილის Send-ის ნახვა";
 "ViewTextSend" = "ტექსტის Send-ის ნახვა";
@@ -965,23 +965,23 @@
 "LastEdited" = "ბოლო რედაქტირება: %1$@";
 "PasswordLastUpdated" = "პაროლი ბოლოს განახლდა: %1$@";
 "DecryptionError" = "გაშიფვრის შეცდომა";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Bitwarden-მა ვერ შეძლო ამ სეიფის ჩანაწერის გაშიფვრა. მონაცემთა დამატებითი დაკარგვის თავიდან ასაცილებლად, დააკოპირეთ და გააზიარეთ ეს შეცდომის ანგარიში მომხმარებლის მხარდაჭერასთან.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "JAM Vault-მა ვერ შეძლო ამ სეიფის ჩანაწერის გაშიფვრა. მონაცემთა დამატებითი დაკარგვის თავიდან ასაცილებლად, დააკოპირეთ და გააზიარეთ ეს შეცდომის ანგარიში მომხმარებლის მხარდაჭერასთან.";
 "CopyErrorReport" = "შეცდომის ანგარიშის კოპირება";
 "ErrorCannotDecrypt" = "[შეცდომა: გაშიფვრა შეუძლებელია]";
-"AccountsSyncedFromBitwardenApp" = "Bitwarden აპიდან სინქრონიზებული ანგარიშები";
+"AccountsSyncedFromBitwardenApp" = "JAM Vault აპიდან სინქრონიზებული ანგარიშები";
 "AddANewCodeToSecure" = "თქვენი ანგარიშების უსაფრთხოებისთვის დაამატეთ ახალი კოდი.";
 "AddCode" = "კოდის დამატება";
 "Advanced" = "გაფართოებული";
 "Algorithm" = "ალგორითმი";
 "AllowAuthenticatorAppSyncingInSettingsToViewAllYourVerificationCodesHere" = "ყველა თქვენი დადასტურების კოდის აქ სანახავად, დაუშვით Authenticator აპის სინქრონიზაცია პარამეტრებში.";
 "Backup" = "სარეზერვო ასლი";
-"BitwardenAuthenticator" = "Bitwarden Authenticator";
-"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Bitwarden Authenticator-ის მონაცემები ინახება სარეზერვოდ და შეიძლება აღდგეს თქვენი მოწყობილობის რეგულარული სარეზერვო ასლებით.";
-"CopyToBitwardenVault" = "Bitwarden სეიფში კოპირება";
+"BitwardenAuthenticator" = "JAM Vault Authenticator";
+"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "JAM Vault Authenticator-ის მონაცემები ინახება სარეზერვოდ და შეიძლება აღდგეს თქვენი მოწყობილობის რეგულარული სარეზერვო ასლებით.";
+"CopyToBitwardenVault" = "JAM Vault სეიფში კოპირება";
 "CreateVerificationCode" = "დადასტურების კოდის შექმნა";
 "Data" = "მონაცემები";
 "DefaultSaveOption" = "ნაგულისხმევი შენახვის ვარიანტი";
-"DownloadTheBitwardenApp" = "Bitwarden-ის აპლიკაციის ჩამოტვირთვა";
+"DownloadTheBitwardenApp" = "JAM Vault-ის აპლიკაციის ჩამოტვირთვა";
 "EnsureItsValidJsonAndTryAgain" = "დარწმუნდით, რომ ის მოქმედი JSON-ია და სცადეთ ხელახლა.";
 "FileCouldNotBeProcessed" = "ფაილის დამუშავება ვერ მოხერხდა";
 "GetVerificationCodesForAllYourAccounts" = "მიიღეთ დადასტურების კოდები ყველა თქვენი ანგარიშისთვის, რომლებიც იყენებენ 2-საფეხურიან ვერიფიკაციას.";
@@ -1006,27 +1006,27 @@
 "RequiredInformationIsMissing" = "აკლია საჭირო ინფორმაცია %1$@-ში. გთხოვთ, შეამოწმოთ ველი და სცადოთ ხელახლა.";
 "RequiredInformationMissing" = "აკლია საჭირო ინფორმაცია";
 "SaveHere" = "აქ შენახვა";
-"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "შეინახეთ ეს ავთენტიფიკატორის გასაღები აქ, ან დაამატეთ იგი თქვენი Bitwarden აპის შესვლაში.";
-"SaveToBitwarden" = "Bitwarden-ში შენახვა";
+"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "შეინახეთ ეს ავთენტიფიკატორის გასაღები აქ, ან დაამატეთ იგი თქვენი JAM Vault აპის შესვლაში.";
+"SaveToBitwarden" = "JAM Vault-ში შენახვა";
 "ScanCard" = "ბარათის სკანირება";
 "PositionYourCardInTheFrameToScanIt" = "მოათავსეთ თქვენი ბარათი ჩარჩოში მის სკანირებისთვის";
 "EnableCameraPermissionInSettingsToScanYourCard" = "თქვენი ბარათის სკანირებისთვის, ჩართეთ კამერაზე წვდომა პარამეტრებში.";
 "ScanComplete" = "სკანირება დასრულებულია";
 "ScanTheQRCodeInYourSettings" = "დაასკანირეთ QR კოდი თქვენი 2-საფეხურიანი ვერიფიკაციის პარამეტრებში ნებისმიერი ანგარიშისთვის.";
-"SecureYourAssetsWithBitwardenAuthenticator" = "დაიცავით თქვენი ანგარიშები Bitwarden Authenticator-ით";
+"SecureYourAssetsWithBitwardenAuthenticator" = "დაიცავით თქვენი ანგარიშები JAM Vault Authenticator-ით";
 "SetSaveLocallyAsYourDefaultSaveOption" = "დააყენოთ \"ადგილობრივად შენახვა\" თქვენს ნაგულისხმევ შენახვის ვარიანტად?";
-"SetSaveToBitwardenAsYourDefaultSaveOption" = "დააყენოთ \"Bitwarden-ში შენახვა\" თქვენს ნაგულისხმევ შენახვის ვარიანტად?";
+"SetSaveToBitwardenAsYourDefaultSaveOption" = "დააყენოთ \"JAM Vault-ში შენახვა\" თქვენს ნაგულისხმევ შენახვის ვარიანტად?";
 "SignInUsingUniqueCodes" = "შესვლა უნიკალური კოდების გამოყენებით";
 "Skip" = "გამოტოვება";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "შეინახეთ ყველა თქვენი შესვლა და დაასინქრონეთ დადასტურების კოდები პირდაპირ Authenticator აპთან.";
-"SyncWithBrowserDescriptionLong" = "%1$@-თან დასაკავშირებლად, დაასინქრონეთ თქვენი ნაგულისხმევი ბრაუზერი Bitwarden-ის მობილურ აპთან. როცა ბრაუზერი გაიხსნება, დაასრულეთ შესვლა, თუ მოთხოვნილია. სინქრონიზაციის დასრულების შემდეგ, დაბრუნდებით ამ აპში.";
-"SyncWithBitwardenApp" = "Bitwarden აპთან სინქრონიზაცია";
+"SyncWithBrowserDescriptionLong" = "%1$@-თან დასაკავშირებლად, დაასინქრონეთ თქვენი ნაგულისხმევი ბრაუზერი JAM Vault-ის მობილურ აპთან. როცა ბრაუზერი გაიხსნება, დაასრულეთ შესვლა, თუ მოთხოვნილია. სინქრონიზაციის დასრულების შემდეგ, დაბრუნდებით ამ აპში.";
+"SyncWithBitwardenApp" = "JAM Vault აპთან სინქრონიზაცია";
 "SyncWithBrowser" = "ბრაუზერთან სინქრონიზაცია";
-"SyncWithTheBitwardenApp" = "Bitwarden აპთან სინქრონიზაცია";
+"SyncWithTheBitwardenApp" = "JAM Vault აპთან სინქრონიზაცია";
 "TakeMeToTheAppSettings" = "აპლიკაციის პარამეტრებში გადაყვანა";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "მოწოდებული მონაცემთა ფორმატი არ ემთხვევა მოსალოდნელს. გთხოვთ, შეამოწმოთ თქვენი ფაილი და დარწმუნდეთ, რომ სწორი მონაცემთა ტიპები გამოიყენება.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Bitwarden აპიდან კოდების სინქრონიზაცია შეუძლებელია. დარწმუნდით, რომ ორივე აპი განახლებულია. თქვენ მაინც შეგიძლიათ წვდომა თქვენს არსებულ კოდებზე Bitwarden აპში.";
+"UnableToSyncCodesFromTheBitwardenApp" = "JAM Vault აპიდან კოდების სინქრონიზაცია შეუძლებელია. დარწმუნდით, რომ ორივე აპი განახლებულია. თქვენ მაინც შეგიძლიათ წვდომა თქვენს არსებულ კოდებზე JAM Vault აპში.";
 "UnexpectedDataFormat" = "მოულოდნელი მონაცემთა ფორმატი";
 "UseYourDeviceCameraToScanCodes" = "გამოიყენეთ თქვენი მოწყობილობის კამერა კოდების სკანირებისთვის";
 "VerificationCodeAdded" = "დადასტურების კოდი დაემატა";
@@ -1036,7 +1036,7 @@
 "SelectAccount" = "აირჩიეთ ანგარიში";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "ანგარიშები";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI შესაბამისობის გამოვლენა აკონტროლებს, თუ როგორ ამოიცნობს Bitwarden ავტოშევსების წინადადებებს.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI შესაბამისობის გამოვლენა აკონტროლებს, თუ როგორ ამოიცნობს JAM Vault ავტოშევსების წინადადებებს.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "“იწყება” არის გაფართოებული ვარიანტი, რომელიც ზრდის მონაცემების გამჟღავნების რისკს.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "“რეგულარული გამოხატულება” არის გაფართოებული ვარიანტი, რომელიც არასწორი გამოყენების შემთხვევაში ზრდის მონაცემების გამჟღავნების რისკს.";
 "StartsWithAdvanced" = "იწყება (გამოცდილებისთვის)";
@@ -1063,7 +1063,7 @@
 "ContactYourAdminToRegainAccess" = "წვდომის აღსადგენად, დაუკავშირდით თქვენს ადმინისტრატორს.";
 "LeaveX" = "%1$@-ის დატოვება";
 "YouLeftTheOrganization" = "თქვენ დატოვეთ ორგანიზაცია";
-"ItemTransferRequiresMainAppDescriptionLong" = "ორგანიზაცია ითხოვს თქვენი პირადი ჩანაწერების საკუთრებას. ამ მოთხოვნის განსახილველად და დასასრულებლად, გახსენით მთავარი Bitwarden აპი.";
+"ItemTransferRequiresMainAppDescriptionLong" = "ორგანიზაცია ითხოვს თქვენი პირადი ჩანაწერების საკუთრებას. ამ მოთხოვნის განსახილველად და დასასრულებლად, გახსენით მთავარი JAM Vault აპი.";
 "ThisSettingIsManagedByYourOrganization" = "ეს პარამეტრი მართულია თქვენი ორგანიზაციის მიერ.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "თქვენმა ორგანიზაციამ დააწესა სესიის მაქსიმალური ვადა %1$@-მდე.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "თქვენმა ორგანიზაციამ დააწესა სესიის ნაგულისხმევი ვადა არასდროს.";
@@ -1123,7 +1123,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock გასუფთავებულია.";
 "SsoCookiesCleared" = "SSO ქუქიები გასუფთავებულია";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "თქვენი მოთხოვნა შეწყდა, რადგან აპს დასჭირდა ხელახალი ავთენტიფიკაცია. გთხოვთ, სცადოთ ხელახლა.";
-"AutofillWithBitwardenDescriptionLong" = "Bitwarden-ს შეუძლია შემოგთავაზოს თქვენი პაროლები და სხვა მონაცემები, როცა აპლიკაციებსა და ვებსაიტებზე შედიხართ.";
+"AutofillWithBitwardenDescriptionLong" = "JAM Vault-ს შეუძლია შემოგთავაზოს თქვენი პაროლები და სხვა მონაცემები, როცა აპლიკაციებსა და ვებსაიტებზე შედიხართ.";
 "LearnMoreAboutAutofill" = "გაიგეთ მეტი ავტოშევსების შესახებ";
 "TurnOnNow" = "ახლავე ჩართვა";
 "AcceptTransfer" = "გადაცემის მიღება";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Free Premium Trial";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Welcome to your free Bitwarden vault";
+"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Archive items you don’t need without deleting them";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */
@@ -1333,7 +1333,7 @@
 /* Message on the Premium trial screen where Premium can't be purchased in the app. %1$@ is the date the trial ends, e.g. "January 2, 2027". */
 "YourFreeTrialEndsOnXAndYourItemsStayDescriptionLong" = "Your free trial ends on %1$@. Then you’ll switch to the Free plan, and your items stay in your vault.";
 /* Message on the Premium trial screen where Premium can't be purchased in the app. */
-"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the Bitwarden web app.";
+"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the JAM Vault web app.";
 /* Label for the date a Premium trial started. */
 "TrialStarted" = "Trial started";
 /* Label for the yearly price of Premium. */
@@ -1355,15 +1355,15 @@
 /* Monthly price of Premium in the Premium trial last-day alert. %1$@ is the price, e.g. "$1.65". */
 "XPerMonthCancelAnytime" = "%1$@ / month, cancel anytime.";
 /* Message of the Premium trial last-day alert where Premium can't be purchased in the app. */
-"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the Bitwarden web app.";
+"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the JAM Vault web app.";
 /* Label next to the date a Premium trial ended, e.g. "Trial ended    January 2, 2027". */
 "TrialEnded" = "Trial ended";
 /* Subtitle of the Plan row in Settings after a Premium trial has ended. The two parts are separated by a middle dot, e.g. "Trial ended · Free plan". */
 "TrialEndedFreePlan" = "Trial ended · Free plan";
 /* Message on the Premium trial screen after the trial has ended. */
-"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the Bitwarden Free plan.";
+"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the JAM Vault Free plan.";
 /* Message on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
-"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the Bitwarden web app to keep using the Premium features you love, or continue on the Free plan.";
+"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the JAM Vault web app to keep using the Premium features you love, or continue on the Free plan.";
 /* Button on the Premium trial screen after the trial has ended. Tapping it moves the user to the Free plan. */
 "DowngradeToFree" = "Downgrade to Free";
 /* Button on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
@@ -1375,14 +1375,14 @@
 /* Second paragraph of the alert shown after the user stays on the Free plan. "Settings" is the Settings tab and "Plan" is a row in it, both as named elsewhere in the app. */
 "ToUpgradeGoToSettingsAndSelectPlan" = "To upgrade, go to Settings and select Plan.";
 /* Message of the alert shown after the user stays on the Free plan, where Premium can't be purchased in the app. */
-"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the Bitwarden web app to pick up where you left off.";
+"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the JAM Vault web app to pick up where you left off.";
 /* Label for a login URI row that pairs the login with an app on the Bitwarden desktop app, shown above the app's name. */
 "DesktopApp" = "Desktop app";
 /* Shown in place of the app name for a login URI that looks like a desktop app pairing but can't be read. */
 "InvalidAppPairing" = "Invalid app pairing";
 /* Footer below a login's autofill options when the login is paired with a desktop app. The argument is a URL for the "Learn more" link. Keep the markdown link syntax. */
-"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the Bitwarden desktop app. [Learn more](%1$@)";
+"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the JAM Vault desktop app. [Learn more](%1$@)";
 /* Accessibility label for the button that removes a desktop app pairing from a login. The argument is the app's name. */
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
-"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the Bitwarden desktop app.";
+"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.";

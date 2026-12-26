@@ -14,7 +14,8 @@ struct SettingsState: Equatable {
     var biometricUnlockStatus: BiometricsUnlockStatus = .notAvailable
 
     /// The copyright text.
-    var copyrightText = "© Bitwarden Inc. 2015-\(Calendar.current.component(.year, from: Date.now))"
+    var copyrightText = "© JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. "
+        + "2015-\(Calendar.current.component(.year, from: Date.now))"
 
     /// The current language selection.
     var currentLanguage: LanguageOption = .default

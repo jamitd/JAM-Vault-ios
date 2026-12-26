@@ -66,7 +66,7 @@ class StartRegistrationProcessorTests: BitwardenTestCase { // swiftlint:disable:
 
     // MARK: Tests
 
-    /// `perform(_:)` with `.regionTapped` shows US, EU, Self-Hosted — Gov is excluded.
+    /// `perform(_:)` with `.regionTapped` shows the JAM Vault and self-hosted servers only.
     @MainActor
     func test_perform_regionTapped() async throws {
         await subject.perform(.regionTapped)
@@ -74,24 +74,17 @@ class StartRegistrationProcessorTests: BitwardenTestCase { // swiftlint:disable:
         var alert = try XCTUnwrap(coordinator.alertShown.last)
         XCTAssertEqual(alert.title, Localizations.creatingOn)
         XCTAssertNil(alert.message)
-        XCTAssertEqual(alert.alertActions.count, 4) // US + EU + Self-Hosted + Cancel (no Gov)
-        XCTAssertNil(alert.alertActions.first(where: { $0.title == "bitwarden-gov.com" }))
+        XCTAssertEqual(alert.alertActions.count, 3) // JAM Vault + Self-Hosted + Cancel
 
-        XCTAssertEqual(alert.alertActions[0].title, "bitwarden.com")
-        try await alert.tapAction(title: "bitwarden.com")
+        XCTAssertEqual(alert.alertActions[0].title, "vault.jamitd.co.uk")
+        try await alert.tapAction(title: "vault.jamitd.co.uk")
         XCTAssertEqual(subject.state.region, .unitedStates)
 
         await subject.perform(.regionTapped)
         alert = try XCTUnwrap(coordinator.alertShown.last)
-        XCTAssertEqual(alert.alertActions[1].title, "bitwarden.eu")
-        try await alert.tapAction(title: "bitwarden.eu")
-        XCTAssertEqual(subject.state.region, .europe)
-
-        await subject.perform(.regionTapped)
-        alert = try XCTUnwrap(coordinator.alertShown.last)
-        XCTAssertEqual(alert.alertActions[2].title, Localizations.selfHosted)
+        XCTAssertEqual(alert.alertActions[1].title, Localizations.selfHosted)
         try await alert.tapAction(title: Localizations.selfHosted)
-        XCTAssertEqual(coordinator.routes.last, .selfHosted(currentRegion: .europe))
+        XCTAssertEqual(coordinator.routes.last, .selfHosted(currentRegion: .unitedStates))
     }
 
     /// `perform(.startRegistration)` skips the restricted alert when `environment.vault` is nil —
@@ -178,7 +171,7 @@ class StartRegistrationProcessorTests: BitwardenTestCase { // swiftlint:disable:
                     identity: nil,
                     notifications: nil,
                     sso: nil,
-                    vault: "https://vault.bitwarden.com",
+                    vault: "https://vault.jamitd.co.uk",
                 ),
                 featureStates: [:],
                 gitHash: nil,
@@ -676,14 +669,14 @@ class StartRegistrationProcessorTests: BitwardenTestCase { // swiftlint:disable:
 
     /// `perform(.appeared)` with US pre-auth URLs sets the state to the US region and sets the
     /// environment URLs.
-    /// Test if isReceiveMarketingToggle is On
+    /// Test if isReceiveMarketingToggle is Off
     @MainActor
-    func test_perform_appeared_loadsRegion_withPreAuthUrls_unitedStates_isReceiveMarketingToggle_on() async {
+    func test_perform_appeared_loadsRegion_withPreAuthUrls_unitedStates_isReceiveMarketingToggle_off() async {
         environmentService.getPreAuthURLsReturnValue = .defaultUS
         await subject.perform(.appeared)
         XCTAssertEqual(subject.state.region, .unitedStates)
         XCTAssertEqual(environmentService.setPreAuthURLsReceivedUrls, .defaultUS)
-        XCTAssertTrue(subject.state.isReceiveMarketingToggleOn)
+        XCTAssertFalse(subject.state.isReceiveMarketingToggleOn)
     }
 
     /// `perform(.appeared)` with EU pre-auth URLs sets the state to the EU region and sets the

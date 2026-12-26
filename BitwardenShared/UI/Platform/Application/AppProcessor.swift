@@ -538,7 +538,7 @@ extension AppProcessor {
         }
     }
 
-    /// Attempt to create an `AppRoute` from an "bitwarden://" url.
+    /// Attempt to create an `AppRoute` from an "jamvault://" url.
     ///
     /// - Parameter url: The Bitwarden URL received by the app.
     /// - Returns: an `AppRoute` if one was successfully built from the URL passed in, `nil` if not.

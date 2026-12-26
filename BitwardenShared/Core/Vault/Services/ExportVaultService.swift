@@ -236,7 +236,7 @@ class DefaultExportVaultService: ExportVaultService {
         let dateString = dateFormatter.string(from: timeProvider.presentTime)
 
         let prefixString = prefix.map { "_\($0)" } ?? ""
-        return "bitwarden\(prefixString)_export_\(dateString).\(fileExtension)"
+        return "jamvault\(prefixString)_export_\(dateString).\(fileExtension)"
     }
 
     func writeToFile(

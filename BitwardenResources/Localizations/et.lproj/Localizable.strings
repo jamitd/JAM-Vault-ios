@@ -3,7 +3,7 @@
 "AddFolder" = "Kausta lisamine";
 "AnErrorHasOccurred" = "Ilmnes tõrge.";
 "Back" = "Tagasi";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "Tühista";
 "Copy" = "Kopeeri";
 "CopyLicenseNumber" = "Kopeeri litsentsi number";
@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "Paroolilauseid on sageli lihtsam meelde jätta ja sisestada kui juhuslikke paroole. Need võivad olla abiks, kui peate sisse logima kontodesse, kus automaattäide pole saadaval, näiteks voogedastusteenusesse teleris.";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "Unikaalsed kasutajanimed lisavad täiendava turvakihi ja võivad aidata takistada häkkeritel teie kontode leidmist.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "Kasutage neid valikuid, et kohandada oma parool vastavalt konto veebisaidi nõuetele.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Kui olete uue parooli Bitwardenisse salvestanud, ärge unustage seda oma konto veebisaidil uuendada.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Kui olete uue parooli JAM Vaultisse salvestanud, ärge unustage seda oma konto veebisaidil uuendada.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "Sellele kontole juurdepääsemiseks automaattäite abil peate lisama veebiaadressi.";
 "Username" = "Kasutajanimi";
 "ValidationFieldRequired" = "Väli %1$@ on kohustuslik.";
@@ -97,13 +97,13 @@
 "ReactivateAppExtension" = "Taas-aktiveeri rakenduse laiendus";
 "ExtensionAlmostDone" = "Peaaegu valmis!";
 "ExtensionEnable" = "Aktiveeri rakenduse laiendus";
-"ExtensionInSafari" = "Safaris pääsed Bitwardenile ligi läbi jagamise ikooni (vihje: vaata jagamise menüüs paremale-alla).";
+"ExtensionInSafari" = "Safaris pääsed JAM Vaultile ligi läbi jagamise ikooni (vihje: vaata jagamise menüüs paremale-alla).";
 "ExtensionInstantAccess" = "Kiire ligipääs oma paroolidele!";
 "ExtensionReady" = "Olete sisselogimiseks valmis!";
 "ExtensionSetup" = "Pääsed nüüd oma kontoandmetele lihtsasti ligi nii Safaris, Chromes kui ka teistes toetatud rakendustes.";
-"ExtensionSetup2" = "Safaris ja Chromes pääsed Bitwardenile ligi läbi jagamise ikooni (vihje: vaata jagamise menüüs paremale-alla).";
-"ExtensionTapIcon" = "Lisa käivitamiseks vajuta menüüs Bitwardeni ikoonile.";
-"ExtensionTurnOn" = "Bitwardeni sisselülitamiseks Safari ja teistes rakendustes puudutage menüü alumisel real ikooni „Veel”.";
+"ExtensionSetup2" = "Safaris ja Chromes pääsed JAM Vaultile ligi läbi jagamise ikooni (vihje: vaata jagamise menüüs paremale-alla).";
+"ExtensionTapIcon" = "Lisa käivitamiseks vajuta menüüs JAM Vaulti ikoonile.";
+"ExtensionTurnOn" = "JAM Vaulti sisselülitamiseks Safari ja teistes rakendustes puudutage menüü alumisel real ikooni „Veel”.";
 "Favorite" = "Lemmik";
 "Fingerprint" = "sõrmejäljega";
 "GeneratePassword" = "Loo parool";
@@ -114,7 +114,7 @@
 "Immediately" = "Koheselt";
 "VaultTimeoutLogOutConfirmation" = "Väljalogimine eemaldab hoidlale ligipääsu ning nõuab pärast ajalõpu perioodi uuesti autentimist. Oled kindel, et soovid seda valikut kasutada?";
 "LoggingIn" = "Sisselogimine…";
-"LogInToBitwarden" = "Logi sisse Bitwardenisse";
+"LogInToBitwarden" = "Logi sisse JAM Vaultisse";
 "MasterPasswordConfirmationValMessage" = "Parooli kinnitus ei ole õige.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "Peaparool on parool, mida kasutate oma varale juurdepääsemiseks.";
 "MasterPasswordHint" = "Ülemparooli vihje";
@@ -131,7 +131,7 @@
 "PasswordHint" = "Parooli vihje";
 "PasswordHintAlert" = "Oleme saatnud teile e-kirja teie peaparooli vihjega.";
 "PasswordOverrideAlert" = "Oled kindel, et soovid olemasolevat parooli asendada?";
-"PushNotificationAlert" = "Bitwarden hoiab teie vara automaatselt sünkroonituna tõukemärguannete abil. Parima kogemuse saamiseks valige tõukemärguannete lubamise küsimisel järgmisel hüpikaknal „Luba”.";
+"PushNotificationAlert" = "JAM Vault hoiab teie vara automaatselt sünkroonituna tõukemärguannete abil. Parima kogemuse saamiseks valige tõukemärguannete lubamise küsimisel järgmisel hüpikaknal „Luba”.";
 "Security" = "Turvalisus";
 "ItemUpdated" = "Kirje on uuendatud.";
 "Submitting" = "Esitamine…";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Avage Optic ID-ga";
 "UnlockWithPIN" = "Lukusta lahti PIN koodiga";
 "VerificationCode" = "Kinnituskood";
-"WebVault" = "Bitwarden veebihoidla";
+"WebVault" = "JAM Vault veebihoidla";
 "Items" = "Kirjet";
 "ExtensionActivated" = "Lisa on aktiveeritud!";
 "ItemsForUri" = "%1$@ kontoandmed";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "The environment URLs have been saved.";
 "IdentityUrl" = "Identifitseerimise serveri URL";
 "SelfHostedEnvironment" = "Enda majutatud keskkond";
-"SelfHostedEnvironmentFooter" = "Sisesta baas URL, kus sinu või ettevõtte majutatud Bitwarden asub.";
+"SelfHostedEnvironmentFooter" = "Sisesta baas URL, kus sinu või ettevõtte majutatud JAM Vault asub.";
 "ServerUrl" = "Serveri URL";
 "WebVaultUrl" = "Veebihoidla serveri URL";
 "CustomFields" = "Kohandatud väljad";
@@ -261,7 +261,7 @@
 "ShowWebsiteIcons" = "Kuva veebilehtede ikoone";
 "ShowWebsiteIconsDescription" = "Kuva iga kirje kõrval lehekülje ikooni.";
 "IconsUrl" = "Ikoonide serveri URL";
-"AutofillWithBitwarden" = "Automaattäide Bitwardeniga";
+"AutofillWithBitwarden" = "Automaattäide JAM Vaultiga";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "Kogumikud";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -302,9 +302,9 @@
 "AutofillTurnOn2" = "2. Puudutage „Paroolid”";
 "AutofillTurnOn3" = "3. Puudutage „Paroolide automaattäide”";
 "AutofillTurnOn4" = "4. Lülita AutoFill sisse";
-"AutofillTurnOn5" = "5. Valige „Bitwarden”";
+"AutofillTurnOn5" = "5. Valige „JAM Vault”";
 "PasswordAutofill" = "Parooli automaattäide";
-"BitwardenAutofillAlert2" = "Lihtsaim viis uute sisselogimiste lisamiseks oma varasse on Bitwardeni paroolide automaattäite laienduse kasutamine. Lisateavet Bitwardeni paroolide automaattäite laienduse kasutamise kohta saate, kui liikuge ekraanile „Seaded”.";
+"BitwardenAutofillAlert2" = "Lihtsaim viis uute sisselogimiste lisamiseks oma varasse on JAM Vaulti paroolide automaattäite laienduse kasutamine. Lisateavet JAM Vaulti paroolide automaattäite laienduse kasutamise kohta saate, kui liikuge ekraanile „Seaded”.";
 "InvalidEmail" = "Vigane e-posti aadress.";
 "InvalidEmailAddresses" = "Vigased e-posti aadressid";
 "NoEmailAddressesEntered" = "Ühtegi e-posti aadressi pole sisestatud";
@@ -576,7 +576,7 @@
 "RequestsDeclined" = "Taotlused on tagasi lükatud";
 "NoPendingRequests" = "Ootel taotlused puuduvad";
 "Language" = "Keel";
-"LanguageChangeXDescription" = "Rakenduse keel muudeti %1$@-ks. Muudatuste rakendamiseks taaskäivita Bitwarden";
+"LanguageChangeXDescription" = "Rakenduse keel muudeti %1$@-ks. Muudatuste rakendamiseks taaskäivita JAM Vault";
 "LanguageChangeRequiresAppRestart" = "Keele muutmiseks on vajalik rakenduse taaskäivitamine";
 "DefaultSystem" = "Vaikeväärtus (süsteem)";
 "Important" = "Tähtis";
@@ -631,7 +631,7 @@
 "Vault" = "Hoidla";
 "Appearance" = "Välimus";
 "AccountSecurity" = "Konto turvalisus";
-"BitwardenHelpCenter" = "Bitwardeni abikeskus";
+"BitwardenHelpCenter" = "JAM Vaulti abikeskus";
 "SyncNow" = "Sünkroniseeri kohe";
 "UnlockOptions" = "Avamise valikud";
 "SessionTimeout" = "Sessiooni ajalõpp";
@@ -644,9 +644,9 @@
 "ContinueWithoutSyncing" = "Jätka ilma sünkroonimata";
 "TwoStepLoginDescriptionLong" = "Muuda oma konto turvalisemaks seadistades brauseris kahe-astmeline sisselogimine.";
 "YouCanImportDataToYourVaultOnX" = "Sa saad importida oma andmed hoidlasse aadressil %1$@.";
-"PrivacyPolicyDescriptionLong" = "Vaadake meie privaatsuspoliitikat veebilehel bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Vaata ka teisi Bitwardeni konto funktsioone veebibrauseris.";
-"LearnAboutOrganizationsDescriptionLong" = "Bitwarden võimaldab sul hoidla sisu teiste kasutajatega jagada, kasutades selleks organisatsiooni kontot. Uuri lähemalt www.bitwarden.com.";
+"PrivacyPolicyDescriptionLong" = "Vaadake meie privaatsuspoliitikat veebilehel jamitd.co.uk.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Vaata ka teisi JAM Vaulti konto funktsioone veebibrauseris.";
+"LearnAboutOrganizationsDescriptionLong" = "JAM Vault võimaldab sul hoidla sisu teiste kasutajatega jagada, kasutades selleks organisatsiooni kontot. Uuri lähemalt www.jamitd.co.uk.";
 "RateAppDescriptionLong" = "Aita meil jõuda rohkemate inimesteni. Külasta enda rakenduste poodi ja jäta sinna positiivne hinnang.";
 "CreatedX" = "Loodud %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Teie organisatsiooni seadeid värskendati, mistõttu peate määrama ülemparooli.";
@@ -679,19 +679,19 @@
 "EmailVerified" = "Email kinnitatud";
 "AccountSuccessfullyCreated" = "Konto edukalt loodud!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Jätkates nõustute **[Kasutustingimustega](%1$@)** ja **[Privaatsuspoliitikaga](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Saate Bitwardenilt oma postkasti nõuandeid, teadaandeid ja teadusvõimalusi. **[Loobuge tellimusest](%1$@)** igal ajal.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Saate JAM IT & Designilt oma postkasti nõuandeid, teadaandeid ja teadusvõimalusi. **[Loobuge tellimusest](%1$@)** igal ajal.";
 "UserVerificationForPasskey" = "Pääsukoodi kasutaja kinnitamine";
 "ExploreTheGenerator" = "Avasta generaator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Lisateave turvaliste sisselogimismandaatide genereerimise kohta juhendatud ringkäiguga.";
 "ExportVaultFilePwProtectInfo" = "See eksporditav fail on parooliga kaitstud ja nõuab dekrüpteerimiseks parooli.";
 "IntroCarouselPage1Title" = "Turvalisus on esikohal";
-"IntroCarouselPage1Message" = "Salvestage sisselogimised, kaardid ja identiteedid oma turvalisse varasse. Bitwarden kasutab nullteadmuspõhist otspunktkrüptimist, et kaitsta teie jaoks olulist.";
+"IntroCarouselPage1Message" = "Salvestage sisselogimised, kaardid ja identiteedid oma turvalisse varasse. JAM Vault kasutab nullteadmuspõhist otspunktkrüptimist, et kaitsta teie jaoks olulist.";
 "IntroCarouselPage2Title" = "Kiire ja lihtne sisselogimine";
 "IntroCarouselPage2Message" = "Seadistage biomeetriline avamine ja automaattäide, et logida oma kontodesse sisse ilma ühtegi tähte tippimata.";
 "IntroCarouselPage3Title" = "Tõstke oma sisselogimised uuele tasemele";
 "IntroCarouselPage3Message" = "Kasutage generaatorit, et luua ja salvestada kõigile oma kontodele tugevad ja kordumatud paroolid.";
 "IntroCarouselPage4Title" = "Teie andmed, millal ja kus te neid vajate";
-"IntroCarouselPage4Message" = "Salvestage piiramatult paroole piiramatul arvul seadmetes Bitwardeni mobiili-, veebi- ja töölauarakendustega.";
+"IntroCarouselPage4Message" = "Salvestage piiramatult paroole piiramatul arvul seadmetes JAM Vaulti mobiili-, veebi- ja töölauarakendustega.";
 "AccountSetup" = "Konto seadistamine";
 "SetUpUnlock" = "Avamise seadistamine";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "Seadistage biomeetrilised andmed või valige PIN-kood, et pääseda kiiresti oma varale juurde ja täita sisselogimised automaatselt.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "Ülemparool (kohustuslik)";
 "RetypeMasterPasswordRequired" = "Sisesta ülemparool uuesti (kohustuslik)";
 "RetypeNewMasterPasswordRequired" = "Sisestage uus peaparool uuesti (nõutav)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Bitwarden ei saa kaotatud või unustatud peaparooli lähtestada.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "JAM Vault ei saa kaotatud või unustatud peaparooli lähtestada.";
 "LearnAboutWaysToPreventAccountLockout" = "Lisateave konto lukustumise vältimise viiside kohta";
 "RestartRegistration" = "Alusta registreerimist uuesti";
 "Expired" = "Aegunud";
@@ -742,18 +742,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Duo teenustega ühendamine ebaõnnestus. Kasuta teist kahe-astmelise sisselogimise meetodit või kontakteeru Duoga.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Konto loomise alustamiseks ei õnnestunud eelautentimise URL-e laadida.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "Seadme seadetes **lülitage sisse paroolide ja pääsukoodide automaattäide.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Lülitage iCloudi võtmehoidla välja**, et muuta Bitwarden oma vaikimisi automaattäite allikaks.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Lülitage Bitwarden sisse**, et kasutada oma salvestatud paroole kontodesse sisselogimiseks.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Lülitage iCloudi võtmehoidla välja**, et muuta JAM Vault oma vaikimisi automaattäite allikaks.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Lülitage JAM Vault sisse**, et kasutada oma salvestatud paroole kontodesse sisselogimiseks.";
 "TurnOnAutoFill" = "Lülita automaattäide sisse";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Kasutage oma kontodesse sisselogimiseks ühe puudutusega automaattäidet.";
 "NeedHelpCheckOutAutofillHelp" = "Vajate abi? Vaadake **[automaattäite abi](%1$@)**";
 "TurnOnLater" = "Lülita sisse hiljem";
 "TurnOnAutoFillLaterQuestion" = "Lülitada automaattäide sisse hiljem?";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "Saate selle sammu lõpule viimiseks igal ajal Seadetesse naasta.";
-"ContinueToBitwarden" = "Jätka Bitwardeniga";
+"ContinueToBitwarden" = "Jätka JAM Vaultiga";
 "BackToSettings" = "Tagasi seadetesse";
 "YoureAllSet" = "Kõik on valmis!";
-"AutoFillActivatedDescriptionLong" = "Nüüd saate kasutada automaattäidet, et logida salvestatud paroolidega rakendustesse ja veebisaitidesse. Nüüd saate uurida kõike muud, mida Bitwarden pakub.";
+"AutoFillActivatedDescriptionLong" = "Nüüd saate kasutada automaattäidet, et logida salvestatud paroolidega rakendustesse ja veebisaitidesse. Nüüd saate uurida kõike muud, mida JAM Vault pakub.";
 "GetStarted" = "Alustamine";
 "Dismiss" = "Loobu";
 "SaveAndProtectYourData" = "Salvestage ja kaitske oma andmeid";
@@ -788,7 +788,7 @@
 "ImportSavedLoginsDescriptionLong" = "Kasutage olemasolevast paroolihaldurist sisselogimiste importimiseks arvutit.";
 "ImportLogins" = "Impordi sisselogimised";
 "GiveYourVaultAHeadStart" = "Andke oma varale eelis";
-"ImportLoginsDescriptionLong" = "Järgige arvutis neid juhiseid, et eksportida salvestatud paroolid oma brauserist või muust paroolihaldurist. Seejärel importige need turvaliselt Bitwardenisse.";
+"ImportLoginsDescriptionLong" = "Järgige arvutis neid juhiseid, et eksportida salvestatud paroolid oma brauserist või muust paroolihaldurist. Seejärel importige need turvaliselt JAM Vaultisse.";
 "ImportLoginsLater" = "Impordi sisselogimised hiljem";
 "ImportLoginsLaterQuestion" = "Impordi sisselogimised hiljem?";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "Selle sammu lõpule viimiseks saate igal ajal Seadete all varasse naasta.";
@@ -802,20 +802,20 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Kustutate selle faili pärast importimise lõpetamist.";
 "NeedHelpCheckOutImportHelp" = "Vajate abi? Vaadake **[importimise abi](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Oma arvutis avage uus brauseri vahekaart ja **minge aadressile %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Logige sisse Bitwardeni veebirakendusse.**";
-"ImportLoginsToBitwarden" = "Impordi sisselogimised Bitwardenisse";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Bitwardeni navigeerimisel **leidke valik Tööriistad** ja **valige Impordi andmed.**";
+"LogInToTheBitwardenWebApp" = "**Logige sisse JAM Vaulti veebirakendusse.**";
+"ImportLoginsToBitwarden" = "Impordi sisselogimised JAM Vaultisse";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "JAM Vaulti navigeerimisel **leidke valik Tööriistad** ja **valige Impordi andmed.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Täitke vorm ja **importige oma salvestatud paroolifail.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "**Valige veebirakenduses Impordi andmed**, seejärel **Valmis**, et sünkroonimine lõpule viia.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "Turvalisuse huvides **kustutage kindlasti oma salvestatud paroolifail.**";
-"BitwardenTools" = "Bitwardeni tööriistad";
+"BitwardenTools" = "JAM Vaulti tööriistad";
 "ImportSuccessful" = "Importimine õnnestus!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Hallake oma sisselogimisi kõikjalt Bitwardeni veebi- ja töölauatööriistadega.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Hallake oma tellimuse plaani Bitwardeni veebirakenduses.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Hallake oma sisselogimisi kõikjalt JAM Vaulti veebi- ja töölauatööriistadega.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Hallake oma tellimuse plaani JAM Vaulti veebirakenduses.";
 "DownloadTheBrowserExtension" = "Laadige alla brauserilaiendus";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Minge aadressile bitwarden.com/download, et integreerida Bitwarden oma lemmikbrauserisse sujuva kogemuse saamiseks.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Minge aadressile jamitd.co.uk/download, et integreerida JAM Vault oma lemmikbrauserisse sujuva kogemuse saamiseks.";
 "UseTheWebApp" = "Kasutage veebirakendust";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Logige sisse aadressil bitwarden.com, et hõlpsasti oma kontot hallata ja seadeid uuendada.";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Logige sisse aadressil vault.jamitd.co.uk, et hõlpsasti oma kontot hallata ja seadeid uuendada.";
 "AutofillPasswords" = "Paroolide automaattäide";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "Seadistage automaattäide kõigil oma seadmetel, et logida sisse ühe puudutusega kõikjal.";
 "GotIt" = "Selge";
@@ -830,7 +830,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Kontot ei leitud. Kui näete seda tõrget jätkuvalt, logige uuesti sisse.";
 "ImportError" = "Tõrge importimisel";
 "NoLoginsWereImported" = "Ühtegi sisselogimist ei imporditud";
-"ThisIsNotARecognizedServerDescriptionLong" = "See ei ole tunnustatud Bitwardeni server. Peate võib-olla kontrollima oma teenusepakkujat või uuendama oma serverit.";
+"ThisIsNotARecognizedServerDescriptionLong" = "See ei ole tunnustatud JAM Vaulti server. Peate võib-olla kontrollima oma teenusepakkujat või uuendama oma serverit.";
 "LoginsImported" = "Sisselogimised imporditud";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Pidage meeles imporditud paroolifail arvutist kustutada.";
 "SomethingWentWrong" = "Midagi läks valesti";
@@ -904,8 +904,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "Lubage ajutine logimine, et koguda ja uurida logisid kohapeal. Kui see on lubatud, võidakse logida rakenduse olekuid ja võrgupäringuid – kunagi tundlikke varateavet.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Alustamiseks määrake logimise kestus. Logimine lülitub pärast seda perioodi automaatselt välja, andes teile aega tegevuste jäädvustamiseks probleemide taasesitamise ajal.";
 "LoggingDuration" = "Logimise kestus";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logid kustutatakse automaatselt 30 päeva pärast. Bitwarden pääseb teie logiandmetele juurde ainult siis, kui te neid jagate.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Lisateabe saamiseks selle kohta, mida logitakse ja mida mitte, külastage **[Bitwardeni abikeskust](%1$@)**.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logid kustutatakse automaatselt 30 päeva pärast. JAM IT & Design pääseb teie logiandmetele juurde ainult siis, kui te neid jagate.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Lisateabe saamiseks selle kohta, mida logitakse ja mida mitte, külastage **[JAM Vaulti abikeskust](%1$@)**.";
 "ShowMore" = "Näita rohkem";
 "ShowLess" = "Näita vähem";
 "ItemNameX" = "Üksuse nimi %1$@";
@@ -941,7 +941,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "Kinnitage allpool olev domeen oma organisatsiooni administraatoriga.\n\nVõtmeühendaja domeen:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "Kas soovite selle logi tõesti kustutada?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "Kas soovite tõesti kõik salvestatud logid kustutada?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "See konto kustutatakse peagi. Bitwardeni kasutamise jätkamiseks logige sisse aadressil %1$@.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "See konto kustutatakse peagi. JAM Vaulti kasutamise jätkamiseks logige sisse aadressil %1$@.";
 "AppSettings" = "Rakenduse seaded";
 "ViewFileSend" = "Vaata failisaadetist";
 "ViewTextSend" = "Vaata tekstisaadetist";
@@ -965,23 +965,23 @@
 "LastEdited" = "Viimati muudetud: %1$@";
 "PasswordLastUpdated" = "Parooli viimane uuendus: %1$@";
 "DecryptionError" = "Viga dekrüpteerimisel";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Bitwarden ei suutnud seda varahoidla üksust dekrüptida. Täiendavate andmekadude vältimiseks kopeerige ja jagage see veaaruandlus klienditoega.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "JAM Vault ei suutnud seda varahoidla üksust dekrüptida. Täiendavate andmekadude vältimiseks kopeerige ja jagage see veaaruandlus klienditoega.";
 "CopyErrorReport" = "Kopeeri veaaruandlus";
 "ErrorCannotDecrypt" = "[viga: dekrüptimine ebaõnnestus]";
-"AccountsSyncedFromBitwardenApp" = "Bitwardeni rakendusest sünkroonitud kontod";
+"AccountsSyncedFromBitwardenApp" = "JAM Vaulti rakendusest sünkroonitud kontod";
 "AddANewCodeToSecure" = "Lisa oma kontode kaitsmiseks uus kood.";
 "AddCode" = "Lisa kood";
 "Advanced" = "Lisavalikud";
 "Algorithm" = "Algoritm";
 "AllowAuthenticatorAppSyncingInSettingsToViewAllYourVerificationCodesHere" = "Kõigi kinnituskoodide siin vaatamiseks lubage seadetes autentijarakenduse sünkroonimine.";
 "Backup" = "Varundus";
-"BitwardenAuthenticator" = "Bitwarden Authenticator";
-"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Bitwarden Authenticator'i andmed on varundatud ja neid saab taastada sinu regulaarsetest seadme varukoopiatest.";
-"CopyToBitwardenVault" = "Kopeeri Bitwardeni hoidlasse";
+"BitwardenAuthenticator" = "JAM Vault Authenticator";
+"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "JAM Vault Authenticator'i andmed on varundatud ja neid saab taastada sinu regulaarsetest seadme varukoopiatest.";
+"CopyToBitwardenVault" = "Kopeeri JAM Vaulti hoidlasse";
 "CreateVerificationCode" = "Loo kinnituskood";
 "Data" = "Andmed";
 "DefaultSaveOption" = "Vaikimisi määratud salvestuse valik";
-"DownloadTheBitwardenApp" = "Lae alla Bitwarden'i rakendus";
+"DownloadTheBitwardenApp" = "Lae alla JAM Vault'i rakendus";
 "EnsureItsValidJsonAndTryAgain" = "Veenduge, et see on kehtiv JSON, ja proovige uuesti.";
 "FileCouldNotBeProcessed" = "Faili ei õnnestunud töödelda";
 "GetVerificationCodesForAllYourAccounts" = "Hankige kinnituskoodid kõigi oma kontode jaoks kaheastmelise kinnituse abil.";
@@ -1006,27 +1006,27 @@
 "RequiredInformationIsMissing" = "Kohustuslik teave puudub %1$@. Palun kontrollige välja ja proovige uuesti.";
 "RequiredInformationMissing" = "Puudub nõutud informatsiooni";
 "SaveHere" = "Salvesta siia";
-"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Salvesta see autentikaatori võti siia või lisa see oma Bitwardeni rakenduses kirjele.";
-"SaveToBitwarden" = "Salvesta Bitwardenisse";
+"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Salvesta see autentikaatori võti siia või lisa see oma JAM Vaulti rakenduses kirjele.";
+"SaveToBitwarden" = "Salvesta JAM Vaultisse";
 "ScanCard" = "Skaneeri kaart";
 "PositionYourCardInTheFrameToScanIt" = "Asetage oma kaart skaneerimiseks raami";
 "EnableCameraPermissionInSettingsToScanYourCard" = "Kaardi skaneerimiseks lubage seadetes kaamera juurdepääs.";
 "ScanComplete" = "Skaneerimine lõpetatud";
 "ScanTheQRCodeInYourSettings" = "Skänneeri ükskõik millise konto jaoks oma QR-kood 2-astmelise kinnitamise seadetes.";
-"SecureYourAssetsWithBitwardenAuthenticator" = "Turva oma kontod Bitwarden Authenticator'iga";
+"SecureYourAssetsWithBitwardenAuthenticator" = "Turva oma kontod JAM Vault Authenticator'iga";
 "SetSaveLocallyAsYourDefaultSaveOption" = "Määrata vaikimisi salvestusvalikuks „Salvesta kohapeal”?";
-"SetSaveToBitwardenAsYourDefaultSaveOption" = "Määrata vaikimisi salvestusvalikuks „Salvesta Bitwardenisse”?";
+"SetSaveToBitwardenAsYourDefaultSaveOption" = "Määrata vaikimisi salvestusvalikuks „Salvesta JAM Vaultisse”?";
 "SignInUsingUniqueCodes" = "Logi sisse kasutades unikaalseid koode";
 "Skip" = "Jäta vahele";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Hoiusta kõiki oma kasutajakonto andmeid ja sünkroniseeri oma kinnituskoode otse Authenticatori rakenduse kaudu.";
-"SyncWithBrowserDescriptionLong" = "%1$@ ühendamiseks sünkroonige oma vaikebrauser Bitwardeni mobiilirakendusega. Kui brauser avaneb, lõpetage sisselogimine, kui seda palutakse. Kui sünkroonimine on lõppenud, naasete sellesse rakendusse.";
-"SyncWithBitwardenApp" = "Sünkroniseeri Bitwardeni rakendusega";
+"SyncWithBrowserDescriptionLong" = "%1$@ ühendamiseks sünkroonige oma vaikebrauser JAM Vaulti mobiilirakendusega. Kui brauser avaneb, lõpetage sisselogimine, kui seda palutakse. Kui sünkroonimine on lõppenud, naasete sellesse rakendusse.";
+"SyncWithBitwardenApp" = "Sünkroniseeri JAM Vaulti rakendusega";
 "SyncWithBrowser" = "Sünkrooni brauseriga";
-"SyncWithTheBitwardenApp" = "Sünkroniseeri Bitwardeni rakendusega";
+"SyncWithTheBitwardenApp" = "Sünkroniseeri JAM Vaulti rakendusega";
 "TakeMeToTheAppSettings" = "Vii mind rakenduse seadetesse";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "Esitatud andmevorming ei vasta oodatule. Palun kontrollige faili ja veenduge, et kasutatakse õigeid andmetüüpe.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Ei õnnestunud sünkroniseerida koode Bitwardeni rakendusega. Kontrolli, et mõlemad rakendused on värskendatud. Oma olemasolevatele koodidele pääsed jätkuvalt Bitwardeni rakenduse kaudu ligi.";
+"UnableToSyncCodesFromTheBitwardenApp" = "Ei õnnestunud sünkroniseerida koode JAM Vaulti rakendusega. Kontrolli, et mõlemad rakendused on värskendatud. Oma olemasolevatele koodidele pääsed jätkuvalt JAM Vaulti rakenduse kaudu ligi.";
 "UnexpectedDataFormat" = "Ootamatu andmevorming";
 "UseYourDeviceCameraToScanCodes" = "Kasuta koodide skänneerimiseks oma seadme kaamerat";
 "VerificationCodeAdded" = "Kinnituskood lisatud";
@@ -1036,7 +1036,7 @@
 "SelectAccount" = "Vali konto";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Kontod";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI vaste tuvastamine kontrollib, kuidas Bitwarden tuvastab, kus pakkuda automaatse täitmise soovitusi.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI vaste tuvastamine kontrollib, kuidas JAM Vault tuvastab, kus pakkuda automaatse täitmise soovitusi.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Algab sõnaga” on täpsem valik, millega kaasneb suurem risk mandaatide paljastamiseks.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Regulaaravaldis” on täpsem valik, millega kaasneb vale kasutamise korral suurem risk mandaatide paljastamiseks.";
 "StartsWithAdvanced" = "Algab sõnaga (täpsem)";
@@ -1063,7 +1063,7 @@
 "ContactYourAdminToRegainAccess" = "Juurdepääsu taastamiseks võtke ühendust oma administraatoriga.";
 "LeaveX" = "Lahku %1$@";
 "YouLeftTheOrganization" = "Lahkusite organisatsioonist";
-"ItemTransferRequiresMainAppDescriptionLong" = "Organisatsioon taotleb teie isiklike üksuste omandiõigust. Selle taotluse ülevaatamiseks ja täitmiseks avage peamine Bitwardeni rakendus.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Organisatsioon taotleb teie isiklike üksuste omandiõigust. Selle taotluse ülevaatamiseks ja täitmiseks avage peamine JAM Vaulti rakendus.";
 "ThisSettingIsManagedByYourOrganization" = "Seda seadet haldab teie organisatsioon.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Teie organisatsioon on määranud maksimaalse seansi ajalõpu väärtusele %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Teie organisatsioon on määranud vaikimisi seansi ajalõpu väärtusele mitte kunagi.";
@@ -1123,7 +1123,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock tühjendatud.";
 "SsoCookiesCleared" = "SSO-küpsised tühjendatud";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Teie päring katkestati, kuna rakendus vajas uuesti autentimist. Palun proovige uuesti.";
-"AutofillWithBitwardenDescriptionLong" = "Bitwarden võib teile rakendustesse ja veebisaitidesse sisselogimisel soovitada teie paroole ja muid mandaate.";
+"AutofillWithBitwardenDescriptionLong" = "JAM Vault võib teile rakendustesse ja veebisaitidesse sisselogimisel soovitada teie paroole ja muid mandaate.";
 "LearnMoreAboutAutofill" = "Lisateave automaattäite kohta";
 "TurnOnNow" = "Lülita kohe sisse";
 "AcceptTransfer" = "Nõustu üleandmisega";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Free Premium Trial";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Welcome to your free Bitwarden vault";
+"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Archive items you don’t need without deleting them";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */
@@ -1333,7 +1333,7 @@
 /* Message on the Premium trial screen where Premium can't be purchased in the app. %1$@ is the date the trial ends, e.g. "January 2, 2027". */
 "YourFreeTrialEndsOnXAndYourItemsStayDescriptionLong" = "Your free trial ends on %1$@. Then you’ll switch to the Free plan, and your items stay in your vault.";
 /* Message on the Premium trial screen where Premium can't be purchased in the app. */
-"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the Bitwarden web app.";
+"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the JAM Vault web app.";
 /* Label for the date a Premium trial started. */
 "TrialStarted" = "Trial started";
 /* Label for the yearly price of Premium. */
@@ -1355,15 +1355,15 @@
 /* Monthly price of Premium in the Premium trial last-day alert. %1$@ is the price, e.g. "$1.65". */
 "XPerMonthCancelAnytime" = "%1$@ / month, cancel anytime.";
 /* Message of the Premium trial last-day alert where Premium can't be purchased in the app. */
-"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the Bitwarden web app.";
+"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the JAM Vault web app.";
 /* Label next to the date a Premium trial ended, e.g. "Trial ended    January 2, 2027". */
 "TrialEnded" = "Trial ended";
 /* Subtitle of the Plan row in Settings after a Premium trial has ended. The two parts are separated by a middle dot, e.g. "Trial ended · Free plan". */
 "TrialEndedFreePlan" = "Trial ended · Free plan";
 /* Message on the Premium trial screen after the trial has ended. */
-"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the Bitwarden Free plan.";
+"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the JAM Vault Free plan.";
 /* Message on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
-"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the Bitwarden web app to keep using the Premium features you love, or continue on the Free plan.";
+"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the JAM Vault web app to keep using the Premium features you love, or continue on the Free plan.";
 /* Button on the Premium trial screen after the trial has ended. Tapping it moves the user to the Free plan. */
 "DowngradeToFree" = "Downgrade to Free";
 /* Button on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
@@ -1375,14 +1375,14 @@
 /* Second paragraph of the alert shown after the user stays on the Free plan. "Settings" is the Settings tab and "Plan" is a row in it, both as named elsewhere in the app. */
 "ToUpgradeGoToSettingsAndSelectPlan" = "To upgrade, go to Settings and select Plan.";
 /* Message of the alert shown after the user stays on the Free plan, where Premium can't be purchased in the app. */
-"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the Bitwarden web app to pick up where you left off.";
+"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the JAM Vault web app to pick up where you left off.";
 /* Label for a login URI row that pairs the login with an app on the Bitwarden desktop app, shown above the app's name. */
 "DesktopApp" = "Desktop app";
 /* Shown in place of the app name for a login URI that looks like a desktop app pairing but can't be read. */
 "InvalidAppPairing" = "Invalid app pairing";
 /* Footer below a login's autofill options when the login is paired with a desktop app. The argument is a URL for the "Learn more" link. Keep the markdown link syntax. */
-"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the Bitwarden desktop app. [Learn more](%1$@)";
+"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the JAM Vault desktop app. [Learn more](%1$@)";
 /* Accessibility label for the button that removes a desktop app pairing from a login. The argument is the app's name. */
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
-"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the Bitwarden desktop app.";
+"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.";

@@ -133,7 +133,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
     }
 
     /// `AuthWebSessionCallbackKind.supportsHttpsCallback` is true only for the SSO and Duo connectors;
-    /// WebAuthn always uses the `bitwarden://` custom scheme on iOS regardless of region or OS.
+    /// WebAuthn always uses the `jamvault://` custom scheme on iOS regardless of region or OS.
     func test_authWebSessionCallbackKind_supportsHttpsCallback() {
         XCTAssertTrue(AuthWebSessionCallbackKind.singleSignOn.supportsHttpsCallback)
         XCTAssertTrue(AuthWebSessionCallbackKind.duo.supportsHttpsCallback)
@@ -142,7 +142,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
 
     /// `callbackUrlScheme` has the expected value.
     func test_callbackUrlScheme() {
-        XCTAssertEqual(subject.callbackUrlScheme, "bitwarden")
+        XCTAssertEqual(subject.callbackUrlScheme, "jamvault")
     }
 
     /// `checkMasterPasswordPolicyAfterUnlock(email:masterPassword:)` falls back to
@@ -267,7 +267,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         var expectedUrlComponents = URLComponents(string: "https://example.com/identity/connect/authorize")
         expectedUrlComponents?.queryItems = [
             URLQueryItem(name: "client_id", value: "mobile"),
-            URLQueryItem(name: "redirect_uri", value: "bitwarden://sso-callback"),
+            URLQueryItem(name: "redirect_uri", value: "jamvault://sso-callback"),
             URLQueryItem(name: "response_type", value: "code"),
             URLQueryItem(name: "scope", value: "api offline_access"),
             URLQueryItem(name: "state", value: "PASSWORD"),
@@ -281,7 +281,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         XCTAssertEqual("PASSWORD", result.1)
     }
 
-    /// `generateSingleSignOnUrl(from:)` uses the `bitwarden://` custom scheme `redirect_uri` for
+    /// `generateSingleSignOnUrl(from:)` uses the `jamvault://` custom scheme `redirect_uri` for
     /// Cloud users when running in an app extension, since extensions lack the Associated Domains
     /// that the HTTPS callback requires.
     func test_generateSingleSignOnUrl_appExtensionUsesCustomScheme() async throws {
@@ -294,13 +294,12 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
 
         let redirectUri = URLComponents(url: result.url, resolvingAgainstBaseURL: false)?
             .queryItems?.first { $0.name == "redirect_uri" }?.value
-        XCTAssertEqual(redirectUri, "bitwarden://sso-callback")
+        XCTAssertEqual(redirectUri, "jamvault://sso-callback")
     }
 
-    /// `generateSingleSignOnUrl(from:)` uses the HTTPS callback at the region's apex host as the
-    /// `redirect_uri` for Cloud (US) users on iOS 17.4+, and the `bitwarden://` custom scheme on
-    /// earlier OS versions.
-    func test_generateSingleSignOnUrl_unitedStatesUsesHttpsCallback() async throws {
+    /// `generateSingleSignOnUrl(from:)` uses the `jamvault://` custom scheme `redirect_uri` for the
+    /// default JAM Vault server regardless of OS version.
+    func test_generateSingleSignOnUrl_unitedStatesUsesCustomScheme() async throws {
         client.result = .httpSuccess(testData: .preValidateSingleSignOn)
         clientService.mockGenerators.passwordReturnValue = "PASSWORD"
         environmentService.region = .unitedStates
@@ -309,15 +308,11 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
 
         let redirectUri = URLComponents(url: result.url, resolvingAgainstBaseURL: false)?
             .queryItems?.first { $0.name == "redirect_uri" }?.value
-        if #available(iOS 17.4, *) {
-            XCTAssertEqual(redirectUri, "https://bitwarden.com/sso-callback")
-        } else {
-            XCTAssertEqual(redirectUri, "bitwarden://sso-callback")
-        }
+        XCTAssertEqual(redirectUri, "jamvault://sso-callback")
     }
 
     /// `generateSingleSignOnUrl(from:)` uses the HTTPS callback at the region's apex host as the
-    /// `redirect_uri` for Cloud (EU) users on iOS 17.4+, and the `bitwarden://` custom scheme on
+    /// `redirect_uri` for Cloud (EU) users on iOS 17.4+, and the `jamvault://` custom scheme on
     /// earlier OS versions.
     func test_generateSingleSignOnUrl_europeUsesHttpsCallback() async throws {
         client.result = .httpSuccess(testData: .preValidateSingleSignOn)
@@ -331,12 +326,12 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         if #available(iOS 17.4, *) {
             XCTAssertEqual(redirectUri, "https://bitwarden.eu/sso-callback")
         } else {
-            XCTAssertEqual(redirectUri, "bitwarden://sso-callback")
+            XCTAssertEqual(redirectUri, "jamvault://sso-callback")
         }
     }
 
     /// `generateSingleSignOnUrl(from:)` uses the HTTPS callback at the `bitwarden.pw` apex for
-    /// Internal (`bitwarden.pw`) environments on iOS 17.4+, and the `bitwarden://` custom scheme
+    /// Internal (`bitwarden.pw`) environments on iOS 17.4+, and the `jamvault://` custom scheme
     /// on earlier OS versions.
     func test_generateSingleSignOnUrl_internalUsesHttpsCallback() async throws {
         client.result = .httpSuccess(testData: .preValidateSingleSignOn)
@@ -350,11 +345,11 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         if #available(iOS 17.4, *) {
             XCTAssertEqual(redirectUri, "https://bitwarden.pw/sso-callback")
         } else {
-            XCTAssertEqual(redirectUri, "bitwarden://sso-callback")
+            XCTAssertEqual(redirectUri, "jamvault://sso-callback")
         }
     }
 
-    /// `generateSingleSignOnUrl(from:)` keeps the `bitwarden://` custom scheme `redirect_uri` for
+    /// `generateSingleSignOnUrl(from:)` keeps the `jamvault://` custom scheme `redirect_uri` for
     /// self-hosted users regardless of OS version.
     func test_generateSingleSignOnUrl_selfHostedUsesCustomScheme() async throws {
         client.result = .httpSuccess(testData: .preValidateSingleSignOn)
@@ -365,7 +360,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
 
         let redirectUri = URLComponents(url: result.url, resolvingAgainstBaseURL: false)?
             .queryItems?.first { $0.name == "redirect_uri" }?.value
-        XCTAssertEqual(redirectUri, "bitwarden://sso-callback")
+        XCTAssertEqual(redirectUri, "jamvault://sso-callback")
     }
 
     /// `getPendingAdminLoginRequest(userId:)` returns the specific admin pending login request.
@@ -555,7 +550,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
     /// `loginWithDevice(_:email:)` sends the `bitwarden` deeplink scheme for Cloud users when
     /// running in an app extension, and `https` in the main app on iOS 17.4+.
     func test_loginWithDevice_deeplinkScheme_appExtension() async throws {
-        environmentService.region = .unitedStates
+        environmentService.region = .europe
         clientService.mockAuth.newAuthRequestReturnValue = .init(
             privateKey: "",
             publicKey: "",
@@ -604,7 +599,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         appIDSettingsStore.appID = "App ID"
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // Attempt to login.
@@ -682,7 +677,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
             return "hashed password"
         }
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // Attempt to login.
@@ -729,7 +724,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         credentialIdentityStore.state.mockIsEnabled = false
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // Attempt to login.
@@ -797,7 +792,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         stateService.accountSetupAutofillError = BitwardenTestError.example
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // Attempt to login.
@@ -827,7 +822,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         credentialIdentityStore.state.mockIsEnabled = true
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         try await subject.loginWithMasterPassword(
@@ -855,7 +850,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         configService.featureFlagsBool[.accountSetupOnboardingOnSignIn] = false
         credentialIdentityStore.state.mockIsEnabled = false
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         try await subject.loginWithMasterPassword(
@@ -884,7 +879,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         clientService.mockAuth.satisfiesPolicyReturnValue = false
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // Attempt to login.
@@ -936,7 +931,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         appIDSettingsStore.appID = "App ID"
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         stateService.pendingAccountSetupOnboarding["13512467-9cfe-43b0-969f-07534084764b"] = false
         systemDevice.modelIdentifier = "Model id"
 
@@ -962,7 +957,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         configService.featureFlagsBool[.accountSetupOnboardingOnSignIn] = false
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         try await subject.loginWithMasterPassword(
@@ -988,7 +983,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         appIDSettingsStore.appID = "App ID"
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         stateService.setPendingAccountSetupOnboardingError = BitwardenTestError.example
         systemDevice.modelIdentifier = "Model id"
 
@@ -1023,7 +1018,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         await stateService.setTwoFactorToken("some token", email: "email@example.com")
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // Attempt to login.
@@ -1070,7 +1065,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
             unlockMethod,
             .keyConnector(
                 keyConnectorKeyWrappedUserKey: "KEY",
-                keyConnectorURL: URL(string: "https://vault.bitwarden.com/key-connector")!,
+                keyConnectorURL: URL(string: "https://vault.jamitd.co.uk/key-connector")!,
             ),
         )
         assertGetConfig()
@@ -1112,7 +1107,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         appIDSettingsStore.appID = "App ID"
         client.result = .httpSuccess(testData: .identityTokenSuccess)
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // Attempt to login.
@@ -1123,7 +1118,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
             authenticationMethod: .authorizationCode(
                 code: "super_cool_secret_code",
                 codeVerifier: "",
-                redirectUri: "bitwarden://sso-callback",
+                redirectUri: "jamvault://sso-callback",
             ),
             deeplinkScheme: "bitwarden",
             deviceInfo: DeviceInfo(
@@ -1227,7 +1222,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         await stateService.setTwoFactorToken("some token", email: "email@example.com")
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // First login with the master password so that the request will be saved.
@@ -1391,7 +1386,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         await stateService.setTwoFactorToken("some token", email: "email@example.com")
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // First login with the master password so that the request will be saved.
@@ -1491,7 +1486,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         await stateService.setTwoFactorToken("some token", email: "email@example.com")
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         let policy = MasterPasswordPolicyOptions(
@@ -1554,7 +1549,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         await stateService.setTwoFactorToken("some token", email: "email@example.com")
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         let policy = MasterPasswordPolicyOptions(
@@ -1635,7 +1630,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
             unlockMethod,
             .keyConnector(
                 keyConnectorKeyWrappedUserKey: "KEY",
-                keyConnectorURL: URL(string: "https://vault.bitwarden.com/key-connector")!,
+                keyConnectorURL: URL(string: "https://vault.jamitd.co.uk/key-connector")!,
             ),
         )
         assertGetConfig()
@@ -1723,7 +1718,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         await stateService.setTwoFactorToken("some token", email: "email@example.com")
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // First login with the master password so that the resend email request will be saved.
@@ -1771,7 +1766,7 @@ class AuthServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body_
         await stateService.setTwoFactorToken("some token", email: "email@example.com")
         clientService.mockAuth.hashPasswordReturnValue = "hashed password"
         environmentService.getPreAuthURLsReturnValue =
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com"))
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk"))
         systemDevice.modelIdentifier = "Model id"
 
         // First login with the master password so that the resend email request will be saved.

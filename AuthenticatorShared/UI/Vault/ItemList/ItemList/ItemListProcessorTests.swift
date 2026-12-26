@@ -384,7 +384,7 @@ class ItemListProcessorTests: BitwardenTestCase { // swiftlint:disable:this type
     }
 
     /// `perform(:_)` with `.moveToBitwardenPressed()` does nothing when the Password Manager app is not
-    /// installed - i.e. the `bitwarden://` urls cannot be opened.
+    /// installed - i.e. the `jamvault://` urls cannot be opened.
     @MainActor
     func test_perform_moveToBitwardenPressed_passwordManagerAppNotInstalled() async throws {
         application.canOpenUrlResponse = false

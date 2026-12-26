@@ -61,13 +61,13 @@ class SelfHostedProcessorTests: BitwardenTestCase { // swiftlint:disable:this ty
     /// `perform(_:)` with `.saveEnvironment` notifies the delegate that the user saved the URLs.
     @MainActor
     func test_perform_saveEnvironment() async throws {
-        subject.state.serverUrl = "vault.bitwarden.com"
+        subject.state.serverUrl = "vault.jamitd.co.uk"
 
         await subject.perform(.saveEnvironment)
 
         XCTAssertEqual(
             delegate.savedUrls,
-            EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com")!),
+            EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk")!),
         )
         XCTAssertEqual(coordinator.routes.last, .dismissPresented)
     }
@@ -75,24 +75,24 @@ class SelfHostedProcessorTests: BitwardenTestCase { // swiftlint:disable:this ty
     /// `perform(_:)` with `.saveEnvironment` notifies the delegate that the user saved the URLs.
     @MainActor
     func test_perform_saveEnvironment_multipleURLs() async throws {
-        subject.state.apiServerUrl = "vault.bitwarden.com/api"
-        subject.state.iconsServerUrl = "icons.bitwarden.com"
-        subject.state.identityServerUrl = "https://vault.bitwarden.com/identity"
-        subject.state.serverUrl = "vault.bitwarden.com"
-        subject.state.webVaultServerUrl = "https://vault.bitwarden.com"
+        subject.state.apiServerUrl = "vault.jamitd.co.uk/api"
+        subject.state.iconsServerUrl = "icons.jamitd.co.uk"
+        subject.state.identityServerUrl = "https://vault.jamitd.co.uk/identity"
+        subject.state.serverUrl = "vault.jamitd.co.uk"
+        subject.state.webVaultServerUrl = "https://vault.jamitd.co.uk"
 
         await subject.perform(.saveEnvironment)
 
         XCTAssertEqual(
             delegate.savedUrls,
             EnvironmentURLData(
-                api: URL(string: "https://vault.bitwarden.com/api")!,
-                base: URL(string: "https://vault.bitwarden.com")!,
+                api: URL(string: "https://vault.jamitd.co.uk/api")!,
+                base: URL(string: "https://vault.jamitd.co.uk")!,
                 events: nil,
-                icons: URL(string: "https://icons.bitwarden.com")!,
-                identity: URL(string: "https://vault.bitwarden.com/identity"),
+                icons: URL(string: "https://vault.jamitd.co.uk/icons")!,
+                identity: URL(string: "https://vault.jamitd.co.uk/identity"),
                 notifications: nil,
-                webVault: URL(string: "https://vault.bitwarden.com")!,
+                webVault: URL(string: "https://vault.jamitd.co.uk")!,
             ),
         )
         XCTAssertEqual(coordinator.routes.last, .dismissPresented)
@@ -101,14 +101,14 @@ class SelfHostedProcessorTests: BitwardenTestCase { // swiftlint:disable:this ty
     /// `perform(_:)` with `.saveEnvironment` includes certificate alias and fingerprint from state.
     @MainActor
     func test_perform_saveEnvironment_withCertificate() async throws {
-        subject.state.serverUrl = "vault.bitwarden.com"
+        subject.state.serverUrl = "vault.jamitd.co.uk"
         subject.state.keyAlias = "My Cert"
         subject.state.keyFingerprint = "abc123"
 
         await subject.perform(.saveEnvironment)
 
         let urls = EnvironmentURLData(
-            base: URL(string: "https://vault.bitwarden.com")!,
+            base: URL(string: "https://vault.jamitd.co.uk")!,
             clientCertificateAlias: "My Cert",
             clientCertificateFingerprint: "abc123",
         )

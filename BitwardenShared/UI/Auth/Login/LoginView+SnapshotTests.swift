@@ -36,7 +36,7 @@ class LoginViewTests: BitwardenTestCase {
     @MainActor
     func disabletest_snapshot_empty() {
         processor.state.username = "user@bitwarden.com"
-        processor.state.serverURLString = "bitwarden.com"
+        processor.state.serverURLString = "jamitd.co.uk"
         assertSnapshot(of: subject, as: .defaultPortrait)
     }
 
@@ -44,7 +44,7 @@ class LoginViewTests: BitwardenTestCase {
     func disabletest_snapshot_passwordHidden() {
         processor.state.username = "user@bitwarden.com"
         processor.state.masterPassword = "Password"
-        processor.state.serverURLString = "bitwarden.com"
+        processor.state.serverURLString = "jamitd.co.uk"
         processor.state.isMasterPasswordRevealed = false
         assertSnapshot(of: subject, as: .defaultPortrait)
     }
@@ -53,7 +53,7 @@ class LoginViewTests: BitwardenTestCase {
     func disabletest_snapshot_passwordRevealed() {
         processor.state.username = "user@bitwarden.com"
         processor.state.masterPassword = "Password"
-        processor.state.serverURLString = "bitwarden.com"
+        processor.state.serverURLString = "jamitd.co.uk"
         processor.state.isMasterPasswordRevealed = true
         assertSnapshot(of: subject, as: .defaultPortrait)
     }
@@ -69,7 +69,7 @@ class LoginViewTests: BitwardenTestCase {
     func disabletest_snapshot_withDevice() {
         processor.state.username = "user@bitwarden.com"
         processor.state.isLoginWithDeviceVisible = true
-        processor.state.serverURLString = "bitwarden.com"
+        processor.state.serverURLString = "jamitd.co.uk"
         assertSnapshot(of: subject, as: .defaultPortrait)
     }
 }

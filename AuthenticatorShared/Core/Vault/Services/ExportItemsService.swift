@@ -109,7 +109,7 @@ class DefaultExportItemsService: ExportItemsService {
         dateFormatter.dateFormat = "yyyyMMddHHmmss"
         let dateString = dateFormatter.string(from: timeProvider.presentTime)
 
-        return "bitwarden_authenticator_export_\(dateString).\(format.fileExtension)"
+        return "jamvault_authenticator_export_\(dateString).\(format.fileExtension)"
     }
 
     func exportFileContents(format: ExportFileType) async throws -> String {

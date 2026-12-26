@@ -115,7 +115,7 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
                         identity: nil,
                         notifications: nil,
                         sso: nil,
-                        vault: "https://vault.bitwarden.com",
+                        vault: "https://vault.jamitd.co.uk",
                     ),
                     featureStates: [:],
                     gitHash: nil,
@@ -482,7 +482,7 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
                     identity: nil,
                     notifications: nil,
                     sso: nil,
-                    vault: "https://vault.bitwarden.com",
+                    vault: "https://vault.jamitd.co.uk",
                 ),
                 featureStates: [:],
                 gitHash: nil,
@@ -517,7 +517,7 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
                     identity: nil,
                     notifications: nil,
                     sso: nil,
-                    vault: "https://vault.bitwarden.com",
+                    vault: "https://vault.jamitd.co.uk",
                 ),
                 featureStates: [:],
                 gitHash: nil,
@@ -622,7 +622,7 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
         XCTAssertTrue(subject.state.isContinueButtonEnabled)
     }
 
-    /// `perform(_:)` with `.regionPressed` shows US, EU, Self-Hosted — Gov is excluded by default.
+    /// `perform(_:)` with `.regionPressed` shows the JAM Vault and self-hosted servers only.
     @MainActor
     func test_perform_regionPressed() async throws {
         await subject.perform(.regionPressed)
@@ -630,28 +630,21 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
         var alert = try XCTUnwrap(coordinator.alertShown.last)
         XCTAssertEqual(alert.title, Localizations.loggingInOn)
         XCTAssertNil(alert.message)
-        XCTAssertEqual(alert.alertActions.count, 4) // US + EU + Self-Hosted + Cancel (no Gov)
-        XCTAssertNil(alert.alertActions.first(where: { $0.title == "bitwarden-gov.com" }))
+        XCTAssertEqual(alert.alertActions.count, 3) // JAM Vault + Self-Hosted + Cancel
 
-        XCTAssertEqual(alert.alertActions[0].title, "bitwarden.com")
-        try await alert.tapAction(title: "bitwarden.com")
+        XCTAssertEqual(alert.alertActions[0].title, "vault.jamitd.co.uk")
+        try await alert.tapAction(title: "vault.jamitd.co.uk")
         XCTAssertEqual(subject.state.region, .unitedStates)
 
         await subject.perform(.regionPressed)
         alert = try XCTUnwrap(coordinator.alertShown.last)
-        XCTAssertEqual(alert.alertActions[1].title, "bitwarden.eu")
-        try await alert.tapAction(title: "bitwarden.eu")
-        XCTAssertEqual(subject.state.region, .europe)
-
-        await subject.perform(.regionPressed)
-        alert = try XCTUnwrap(coordinator.alertShown.last)
-        XCTAssertEqual(alert.alertActions[2].title, Localizations.selfHosted)
+        XCTAssertEqual(alert.alertActions[1].title, Localizations.selfHosted)
         try await alert.tapAction(title: Localizations.selfHosted)
-        XCTAssertEqual(coordinator.routes.last, .selfHosted(currentRegion: .europe))
+        XCTAssertEqual(coordinator.routes.last, .selfHosted(currentRegion: .unitedStates))
     }
 
-    /// `perform(_:)` with `.regionPressed` includes Gov when `fedrampGovRegion` is enabled
-    /// and the cached config matches the current region.
+    /// `perform(_:)` with `.regionPressed` never offers Bitwarden's Gov region, even when
+    /// `fedrampGovRegion` is enabled and the cached config matches the current region.
     @MainActor
     func test_perform_regionPressed_fedrampGovRegionEnabled() async throws {
         environmentService.getPreAuthURLsReturnValue = .defaultUS
@@ -667,7 +660,7 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
                         identity: nil,
                         notifications: nil,
                         sso: nil,
-                        vault: "https://vault.bitwarden.com",
+                        vault: "https://vault.jamitd.co.uk",
                     ),
                     featureStates: [:],
                     gitHash: nil,
@@ -681,10 +674,8 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
         await subject.perform(.regionPressed)
 
         let alert = try XCTUnwrap(coordinator.alertShown.last)
-        XCTAssertEqual(alert.alertActions.count, 5)
-        XCTAssertEqual(alert.alertActions[2].title, "bitwarden-gov.com")
-        try await alert.tapAction(title: "bitwarden-gov.com")
-        XCTAssertEqual(subject.state.region, .gov)
+        XCTAssertEqual(alert.alertActions.count, 3)
+        XCTAssertNil(alert.alertActions.first(where: { $0.title == "bitwarden-gov.com" }))
     }
 
     /// `perform(_:)` with `.regionPressed` excludes Gov when `fedrampGovRegion` is enabled
@@ -718,7 +709,7 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
         await subject.perform(.regionPressed)
 
         let alert = try XCTUnwrap(coordinator.alertShown.last)
-        XCTAssertEqual(alert.alertActions.count, 4)
+        XCTAssertEqual(alert.alertActions.count, 3)
         XCTAssertNil(alert.alertActions.first(where: { $0.title == "bitwarden-gov.com" }))
     }
 

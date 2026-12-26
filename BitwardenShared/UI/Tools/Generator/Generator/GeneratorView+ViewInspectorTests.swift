@@ -214,7 +214,7 @@ class GeneratorViewTests: BitwardenTestCase { // swiftlint:disable:this type_bod
     @MainActor
     func test_menuEmailTypeChanged() throws {
         processor.state.generatorType = .username
-        processor.state.usernameState.emailWebsite = "bitwarden.com"
+        processor.state.usernameState.emailWebsite = "jamitd.co.uk"
         let menuField = try subject.inspect().find(bitwardenMenuField: Localizations.emailType)
         try menuField.select(newValue: UsernameEmailType.website)
         XCTAssertEqual(processor.dispatchedActions.last, .emailTypeChanged(.website))

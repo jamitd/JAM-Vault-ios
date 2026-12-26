@@ -18,11 +18,11 @@ struct ViewAccessibilityLinksTests {
     @Test
     func links_single() {
         let links = AccessibilityLink.links(
-            in: "For details, visit the [Bitwarden Help Center](https://bitwarden.com/help).",
+            in: "For details, visit the [Bitwarden Help Center](https://jamitd.co.uk/help).",
         )
 
         #expect(links == [
-            AccessibilityLink(label: "Bitwarden Help Center", url: URL(string: "https://bitwarden.com/help")!),
+            AccessibilityLink(label: "Bitwarden Help Center", url: URL(string: "https://jamitd.co.uk/help")!),
         ])
     }
 
@@ -30,23 +30,23 @@ struct ViewAccessibilityLinksTests {
     @Test
     func links_multiple() {
         let links = AccessibilityLink.links(
-            in: "By continuing, you agree to the [Terms of Service](https://bitwarden.com/terms) " +
-                "and [Privacy Policy](https://bitwarden.com/privacy)",
+            in: "By continuing, you agree to the [Terms of Service](https://jamitd.co.uk/terms) " +
+                "and [Privacy Policy](https://jamitd.co.uk/privacy)",
         )
 
         #expect(links == [
-            AccessibilityLink(label: "Terms of Service", url: URL(string: "https://bitwarden.com/terms")!),
-            AccessibilityLink(label: "Privacy Policy", url: URL(string: "https://bitwarden.com/privacy")!),
+            AccessibilityLink(label: "Terms of Service", url: URL(string: "https://jamitd.co.uk/terms")!),
+            AccessibilityLink(label: "Privacy Policy", url: URL(string: "https://jamitd.co.uk/privacy")!),
         ])
     }
 
     /// `links(in:)` returns a link that contains nested formatting as a single link.
     @Test
     func links_nestedFormatting() {
-        let links = AccessibilityLink.links(in: "[Learn **more**](https://bitwarden.com)")
+        let links = AccessibilityLink.links(in: "[Learn **more**](https://jamitd.co.uk)")
 
         #expect(links == [
-            AccessibilityLink(label: "Learn more", url: URL(string: "https://bitwarden.com")!),
+            AccessibilityLink(label: "Learn more", url: URL(string: "https://jamitd.co.uk")!),
         ])
     }
 }

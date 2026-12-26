@@ -273,19 +273,19 @@ platform :ios do |options|
       {
         "CODE_SIGN_STYLE" => "Manual",
         "CODE_SIGN_IDENTITY" => "Apple Distribution",
-        "DEVELOPMENT_TEAM" => "LTZ2PFU5D6",
-        "ORGANIZATION_IDENTIFIER" => "com.8bit",
+        "DEVELOPMENT_TEAM" => ENV.fetch("DEVELOPMENT_TEAM"),
+        "ORGANIZATION_IDENTIFIER" => "uk.co.jamitd",
         "BASE_BUNDLE_ID" => bundle_id,
         "BMPW_BUNDLE_DISPLAY_NAME" => bundle_display,
         "SHARED_APP_GROUP_IDENTIFIER" => shared_app_group_id,
         "APPICON_NAME" => app_icon,
-        "PROVISIONING_PROFILE_SPECIFIER" => "#{profile_prefix} Bitwarden",
+        "PROVISIONING_PROFILE_SPECIFIER" => "#{profile_prefix} JAM Vault",
         "PROVISIONING_PROFILE_SPECIFIER_ACTION_EXTENSION" => "#{profile_prefix} Extension",
         "PROVISIONING_PROFILE_SPECIFIER_AUTOFILL_EXTENSION" => "#{profile_prefix} Autofill",
         "PROVISIONING_PROFILE_SPECIFIER_NOTIFICATION_EXTENSION" => "#{profile_prefix} Notification Extension",
         "PROVISIONING_PROFILE_SPECIFIER_SHARE_EXTENSION" => "#{profile_prefix} Share Extension",
-        "PROVISIONING_PROFILE_SPECIFIER_WATCH_APP" => "#{profile_prefix} Bitwarden Watch App",
-        "PROVISIONING_PROFILE_SPECIFIER_WATCH_WIDGET_EXTENSION" => "#{profile_prefix} Bitwarden Watch Widget Extension",
+        "PROVISIONING_PROFILE_SPECIFIER_WATCH_APP" => "#{profile_prefix} JAM Vault Watch App",
+        "PROVISIONING_PROFILE_SPECIFIER_WATCH_WIDGET_EXTENSION" => "#{profile_prefix} JAM Vault Watch Widget Extension",
         "SWIFT_ACTIVE_COMPILATION_CONDITIONS" => "$(inherited) #{compiler_flags}"
       }
     end
@@ -301,7 +301,7 @@ platform :ios do |options|
           <key>provisioningProfiles</key>
           <dict>
               <key>#{bundle_id}</key>
-              <string>#{profile_prefix} Bitwarden</string>
+              <string>#{profile_prefix} JAM Vault</string>
               <key>#{bundle_id}.find-login-action-extension</key>
               <string>#{profile_prefix} Extension</string>
               <key>#{bundle_id}.autofill</key>
@@ -311,9 +311,9 @@ platform :ios do |options|
               <key>#{bundle_id}.share-extension</key>
               <string>#{profile_prefix} Share Extension</string>
               <key>#{bundle_id}.watchkitapp</key>
-              <string>#{profile_prefix} Bitwarden Watch App</string>
+              <string>#{profile_prefix} JAM Vault Watch App</string>
               <key>#{bundle_id}.watchkitapp.widget-extension</key>
-              <string>#{profile_prefix} Bitwarden Watch Widget Extension</string>
+              <string>#{profile_prefix} JAM Vault Watch Widget Extension</string>
           </dict>
           <key>manageAppVersionAndBuildNumber</key>
           <false/>
@@ -326,12 +326,12 @@ platform :ios do |options|
       {
         "CODE_SIGN_STYLE" => "Manual",
         "CODE_SIGN_IDENTITY" => "Apple Distribution",
-        "DEVELOPMENT_TEAM" => "LTZ2PFU5D6",
-        "ORGANIZATION_IDENTIFIER" => "com.8bit",
+        "DEVELOPMENT_TEAM" => ENV.fetch("DEVELOPMENT_TEAM"),
+        "ORGANIZATION_IDENTIFIER" => "uk.co.jamitd",
         "BASE_BUNDLE_ID" => bundle_id,
         "SHARED_APP_GROUP_IDENTIFIER" => shared_app_group_id,
         "APPICON_NAME" => app_icon,
-        "PROVISIONING_PROFILE_SPECIFIER" => "#{profile_prefix} Bitwarden Authenticator",
+        "PROVISIONING_PROFILE_SPECIFIER" => "#{profile_prefix} JAM Vault Authenticator",
         "SWIFT_ACTIVE_COMPILATION_CONDITIONS" => "$(inherited) #{compiler_flags}"
       }
     end
@@ -347,7 +347,7 @@ platform :ios do |options|
           <key>provisioningProfiles</key>
           <dict>
               <key>#{bundle_id}</key>
-              <string>#{profile_prefix} Bitwarden Authenticator</string>
+              <string>#{profile_prefix} JAM Vault Authenticator</string>
           </dict>
           <key>manageAppVersionAndBuildNumber</key>
           <false/>
@@ -444,7 +444,7 @@ platform :ios do |options|
       UI.header("🚀 Publishing iOS app to App Store")
     end
 
-    if options[:app_identifier] == "com.bitwarden.authenticator"
+    if options[:app_identifier] == "uk.co.jamitd.jamvault.authenticator"
       locales = auth_locales
     else
       locales = pw_manager_locales

@@ -152,7 +152,8 @@ public extension DefaultAppInfoService {
 
     /// The copyright information for the app.
     var copyrightString: String {
-        "© Bitwarden Inc. 2015\(String.enDash)\(Calendar.current.component(.year, from: timeProvider.presentTime))"
+        let year = Calendar.current.component(.year, from: timeProvider.presentTime)
+        return "© JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015\(String.enDash)\(year)"
     }
 
     /// Whether the running build is the Beta variant, derived from the bundle identifier.

@@ -202,7 +202,7 @@ struct AppSettingsStoreTests {
     /// Account names should be hashed so as to not appear in plaintext.
     @Test
     func hasSyncedAccount_withValue() {
-        let accountName = "test@example.com | vault.bitwarden.com"
+        let accountName = "test@example.com | vault.jamitd.co.uk"
         subject.setHasSyncedAccount(name: accountName)
         #expect(subject.hasSyncedAccount(name: accountName))
 

@@ -606,11 +606,11 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
 
         subject.forwardedEmailService = .addyIO
         XCTAssertFalse(subject.canGenerateUsername)
-        subject.addyIODomainName = "bitwarden.com"
+        subject.addyIODomainName = "jamitd.co.uk"
         subject.addyIOAPIAccessToken = "token"
         XCTAssertTrue(subject.canGenerateUsername)
 
-        subject.addyIOSelfHostServerUrl = "bitwarden.com"
+        subject.addyIOSelfHostServerUrl = "jamitd.co.uk"
         XCTAssertTrue(subject.canGenerateUsername)
 
         subject.forwardedEmailService = .duckDuckGo
@@ -631,7 +631,7 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         subject.forwardedEmailService = .forwardEmail
         XCTAssertFalse(subject.canGenerateUsername)
         subject.forwardEmailAPIToken = "token"
-        subject.forwardEmailDomainName = "bitwarden.com"
+        subject.forwardEmailDomainName = "jamitd.co.uk"
         XCTAssertTrue(subject.canGenerateUsername)
 
         subject.forwardedEmailService = .simpleLogin
@@ -662,12 +662,12 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
 
         subject.forwardedEmailService = .addyIO
         XCTAssertEqual(subject.missingRequiredFieldName, Localizations.apiAccessToken)
-        subject.addyIODomainName = "bitwarden.com"
+        subject.addyIODomainName = "jamitd.co.uk"
         XCTAssertEqual(subject.missingRequiredFieldName, Localizations.apiAccessToken)
         subject.addyIODomainName = ""
         subject.addyIOAPIAccessToken = "token"
         XCTAssertEqual(subject.missingRequiredFieldName, Localizations.domainName)
-        subject.addyIODomainName = "bitwarden.com"
+        subject.addyIODomainName = "jamitd.co.uk"
         XCTAssertNil(subject.missingRequiredFieldName)
 
         subject.forwardedEmailService = .duckDuckGo
@@ -687,12 +687,12 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
 
         subject.forwardedEmailService = .forwardEmail
         XCTAssertEqual(subject.missingRequiredFieldName, Localizations.apiKey)
-        subject.forwardEmailDomainName = "bitwarden.com"
+        subject.forwardEmailDomainName = "jamitd.co.uk"
         XCTAssertEqual(subject.missingRequiredFieldName, Localizations.apiKey)
         subject.forwardEmailDomainName = ""
         subject.forwardEmailAPIToken = "token"
         XCTAssertEqual(subject.missingRequiredFieldName, Localizations.domainName)
-        subject.forwardEmailDomainName = "bitwarden.com"
+        subject.forwardEmailDomainName = "jamitd.co.uk"
         XCTAssertNil(subject.missingRequiredFieldName)
 
         subject.forwardedEmailService = .simpleLogin
@@ -713,9 +713,9 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
     /// `usernameState.update(with:)` sets addy io base url if exists.
     func test_usernameState_updateWithOptions_addyIOBaseUrl() {
         var subject = GeneratorState().usernameState
-        subject.update(with: UsernameGenerationOptions(anonAddyBaseUrl: "bitwarden.com"))
+        subject.update(with: UsernameGenerationOptions(anonAddyBaseUrl: "jamitd.co.uk"))
 
-        XCTAssertEqual(subject.usernameGenerationOptions.anonAddyBaseUrl, "bitwarden.com")
+        XCTAssertEqual(subject.usernameGenerationOptions.anonAddyBaseUrl, "jamitd.co.uk")
 
         subject.addyIOSelfHostServerUrl = "bitwarden2.com"
         subject.update(with: UsernameGenerationOptions())
@@ -726,9 +726,9 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
     /// `usernameState.update(with:)` sets SimpleLogin base url if exists.
     func test_usernameState_updateWithOptions_simpleLoginBaseUrl() {
         var subject = GeneratorState().usernameState
-        subject.update(with: UsernameGenerationOptions(simpleLoginBaseUrl: "bitwarden.com"))
+        subject.update(with: UsernameGenerationOptions(simpleLoginBaseUrl: "jamitd.co.uk"))
 
-        XCTAssertEqual(subject.usernameGenerationOptions.simpleLoginBaseUrl, "bitwarden.com")
+        XCTAssertEqual(subject.usernameGenerationOptions.simpleLoginBaseUrl, "jamitd.co.uk")
 
         subject.simpleLoginSelfHostServerUrl = "bitwarden2.com"
         subject.update(with: UsernameGenerationOptions())
@@ -739,7 +739,7 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
     /// `usernameState.update(with:)` sets the email type to website if an email website exists.
     func test_usernameState_updateWithOptions_website() {
         var subject = GeneratorState().usernameState
-        subject.emailWebsite = "bitwarden.com"
+        subject.emailWebsite = "jamitd.co.uk"
         subject.update(with: UsernameGenerationOptions(catchAllEmailType: .random, plusAddressedEmailType: .random))
 
         XCTAssertEqual(subject.catchAllEmailType, .website)
@@ -750,19 +750,19 @@ class GeneratorStateTests: BitwardenTestCase { // swiftlint:disable:this type_bo
     func test_usernameState_usernameGeneratorRequest_catchAllEmail() {
         var subject = GeneratorState.UsernameState()
         subject.usernameGeneratorType = .catchAllEmail
-        subject.domain = "bitwarden.com"
+        subject.domain = "jamitd.co.uk"
         subject.emailWebsite = "example.com"
 
         subject.catchAllEmailType = .random
         try XCTAssertEqual(
             subject.usernameGeneratorRequest(),
-            .catchall(type: .random, domain: "bitwarden.com"),
+            .catchall(type: .random, domain: "jamitd.co.uk"),
         )
 
         subject.catchAllEmailType = .website
         try XCTAssertEqual(
             subject.usernameGeneratorRequest(),
-            .catchall(type: .websiteName(website: "example.com"), domain: "bitwarden.com"),
+            .catchall(type: .websiteName(website: "example.com"), domain: "jamitd.co.uk"),
         )
     }
 

@@ -13,18 +13,18 @@ class VaultUnlockStateTests: BitwardenTestCase {
             account: .fixture(
                 settings: .fixture(
                     environmentURLs: .fixture(
-                        webVault: URL(string: "https://test.bitwarden.com"),
+                        webVault: URL(string: "https://test.jamitd.co.uk"),
                     ),
                 ),
             ),
         )
 
         XCTAssertEqual(subject.email, "user@bitwarden.com")
-        XCTAssertEqual(subject.webVaultHost, "test.bitwarden.com")
+        XCTAssertEqual(subject.webVaultHost, "test.jamitd.co.uk")
     }
 
     /// `init(account:)` uses the accounts email and web vault host to populate the state. The web
-    /// vault host defaults to bitwarden.com if the account URL is `nil`.
+    /// vault host defaults to vault.jamitd.co.uk if the account URL is `nil`.
     func test_init_account_nilWebVaultHost() {
         let subject = VaultUnlockState(
             account: .fixture(

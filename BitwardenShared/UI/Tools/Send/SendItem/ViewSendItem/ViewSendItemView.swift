@@ -228,7 +228,7 @@ struct ViewSendItemView: View {
             name: "My text send",
             text: .fixture(text: "Some text to send"),
         ),
-        shareURL: URL(string: "https://send.bitwarden.com/39ngaol3"),
+        shareURL: URL(string: "https://vault.jamitd.co.uk/#/send/39ngaol3"),
     ))))
     .navStackWrapped
 }
@@ -236,7 +236,7 @@ struct ViewSendItemView: View {
 #Preview("File") {
     ViewSendItemView(store: Store(processor: StateProcessor(state: ViewSendItemState(
         sendView: .fixture(type: .file, file: .fixture(fileName: "photo_123.jpg", sizeName: "3.25 MB")),
-        shareURL: URL(string: "https://send.bitwarden.com/39ngaol3"),
+        shareURL: URL(string: "https://vault.jamitd.co.uk/#/send/39ngaol3"),
     ))))
     .navStackWrapped
 }

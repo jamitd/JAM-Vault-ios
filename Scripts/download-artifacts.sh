@@ -46,9 +46,9 @@ else
     echo
 
     if [[ "$FILTER_TYPE" == "release_bwpm" ]]; then
-        filter_pattern="com.8bit.bitwarden-.*.ipa"
+        filter_pattern="uk.co.jamitd.jamvault-.*.ipa"
     elif [[ "$FILTER_TYPE" == "release_bwa" ]]; then
-        filter_pattern="com.bitwarden.authenticator-.*.ipa"
+        filter_pattern="uk.co.jamitd.jamvault.authenticator-.*.ipa"
     else
         echo "❌ Unknown filter type: $FILTER_TYPE"
         exit 1

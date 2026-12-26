@@ -8,7 +8,7 @@ extension LoginRequest {
         fingerprintPhrase: String? = nil,
         id: String = "1",
         key: String? = "reallyLongKey",
-        origin: String = "vault.bitwarden.com",
+        origin: String = "vault.jamitd.co.uk",
         publicKey: String = "reallyLongPublicKey",
         requestAccessCode: String? = nil,
         requestApproved: Bool? = nil,

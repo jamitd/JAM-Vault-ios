@@ -3,7 +3,7 @@
 "AddFolder" = "Legg til ei mappe";
 "AnErrorHasOccurred" = "Noko gjekk gale.";
 "Back" = "Attende";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "Avbryt";
 "Copy" = "Skriv av";
 "CopyLicenseNumber" = "Kopier løyvenummer";
@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "Passordfraser er ofte enklare å hugse og bruke enn tilfeldige passord. Dei kan vere nyttige når du skal logge inn på kontoar der autoutfylling ikkje er tilgjengeleg, for eksempel på ei strøymeteneste på TV-en din.";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "Unike brukarnamn legg til eit ekstra lag sikkerheit og kan bidra til å hindre at hackarar finn kontoane dine.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "Bruk desse innstillingane for å justere passordet ditt til kontoen sine krav.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Etter at du har lagra det nye passordet ditt til Bitwarden, ikkje gløym å oppdatere det på konto-nettsida di.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Etter at du har lagra det nye passordet ditt til JAM Vault, ikkje gløym å oppdatere det på konto-nettsida di.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "Du må leggje til ei nettadresse for å bruke autoutfyll for å få tilgang til denne kontoen.";
 "Username" = "Brukarnamn";
 "ValidationFieldRequired" = "Feltet %1$@ er påkravt.";
@@ -97,13 +97,13 @@
 "ReactivateAppExtension" = "Slå på app-utvidinga att";
 "ExtensionAlmostDone" = "Snart ferdig!";
 "ExtensionEnable" = "Slå på app-utvidinga";
-"ExtensionInSafari" = "Finn Bitwarden i Safari ved å bruka deleikonet (vink: skroll til høgre på rekka i botn av menyen).";
+"ExtensionInSafari" = "Finn JAM Vault i Safari ved å bruka deleikonet (vink: skroll til høgre på rekka i botn av menyen).";
 "ExtensionInstantAccess" = "Få tilgjenge til passorda dine med éin gong!";
 "ExtensionReady" = "Du er klar til å logge inn!";
 "ExtensionSetup" = "Innskrivingane dine er no lett tilgjengelege gjennom Safari, Chrome og andre appar som er støtta.";
-"ExtensionSetup2" = "Finn Bitwarden i Safari og Chrome ved å bruka deleikonet (vink: skroll til høgre på rekka i botn av menyen).";
-"ExtensionTapIcon" = "Trykk på Bitwarden-ikonet i menyen for å byrja utvidinga.";
-"ExtensionTurnOn" = "For å slå på Bitwarden i Safari og andre appar, trykk på «meir»-ikonet nedst på menyen.";
+"ExtensionSetup2" = "Finn JAM Vault i Safari og Chrome ved å bruka deleikonet (vink: skroll til høgre på rekka i botn av menyen).";
+"ExtensionTapIcon" = "Trykk på JAM Vault-ikonet i menyen for å byrja utvidinga.";
+"ExtensionTurnOn" = "For å slå på JAM Vault i Safari og andre appar, trykk på «meir»-ikonet nedst på menyen.";
 "Favorite" = "Favoritt";
 "Fingerprint" = "Fingeravtrykk";
 "GeneratePassword" = "Laga passord";
@@ -114,7 +114,7 @@
 "Immediately" = "Med éin gong";
 "VaultTimeoutLogOutConfirmation" = "Ved å skriva deg ut vil du ikkje lenger ha tilgjenge til kvelvet ditt, og det krevst nettautentisering etter avbrotsbolken. Er du trygg på at du vil bruka denne innstillinga?";
 "LoggingIn" = "Loggar inn…";
-"LogInToBitwarden" = "Logg inn til Bitwarden";
+"LogInToBitwarden" = "Logg inn til JAM Vault";
 "MasterPasswordConfirmationValMessage" = "Passorda stemmer ikkje.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "Hovudpassordet er passordet du bruker for å få tilgang til kvelvet ditt.";
 "MasterPasswordHint" = "Hovudpassordhint";
@@ -131,7 +131,7 @@
 "PasswordHint" = "Passordvink";
 "PasswordHintAlert" = "Vi har sendt deg ein e-post med hovudpassordhintet ditt.";
 "PasswordOverrideAlert" = "Er du trygg på at du vil skriva over passordet du har no?";
-"PushNotificationAlert" = "Bitwarden held kvelvet ditt automatisk synkronisert ved hjelp av push-varsel. For best mogleg oppleving, vel «Tillat» på den følgjande førespurnaden når du blir spurd om å tillate push-varsel.";
+"PushNotificationAlert" = "JAM Vault held kvelvet ditt automatisk synkronisert ved hjelp av push-varsel. For best mogleg oppleving, vel «Tillat» på den følgjande førespurnaden når du blir spurd om å tillate push-varsel.";
 "Security" = "Tryggleik";
 "ItemUpdated" = "Oppføringa er retta.";
 "Submitting" = "Sender inn…";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Lås opp med Optic ID";
 "UnlockWithPIN" = "Lås opp med PIN-kode";
 "VerificationCode" = "Stadfestingskode";
-"WebVault" = "Bitwarden nettkvelv";
+"WebVault" = "JAM Vault nettkvelv";
 "Items" = "Oppføringar";
 "ExtensionActivated" = "Utvidinga er slegen på!";
 "ItemsForUri" = "Oppføringar for %1$@";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "Omgjevnadsnettadressene er lagra.";
 "IdentityUrl" = "URL for identitetstenar";
 "SelfHostedEnvironment" = "Sjølvstelt omgjevnad";
-"SelfHostedEnvironmentFooter" = "Oppgi base-URL for din lokalt installerte Bitwarden-installasjon.";
+"SelfHostedEnvironmentFooter" = "Oppgi base-URL for din lokalt installerte JAM Vault-installasjon.";
 "ServerUrl" = "Tenarnettadresse";
 "WebVaultUrl" = "Tenaradressa åt Nettkvelv";
 "CustomFields" = "Eigendefinerte felt";
@@ -261,7 +261,7 @@
 "ShowWebsiteIcons" = "Vis nettstadikon";
 "ShowWebsiteIconsDescription" = "Vis eit gjenkjenneleg bilete ved sida av kvar pålogging.";
 "IconsUrl" = "Ikon-tenar-URL";
-"AutofillWithBitwarden" = "Autoutfyll med Bitwarden";
+"AutofillWithBitwarden" = "Autoutfyll med JAM Vault";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "Samlingar";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -302,9 +302,9 @@
 "AutofillTurnOn2" = "2. Trykk «Passord»";
 "AutofillTurnOn3" = "3. Trykk «Autoutfyll passord»";
 "AutofillTurnOn4" = "4. Slå på ubeden utfylling";
-"AutofillTurnOn5" = "5. Vel «Bitwarden»";
+"AutofillTurnOn5" = "5. Vel «JAM Vault»";
 "PasswordAutofill" = "Passordautoutfyll";
-"BitwardenAutofillAlert2" = "Den enklaste måten å leggje til nye påloggingar i kvelvet ditt, er ved å bruke Bitwarden Password AutoFill-utvidinga. Lær meir om bruk av Bitwarden Password AutoFill-utvidinga ved å gå til «Innstillingar».";
+"BitwardenAutofillAlert2" = "Den enklaste måten å leggje til nye påloggingar i kvelvet ditt, er ved å bruke JAM Vault Password AutoFill-utvidinga. Lær meir om bruk av JAM Vault Password AutoFill-utvidinga ved å gå til «Innstillingar».";
 "InvalidEmail" = "Ugild e-postadresse.";
 "InvalidEmailAddresses" = "Ugyldige e-postadresser";
 "NoEmailAddressesEntered" = "Ingen e-postadresser skrivne inn";
@@ -631,7 +631,7 @@
 "Vault" = "Kvelv";
 "Appearance" = "Utseende";
 "AccountSecurity" = "Kontosikkerheit";
-"BitwardenHelpCenter" = "Bitwarden hjelpesenter";
+"BitwardenHelpCenter" = "JAM Vault hjelpesenter";
 "SyncNow" = "Synkroniser no";
 "UnlockOptions" = "Opplåsingsalternativ";
 "SessionTimeout" = "Øktavbrot";
@@ -642,12 +642,12 @@
 "ContinueToPrivacyPolicy" = "Fortset til personvernerklæringa?";
 "ContinueToAppStore" = "Halde fram til app-butikk?";
 "ContinueWithoutSyncing" = "Halde fram utan synkronisering";
-"TwoStepLoginDescriptionLong" = "Gjer kontoen din meir sikker ved å setje opp to-trinns pålogging i Bitwarden-nettappen.";
+"TwoStepLoginDescriptionLong" = "Gjer kontoen din meir sikker ved å setje opp to-trinns pålogging i JAM Vault-nettappen.";
 "YouCanImportDataToYourVaultOnX" = "Du kan importere data til kvelvet på %1$@.";
-"PrivacyPolicyDescriptionLong" = "Sjekk ut personvernerklæringa vår på bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Utforsk fleire funksjonar i Bitwarden-kontoen din i nettappen.";
-"LearnAboutOrganizationsDescriptionLong" = "Bitwarden let deg dele kvelelementa dine med andre ved å bruke ein organisasjon. Lær meir på bitwarden.com.";
-"RateAppDescriptionLong" = "Hjelp andre med å finne ut om Bitwarden passar for dei. Besøk app-butikken og gje ei vurdering no.";
+"PrivacyPolicyDescriptionLong" = "Sjekk ut personvernerklæringa vår på jamitd.co.uk.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Utforsk fleire funksjonar i JAM Vault-kontoen din i nettappen.";
+"LearnAboutOrganizationsDescriptionLong" = "JAM Vault let deg dele kvelelementa dine med andre ved å bruke ein organisasjon. Lær meir på jamitd.co.uk.";
+"RateAppDescriptionLong" = "Hjelp andre med å finne ut om JAM Vault passar for dei. Besøk app-butikken og gje ei vurdering no.";
 "CreatedX" = "Oppretta %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Organisasjonsrettane dine vart oppdaterte, noko som krev at du set eit hovudpassord.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Organisasjonen din krev at du set eit hovudpassord.";
@@ -679,19 +679,19 @@
 "EmailVerified" = "E-post stadfesta";
 "AccountSuccessfullyCreated" = "Konto oppretta!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Ved å halde fram, godtek du **[Vilkåra for bruk](%1$@)** og **[Personvernspolicyen](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, kunngjeringar og forskingsmoglegheiter frå Bitwarden i innboksen. **[Avslutt abonnement](%1$@)** når som helst.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Få råd, kunngjeringar og forskingsmoglegheiter frå JAM IT & Design i innboksen. **[Avslutt abonnement](%1$@)** når som helst.";
 "UserVerificationForPasskey" = "Brukerstadfesting for passnøkkel";
 "ExploreTheGenerator" = "Utforsk generatoren";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Lær meir om å generere sikre påloggingsdokumentasjon med ein omvising.";
 "ExportVaultFilePwProtectInfo" = "Denne fileksporten vil vere passordbeskytta og krevje filpassord for å dekryptere.";
 "IntroCarouselPage1Title" = "Sikkerheit, prioritert";
-"IntroCarouselPage1Message" = "Lagre påloggingar, kort og identitetar i det trygge kvelvet ditt. Bitwarden bruker nullkunnskap, ende-til-ende-kryptering for å beskytte det som er viktig for deg.";
+"IntroCarouselPage1Message" = "Lagre påloggingar, kort og identitetar i det trygge kvelvet ditt. JAM Vault bruker nullkunnskap, ende-til-ende-kryptering for å beskytte det som er viktig for deg.";
 "IntroCarouselPage2Title" = "Rask og enkel pålogging";
 "IntroCarouselPage2Message" = "Set opp biometrisk opplåsing og autoutfyll for å logge inn på kontoane dine utan å skrive ein einaste bokstav.";
 "IntroCarouselPage3Title" = "Løft påloggingane dine";
 "IntroCarouselPage3Message" = "Bruk generatoren til å lage og lagre sterke, unike passord for alle kontoane dine.";
 "IntroCarouselPage4Title" = "Dataa dine, når og kor du treng dei";
-"IntroCarouselPage4Message" = "Lagre ubegrensa passord på ubegrensa einingar med Bitwarden-appar for mobil, nettlesar og skrivebord.";
+"IntroCarouselPage4Message" = "Lagre ubegrensa passord på ubegrensa einingar med JAM Vault-appar for mobil, nettlesar og skrivebord.";
 "AccountSetup" = "Kontoinnstilling";
 "SetUpUnlock" = "Set opp opplåsing";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "Set opp biometri eller vel ein PIN-kode for raskt å få tilgang til kvelvet og autoutfylle påloggingane dine.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "Hovudpassord (påkravd)";
 "RetypeMasterPasswordRequired" = "Skriv inn hovudpassord på nytt (påkravd)";
 "RetypeNewMasterPasswordRequired" = "Skriv inn nytt hovudpassord på nytt (påkravd)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Bitwarden kan ikkje tilbakestille eit tapt eller gløymt hovudpassord.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "JAM Vault kan ikkje tilbakestille eit tapt eller gløymt hovudpassord.";
 "LearnAboutWaysToPreventAccountLockout" = "Lær om måtar å førebyggje kontoustenging";
 "RestartRegistration" = "Start registreringa på nytt";
 "Expired" = "Utgått";
@@ -742,18 +742,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Feil under tilkopling til Duo-tenesta. Bruk ein annan 2-trinnsinnloggingsmetode eller kontakt Duo for assistanse.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Før-autentiserings-URL-ane kunne ikkje lastast for å starte kontoopprettinga.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "Frå eininga sine innstillingar, **slå på autoutfyll for passord og passnøklar.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Slå av iCloud Keychain** for å gjere Bitwarden til standard autoutfyllkjelde.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Slå på Bitwarden** for å bruke lagra passord til å logge inn på kontoane dine.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Slå av iCloud Keychain** for å gjere JAM Vault til standard autoutfyllkjelde.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Slå på JAM Vault** for å bruke lagra passord til å logge inn på kontoane dine.";
 "TurnOnAutoFill" = "Slå på autoutfyll";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Bruk autoutfyll for å logge inn på kontoane dine med eit enkelt trykk.";
 "NeedHelpCheckOutAutofillHelp" = "Treng du hjelp? Sjå **[hjelp for autoutfyll](%1$@)**";
 "TurnOnLater" = "Slå på seinare";
 "TurnOnAutoFillLaterQuestion" = "Slå på autoutfyll seinare?";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "Du kan kome tilbake for å fullføre dette steget når som helst under Innstillingar.";
-"ContinueToBitwarden" = "Halde fram til Bitwarden";
+"ContinueToBitwarden" = "Halde fram til JAM Vault";
 "BackToSettings" = "Tilbake til innstillingar";
 "YoureAllSet" = "No er alt klart!";
-"AutoFillActivatedDescriptionLong" = "Du kan no bruke autoutfyll for å logge inn i appar og nettstader med lagra passord. No kan du utforske alt anna Bitwarden har å tilby.";
+"AutoFillActivatedDescriptionLong" = "Du kan no bruke autoutfyll for å logge inn i appar og nettstader med lagra passord. No kan du utforske alt anna JAM Vault har å tilby.";
 "GetStarted" = "Kom i gang";
 "Dismiss" = "Lukk";
 "SaveAndProtectYourData" = "Lagre og beskytt dataa dine";
@@ -788,7 +788,7 @@
 "ImportSavedLoginsDescriptionLong" = "Bruk ein datamaskin til å importere påloggingar frå ein eksisterande passordbehandlar.";
 "ImportLogins" = "Importer påloggingar";
 "GiveYourVaultAHeadStart" = "Gi kvelvet ditt eit forsprang";
-"ImportLoginsDescriptionLong" = "Frå datamaskina, følg desse instruksjonane for å eksportere lagra passord frå nettlesaren din eller ein annan passordbehandlar. Deretter kan du importere dei trygt til Bitwarden.";
+"ImportLoginsDescriptionLong" = "Frå datamaskina, følg desse instruksjonane for å eksportere lagra passord frå nettlesaren din eller ein annan passordbehandlar. Deretter kan du importere dei trygt til JAM Vault.";
 "ImportLoginsLater" = "Importer innloggingar seinare";
 "ImportLoginsLaterQuestion" = "Importer innloggingar seinare?";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "Du kan kome tilbake for å fullføre dette steget når som helst i Kvelv under Innstillingar.";
@@ -802,20 +802,20 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Du vil slette denne fila etter at importen er fullført.";
 "NeedHelpCheckOutImportHelp" = "Treng du hjelp? Sjå **[hjelp for import](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "På datamaskinen, opne ein ny nettlesarfane og **gå til %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Logg inn i Bitwarden-nettappen.**";
-"ImportLoginsToBitwarden" = "Importer innloggingar til Bitwarden";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "I Bitwarden sin navigasjon, **finn Verktøy-alternativet** og **vel Importer data.**";
+"LogInToTheBitwardenWebApp" = "**Logg inn i JAM Vault-nettappen.**";
+"ImportLoginsToBitwarden" = "Importer innloggingar til JAM Vault";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "I JAM Vault sin navigasjon, **finn Verktøy-alternativet** og **vel Importer data.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Fyll ut skjemaet og **importer den lagra passordfila di.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "**Vel Importér data** i nettappen, og så **Ferdig** for å fullføre synkroniseringa.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "For di sikkerheit, ver sikker på å **slette di lagra passordfil.**";
-"BitwardenTools" = "Bitwarden-verktøy";
+"BitwardenTools" = "JAM Vault-verktøy";
 "ImportSuccessful" = "Import vellykka!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Handsam påloggingane dine frå kvar som helst med Bitwarden-verktøy for nett og skrivebord.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Handsam abonnementsplanen din i Bitwarden-nettappen.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Handsam påloggingane dine frå kvar som helst med JAM Vault-verktøy for nett og skrivebord.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Handsam abonnementsplanen din i JAM Vault-nettappen.";
 "DownloadTheBrowserExtension" = "Last ned nettlesarutvidinga";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Gå til bitwarden.com/download for å integrere Bitwarden i din favorittnettlesar for ei saumlaus oppleving.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Gå til jamitd.co.uk/download for å integrere JAM Vault i din favorittnettlesar for ei saumlaus oppleving.";
 "UseTheWebApp" = "Bruk nettappen";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Logg inn på bitwarden.com for enkelt å handsame kontoen din og oppdatere innstillingar.";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Logg inn på vault.jamitd.co.uk for enkelt å handsame kontoen din og oppdatere innstillingar.";
 "AutofillPasswords" = "Autoutfyll passord";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "Set opp autoutfyll på alle einingane dine for å logge inn med eitt trykk overalt.";
 "GotIt" = "Skjønar";
@@ -830,7 +830,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Ingen konto funnen. Logg inn på nytt viss du framleis ser denne feilen.";
 "ImportError" = "Importfeil";
 "NoLoginsWereImported" = "Ingen påloggingar vart importerte";
-"ThisIsNotARecognizedServerDescriptionLong" = "Dette er ikkje ein gjenkjent Bitwarden-tenar. Du må kanskje sjekke med leverandøren din eller oppdatere tenaren.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Dette er ikkje ein gjenkjent JAM Vault-tenar. Du må kanskje sjekke med leverandøren din eller oppdatere tenaren.";
 "LoginsImported" = "Påloggingar importerte";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Husk å slette den importerte passordfila frå datamaskinen.";
 "SomethingWentWrong" = "Noko gjekk gale";
@@ -904,8 +904,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktiver mellombels logging for å samle og inspisere loggar lokalt. Når aktivert, kan applikasjonstilstandar og nettverkskall bli logga – aldri sensitiv kvelvinformasjon.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "For å komme i gang, set ein loggvarigheit. Logginga vil automatisk slå seg av etter denne perioden, og gi deg tid til å fange aktivitet medan du reproduserer eventuelle problem.";
 "LoggingDuration" = "Loggvarigheit";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Loggar blir automatisk sletta etter 30 dagar. Bitwarden kan berre få tilgang til loggdataa dine når du deler dei.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "For detaljar om kva som blir logga og ikkje, besøk **[Bitwarden hjelpesenter](%1$@)**.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Loggar blir automatisk sletta etter 30 dagar. JAM IT & Design kan berre få tilgang til loggdataa dine når du deler dei.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "For detaljar om kva som blir logga og ikkje, besøk **[JAM Vault hjelpesenter](%1$@)**.";
 "ShowMore" = "Vis meir";
 "ShowLess" = "Vis mindre";
 "ItemNameX" = "Elementnamn, %1$@";
@@ -941,7 +941,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "Stadfest domenet nedanfor med organisasjonsadministratoren.\n\nKey Connector-domene:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "Vil du verkeleg slette denne oppføringa?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "Vil du verkeleg slette alle oppføringane?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Denne kontoen vil snart bli sletta. Logg inn på %1$@ for å fortsette å bruke Bitwarden.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Denne kontoen vil snart bli sletta. Logg inn på %1$@ for å fortsette å bruke JAM Vault.";
 "AppSettings" = "Appinnstillingar";
 "ViewFileSend" = "Vis fil-Send";
 "ViewTextSend" = "Vis tekst-Send";
@@ -965,23 +965,23 @@
 "LastEdited" = "Sist redigert: %1$@";
 "PasswordLastUpdated" = "Passord sist oppdatert: %1$@";
 "DecryptionError" = "Dekrypteringsfeil";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Bitwarden kunne ikkje dekryptere dette kvelelementet. Kopier og del denne feilmeldinga med kundestøtte for å unngå ytterlegare datatap.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "JAM Vault kunne ikkje dekryptere dette kvelelementet. Kopier og del denne feilmeldinga med kundestøtte for å unngå ytterlegare datatap.";
 "CopyErrorReport" = "Kopier feilmelding";
 "ErrorCannotDecrypt" = "[feil: kan ikkje dekryptere]";
-"AccountsSyncedFromBitwardenApp" = "Kontoar synkroniserte frå Bitwarden-appen";
+"AccountsSyncedFromBitwardenApp" = "Kontoar synkroniserte frå JAM Vault-appen";
 "AddANewCodeToSecure" = "Legg til ein ny kode for å sikre kontoane dine.";
 "AddCode" = "Legg til kode";
 "Advanced" = "Avansert";
 "Algorithm" = "Algoritme";
 "AllowAuthenticatorAppSyncingInSettingsToViewAllYourVerificationCodesHere" = "Tillat synkronisering av autentiseringsappen i innstillingar for å sjå alle verifiseringskodane dine her.";
 "Backup" = "Sikkerheitskopi";
-"BitwardenAuthenticator" = "Bitwarden Authenticator";
-"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Data i Bitwarden Authenticator blir sikkerheitskopierte og kan gjenopprettast med dei regelmessige sikkerheitskopiane av eininga.";
-"CopyToBitwardenVault" = "Kopier til Bitwarden-kvelv";
+"BitwardenAuthenticator" = "JAM Vault Authenticator";
+"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Data i JAM Vault Authenticator blir sikkerheitskopierte og kan gjenopprettast med dei regelmessige sikkerheitskopiane av eininga.";
+"CopyToBitwardenVault" = "Kopier til JAM Vault-kvelv";
 "CreateVerificationCode" = "Opprett verifiseringskode";
 "Data" = "Data";
 "DefaultSaveOption" = "Standard lagringsalternativ";
-"DownloadTheBitwardenApp" = "Last ned Bitwarden-appen";
+"DownloadTheBitwardenApp" = "Last ned JAM Vault-appen";
 "EnsureItsValidJsonAndTryAgain" = "Sørg for at det er gyldig JSON og prøv på nytt.";
 "FileCouldNotBeProcessed" = "Fila kunne ikkje behandlast";
 "GetVerificationCodesForAllYourAccounts" = "Få verifiseringskode for alle kontoane dine som bruker 2-trinns verifisering.";
@@ -1006,27 +1006,27 @@
 "RequiredInformationIsMissing" = "Påkravd informasjon manglar ved %1$@. Gå gjennom feltet og prøv igjen.";
 "RequiredInformationMissing" = "Påkravd informasjon manglar";
 "SaveHere" = "Lagre her";
-"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Lagre denne autentiseringsnøkkelen her, eller legg han til ein pålogging i Bitwarden-appen.";
-"SaveToBitwarden" = "Lagre til Bitwarden";
+"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Lagre denne autentiseringsnøkkelen her, eller legg han til ein pålogging i JAM Vault-appen.";
+"SaveToBitwarden" = "Lagre til JAM Vault";
 "ScanCard" = "Skanne kort";
 "PositionYourCardInTheFrameToScanIt" = "Plasser kortet i ramma for å skanne det";
 "EnableCameraPermissionInSettingsToScanYourCard" = "Aktiver kameratilgang i Innstillingar for å skanne kortet.";
 "ScanComplete" = "Skanning fullført";
 "ScanTheQRCodeInYourSettings" = "Skanne QR-koden i innstillingane for 2-trinns verifisering for kvar konto.";
-"SecureYourAssetsWithBitwardenAuthenticator" = "Sikre kontoane dine med Bitwarden Authenticator";
+"SecureYourAssetsWithBitwardenAuthenticator" = "Sikre kontoane dine med JAM Vault Authenticator";
 "SetSaveLocallyAsYourDefaultSaveOption" = "Set «Lagre lokalt» som standard lagringsalternativ?";
-"SetSaveToBitwardenAsYourDefaultSaveOption" = "Set «Lagre til Bitwarden» som standard lagringsalternativ?";
+"SetSaveToBitwardenAsYourDefaultSaveOption" = "Set «Lagre til JAM Vault» som standard lagringsalternativ?";
 "SignInUsingUniqueCodes" = "Logg inn med unike kode";
 "Skip" = "Hopp over";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Lagre alle påloggingane dine og synkroniser verifiseringskode direkte med Authenticator-appen.";
-"SyncWithBrowserDescriptionLong" = "For å kople til %1$@, synkroniser standardnettlesaren din med Bitwarden-mobilappen. Når nettlesaren opnar seg, fullfør innlogging viss du blir beden om det. Når synkroniseringa er fullført, kjem du tilbake til denne appen.";
-"SyncWithBitwardenApp" = "Synkroniser med Bitwarden-appen";
+"SyncWithBrowserDescriptionLong" = "For å kople til %1$@, synkroniser standardnettlesaren din med JAM Vault-mobilappen. Når nettlesaren opnar seg, fullfør innlogging viss du blir beden om det. Når synkroniseringa er fullført, kjem du tilbake til denne appen.";
+"SyncWithBitwardenApp" = "Synkroniser med JAM Vault-appen";
 "SyncWithBrowser" = "Synkroniser med nettlesar";
-"SyncWithTheBitwardenApp" = "Synkroniser med Bitwarden-appen";
+"SyncWithTheBitwardenApp" = "Synkroniser med JAM Vault-appen";
 "TakeMeToTheAppSettings" = "Ta meg til appinnstillingane";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "Dataformatet som er oppgitt, samsvarar ikkje med forventningane. Sjekk fila og sørg for at rette datatypar er brukte.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Kan ikkje synkronisere kode frå Bitwarden-appen. Sørg for at begge appane er oppdaterte. Du kan framleis få tilgang til eksisterande kode i Bitwarden-appen.";
+"UnableToSyncCodesFromTheBitwardenApp" = "Kan ikkje synkronisere kode frå JAM Vault-appen. Sørg for at begge appane er oppdaterte. Du kan framleis få tilgang til eksisterande kode i JAM Vault-appen.";
 "UnexpectedDataFormat" = "Uventa dataformat";
 "UseYourDeviceCameraToScanCodes" = "Bruk kamerat på eininga til å skanne kode";
 "VerificationCodeAdded" = "Verifiseringskode lagt til";
@@ -1036,7 +1036,7 @@
 "SelectAccount" = "Vel konto";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Kontoar";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI-samsvarsregistrering styrer korleis Bitwarden identifiserer autoutfyllforslag.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI-samsvarsregistrering styrer korleis JAM Vault identifiserer autoutfyllforslag.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "«Byrjar med» er eit avansert alternativ med auka risiko for å eksponere legitimasjon.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "«Regulært uttrykk» er eit avansert alternativ med auka risiko for å eksponere legitimasjon viss det blir brukt feil.";
 "StartsWithAdvanced" = "Byrjar med (avansert)";
@@ -1063,7 +1063,7 @@
 "ContactYourAdminToRegainAccess" = "Kontakt administratoren din for å få tilgang att.";
 "LeaveX" = "Forlat %1$@";
 "YouLeftTheOrganization" = "Du forlet organisasjonen";
-"ItemTransferRequiresMainAppDescriptionLong" = "Ein organisasjon ber om eigarskap til dei personlege elementa dine. Opne hovudappen Bitwarden for å vurdere og fullføre denne førespurnaden.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Ein organisasjon ber om eigarskap til dei personlege elementa dine. Opne hovudappen JAM Vault for å vurdere og fullføre denne førespurnaden.";
 "ThisSettingIsManagedByYourOrganization" = "Denne innstillinga blir styrt av organisasjonen din.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Organisasjonen din har sett maksimal øktavbrotstid til %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Organisasjonen din har sett standard øktavbrot til aldri.";
@@ -1123,7 +1123,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock tømt.";
 "SsoCookiesCleared" = "SSO-informasjonskapslar tømde";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Førespurnaden din vart avbroten fordi appen måtte autentisere på nytt. Prøv igjen.";
-"AutofillWithBitwardenDescriptionLong" = "Bitwarden kan foreslå passorda dine og andre legitimasjonsdetaljar når du loggar inn i appar og på nettstader.";
+"AutofillWithBitwardenDescriptionLong" = "JAM Vault kan foreslå passorda dine og andre legitimasjonsdetaljar når du loggar inn i appar og på nettstader.";
 "LearnMoreAboutAutofill" = "Lær meir om autoutfyll";
 "TurnOnNow" = "Slå på no";
 "AcceptTransfer" = "Godta overføring";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Free Premium Trial";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Welcome to your free Bitwarden vault";
+"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Archive items you don’t need without deleting them";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */
@@ -1333,7 +1333,7 @@
 /* Message on the Premium trial screen where Premium can't be purchased in the app. %1$@ is the date the trial ends, e.g. "January 2, 2027". */
 "YourFreeTrialEndsOnXAndYourItemsStayDescriptionLong" = "Your free trial ends on %1$@. Then you’ll switch to the Free plan, and your items stay in your vault.";
 /* Message on the Premium trial screen where Premium can't be purchased in the app. */
-"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the Bitwarden web app.";
+"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the JAM Vault web app.";
 /* Label for the date a Premium trial started. */
 "TrialStarted" = "Trial started";
 /* Label for the yearly price of Premium. */
@@ -1355,15 +1355,15 @@
 /* Monthly price of Premium in the Premium trial last-day alert. %1$@ is the price, e.g. "$1.65". */
 "XPerMonthCancelAnytime" = "%1$@ / month, cancel anytime.";
 /* Message of the Premium trial last-day alert where Premium can't be purchased in the app. */
-"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the Bitwarden web app.";
+"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the JAM Vault web app.";
 /* Label next to the date a Premium trial ended, e.g. "Trial ended    January 2, 2027". */
 "TrialEnded" = "Trial ended";
 /* Subtitle of the Plan row in Settings after a Premium trial has ended. The two parts are separated by a middle dot, e.g. "Trial ended · Free plan". */
 "TrialEndedFreePlan" = "Trial ended · Free plan";
 /* Message on the Premium trial screen after the trial has ended. */
-"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the Bitwarden Free plan.";
+"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the JAM Vault Free plan.";
 /* Message on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
-"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the Bitwarden web app to keep using the Premium features you love, or continue on the Free plan.";
+"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the JAM Vault web app to keep using the Premium features you love, or continue on the Free plan.";
 /* Button on the Premium trial screen after the trial has ended. Tapping it moves the user to the Free plan. */
 "DowngradeToFree" = "Downgrade to Free";
 /* Button on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
@@ -1375,14 +1375,14 @@
 /* Second paragraph of the alert shown after the user stays on the Free plan. "Settings" is the Settings tab and "Plan" is a row in it, both as named elsewhere in the app. */
 "ToUpgradeGoToSettingsAndSelectPlan" = "To upgrade, go to Settings and select Plan.";
 /* Message of the alert shown after the user stays on the Free plan, where Premium can't be purchased in the app. */
-"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the Bitwarden web app to pick up where you left off.";
+"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the JAM Vault web app to pick up where you left off.";
 /* Label for a login URI row that pairs the login with an app on the Bitwarden desktop app, shown above the app's name. */
 "DesktopApp" = "Desktop app";
 /* Shown in place of the app name for a login URI that looks like a desktop app pairing but can't be read. */
 "InvalidAppPairing" = "Invalid app pairing";
 /* Footer below a login's autofill options when the login is paired with a desktop app. The argument is a URL for the "Learn more" link. Keep the markdown link syntax. */
-"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the Bitwarden desktop app. [Learn more](%1$@)";
+"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the JAM Vault desktop app. [Learn more](%1$@)";
 /* Accessibility label for the button that removes a desktop app pairing from a login. The argument is the app's name. */
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
-"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the Bitwarden desktop app.";
+"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.";

@@ -138,7 +138,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             )),
@@ -154,7 +154,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
         XCTAssertEqual(
             identityStore.saveCredentialIdentitiesIdentities,
             [
-                .password(PasswordCredentialIdentity(id: "1", uri: "bitwarden.com", username: "user@bitwarden.com")),
+                .password(PasswordCredentialIdentity(id: "1", uri: "jamitd.co.uk", username: "user@bitwarden.com")),
             ],
         )
     }
@@ -222,7 +222,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             )),
@@ -237,7 +237,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
         XCTAssertEqual(
             identityStore.removeCredentialIdentitiesIdentities,
             [
-                .password(PasswordCredentialIdentity(id: "1", uri: "bitwarden.com", username: "user@bitwarden.com")),
+                .password(PasswordCredentialIdentity(id: "1", uri: "jamitd.co.uk", username: "user@bitwarden.com")),
             ],
         )
     }
@@ -275,7 +275,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             )),
@@ -301,7 +301,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             )),
@@ -341,7 +341,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
         XCTAssertEqual(
             identityStore.replaceCredentialIdentitiesIdentities,
             [
-                .password(PasswordCredentialIdentity(id: "1", uri: "bitwarden.com", username: "user@bitwarden.com")),
+                .password(PasswordCredentialIdentity(id: "1", uri: "jamitd.co.uk", username: "user@bitwarden.com")),
                 .password(PasswordCredentialIdentity(id: "3", uri: "example.com", username: "user@example.com")),
             ],
         )
@@ -367,7 +367,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
             id: "1",
             login: .fixture(
                 password: "password123",
-                uris: [.fixture(uri: "bitwarden.com")],
+                uris: [.fixture(uri: "jamitd.co.uk")],
                 username: "user@bitwarden.com",
             ),
         ))
@@ -378,7 +378,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
         XCTAssertEqual(
             identityStore.saveCredentialIdentitiesIdentities,
             [
-                .password(PasswordCredentialIdentity(id: "1", uri: "bitwarden.com", username: "user@bitwarden.com")),
+                .password(PasswordCredentialIdentity(id: "1", uri: "jamitd.co.uk", username: "user@bitwarden.com")),
             ],
         )
     }
@@ -411,7 +411,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
         identityStore.state.mockSupportsIncrementalUpdates = false
         cipherService.fetchCipherResult = .success(.fixture(
             id: "1",
-            login: .fixture(password: "password123", uris: [.fixture(uri: "bitwarden.com")], username: "user"),
+            login: .fixture(password: "password123", uris: [.fixture(uri: "jamitd.co.uk")], username: "user"),
         ))
 
         await subject.upsertCredentialsInStore(forCipherId: "1")
@@ -428,7 +428,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
                 id: "1",
                 login: .fixture(
                     password: "password123",
-                    uris: [.fixture(uri: "bitwarden.com")],
+                    uris: [.fixture(uri: "jamitd.co.uk")],
                     username: "user@bitwarden.com",
                 ),
             ),
@@ -451,7 +451,7 @@ class AutofillCredentialServiceAppExtensionTests: BitwardenTestCase { // swiftli
                         .password(
                             PasswordCredentialIdentity(
                                 id: "1",
-                                uri: "bitwarden.com",
+                                uri: "jamitd.co.uk",
                                 username: "user@bitwarden.com",
                             ),
                         ),

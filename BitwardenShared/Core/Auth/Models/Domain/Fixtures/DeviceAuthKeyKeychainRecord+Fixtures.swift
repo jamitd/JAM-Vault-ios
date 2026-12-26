@@ -18,7 +18,7 @@ public extension DeviceAuthKeyKeychainRecord {
     ///   - keyCurve: The elliptic curve used for the key. Defaults to `"encrypted-P-256"`.
     ///   - keyType: The type of public key credential. Defaults to `"encrypted-public-key"`.
     ///   - keyValue: The actual key material value. Defaults to `"encrypted-key-value-789"`.
-    ///   - rpId: The relying party identifier. Defaults to `"encrypted-bitwarden.com"`.
+    ///   - rpId: The relying party identifier. Defaults to `"encrypted-jamitd.co.uk"`.
     ///   - rpName: The human-readable name of the relying party. Defaults to `"encrypted-Bitwarden"`.
     ///   - userDisplayName: The user's human-readable display name. Defaults to `"encrypted-Test User"`.
     ///   - userId: The user identifier for the relying party. Defaults to `"encrypted-user-id"`.
@@ -36,7 +36,7 @@ public extension DeviceAuthKeyKeychainRecord {
         keyCurve: EncString = "encrypted-P-256",
         keyType: EncString = "encrypted-public-key",
         keyValue: EncString = "encrypted-key-value-789",
-        rpId: EncString = "encrypted-bitwarden.com",
+        rpId: EncString = "encrypted-jamitd.co.uk",
         rpName: EncString? = "encrypted-Bitwarden",
         userDisplayName: EncString? = "encrypted-Test User",
         userId: EncString? = "encrypted-user-id",

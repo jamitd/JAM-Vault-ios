@@ -248,7 +248,7 @@ struct PremiumTrialPlanProcessorTests {
     func perform_keepPremiumTapped_success() async {
         billingService.createCheckoutSessionReturnValue = .example
         delegate.performCheckoutWebAuthSessionReturnValue = .success(
-            URL(string: "bitwarden://premium-checkout-result?result=success")!,
+            URL(string: "jamvault://premium-checkout-result?result=success")!,
         )
 
         await subject.perform(.keepPremiumTapped)

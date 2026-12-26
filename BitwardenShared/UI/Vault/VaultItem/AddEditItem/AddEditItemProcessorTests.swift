@@ -2670,7 +2670,7 @@ class AddEditItemProcessorTests: BitwardenTestCase {
     func test_receive_removeUriPressed() {
         subject.state.loginState.uris = [
             UriState(id: "1", uri: "https://example.com"),
-            UriState(id: "2", uri: "https://bitwarden.com"),
+            UriState(id: "2", uri: "https://jamitd.co.uk"),
         ]
         subject.receive(.removeUriPressed(id: "1"))
 
@@ -2683,7 +2683,7 @@ class AddEditItemProcessorTests: BitwardenTestCase {
     func test_receive_removeUriPressed_alreadyRemoved() {
         subject.state.loginState.uris = [
             UriState(id: "1", uri: "https://example.com"),
-            UriState(id: "2", uri: "https://bitwarden.com"),
+            UriState(id: "2", uri: "https://jamitd.co.uk"),
         ]
         subject.receive(.removeUriPressed(id: "1"))
         subject.receive(.removeUriPressed(id: "1"))
@@ -2890,15 +2890,15 @@ class AddEditItemProcessorTests: BitwardenTestCase {
     @MainActor
     func test_receive_generateUsernamePressed_withURI() async throws {
         subject.state.loginState.uris = [
-            UriState(uri: "https://bitwarden.com"),
+            UriState(uri: "https://jamitd.co.uk"),
             UriState(uri: "https://example.com"),
         ]
         subject.receive(.generateUsernamePressed)
-        XCTAssertEqual(coordinator.routes.last, .generator(.username, emailWebsite: "bitwarden.com"))
+        XCTAssertEqual(coordinator.routes.last, .generator(.username, emailWebsite: "jamitd.co.uk"))
 
-        subject.state.loginState.uris = [UriState(uri: "bitwarden.com")]
+        subject.state.loginState.uris = [UriState(uri: "jamitd.co.uk")]
         subject.receive(.generateUsernamePressed)
-        XCTAssertEqual(coordinator.routes.last, .generator(.username, emailWebsite: "bitwarden.com"))
+        XCTAssertEqual(coordinator.routes.last, .generator(.username, emailWebsite: "jamitd.co.uk"))
     }
 
     /// `receive(_:)` with `.masterPasswordRePromptChanged` with `true` updates the state correctly.

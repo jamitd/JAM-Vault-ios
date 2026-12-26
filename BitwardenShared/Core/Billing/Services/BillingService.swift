@@ -261,7 +261,7 @@ class DefaultBillingService: BillingService {
     /// The service used to manage the app's billing state.
     private let billingStateService: BillingStateService
 
-    let checkoutCallbackUrlScheme = "bitwarden"
+    let checkoutCallbackUrlScheme = "jamvault"
 
     /// The service used to manage feature flags.
     private let configService: ConfigService

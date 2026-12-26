@@ -14,26 +14,26 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
         )
         #expect(
             subject == EnvironmentURLs(
-                apiURL: URL(string: "https://api.bitwarden.com")!,
-                baseURL: URL(string: "https://vault.bitwarden.com")!,
-                changeEmailURL: URL(string: "https://vault.bitwarden.com/#/settings/account")!,
-                eventsURL: URL(string: "https://events.bitwarden.com")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
-                iconsURL: URL(string: "https://icons.bitwarden.net")!,
-                identityURL: URL(string: "https://identity.bitwarden.com")!,
-                importItemsURL: URL(string: "https://vault.bitwarden.com/#/tools/import")!,
-                manageSubscriptionURL: URL(string: "https://vault.bitwarden.com/#/settings/subscription")!,
+                apiURL: URL(string: "https://vault.jamitd.co.uk/api")!,
+                baseURL: URL(string: "https://vault.jamitd.co.uk")!,
+                changeEmailURL: URL(string: "https://vault.jamitd.co.uk/#/settings/account")!,
+                eventsURL: URL(string: "https://vault.jamitd.co.uk/events")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
+                iconsURL: URL(string: "https://vault.jamitd.co.uk/icons")!,
+                identityURL: URL(string: "https://vault.jamitd.co.uk/identity")!,
+                importItemsURL: URL(string: "https://vault.jamitd.co.uk/#/tools/import")!,
+                manageSubscriptionURL: URL(string: "https://vault.jamitd.co.uk/#/settings/subscription")!,
                 proxyCookieRedirectConnectorURL: URL(
-                    string: "https://vault.bitwarden.com/proxy-cookie-redirect-connector.html",
+                    string: "https://vault.jamitd.co.uk/proxy-cookie-redirect-connector.html",
                 )!,
-                recoveryCodeURL: URL(string: "https://vault.bitwarden.com/#/recover-2fa")!,
-                sendShareURL: URL(string: "https://send.bitwarden.com/#")!,
-                settingsURL: URL(string: "https://vault.bitwarden.com/#/settings")!,
-                setUpTwoFactorURL: URL(string: "https://vault.bitwarden.com/#/settings/security/two-factor")!,
+                recoveryCodeURL: URL(string: "https://vault.jamitd.co.uk/#/recover-2fa")!,
+                sendShareURL: URL(string: "https://vault.jamitd.co.uk/#/send")!,
+                settingsURL: URL(string: "https://vault.jamitd.co.uk/#/settings")!,
+                setUpTwoFactorURL: URL(string: "https://vault.jamitd.co.uk/#/settings/security/two-factor")!,
                 upgradeToPremiumURL: URL(
-                    string: "https://vault.bitwarden.com/#/settings/subscription/premium?callToAction=upgradeToPremium",
+                    string: "https://vault.jamitd.co.uk/#/settings/subscription/premium?callToAction=upgradeToPremium",
                 )!,
-                webVaultURL: URL(string: "https://vault.bitwarden.com")!,
+                webVaultURL: URL(string: "https://vault.jamitd.co.uk")!,
             ),
         )
     }
@@ -50,7 +50,7 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
                 baseURL: URL(string: "https://vault.bitwarden.eu")!,
                 changeEmailURL: URL(string: "https://vault.bitwarden.eu/#/settings/account")!,
                 eventsURL: URL(string: "https://events.bitwarden.eu")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
                 iconsURL: URL(string: "https://icons.bitwarden.eu")!,
                 identityURL: URL(string: "https://identity.bitwarden.eu")!,
                 importItemsURL: URL(string: "https://vault.bitwarden.eu/#/tools/import")!,
@@ -83,7 +83,7 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
                 baseURL: URL(string: "https://example.com")!,
                 changeEmailURL: URL(string: "https://example.com/#/settings/account")!,
                 eventsURL: URL(string: "https://example.com/events")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
                 iconsURL: URL(string: "https://example.com/icons")!,
                 identityURL: URL(string: "https://example.com/identity")!,
                 importItemsURL: URL(string: "https://example.com/#/tools/import")!,
@@ -115,7 +115,7 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
                 baseURL: URL(string: "https://vault.bitwarden.eu")!,
                 changeEmailURL: URL(string: "https://vault.bitwarden.eu/#/settings/account")!,
                 eventsURL: URL(string: "https://events.bitwarden.eu")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
                 iconsURL: URL(string: "https://icons.bitwarden.eu")!,
                 identityURL: URL(string: "https://identity.bitwarden.eu")!,
                 importItemsURL: URL(string: "https://vault.bitwarden.eu/#/tools/import")!,
@@ -139,30 +139,30 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
     @Test
     func init_environmentURLData_baseURL_unitedStates() {
         let subject = EnvironmentURLs(
-            environmentURLData: EnvironmentURLData(base: URL(string: "https://vault.bitwarden.com")!),
+            environmentURLData: EnvironmentURLData(base: URL(string: "https://vault.jamitd.co.uk")!),
         )
         #expect(
             subject == EnvironmentURLs(
-                apiURL: URL(string: "https://api.bitwarden.com")!,
-                baseURL: URL(string: "https://vault.bitwarden.com")!,
-                changeEmailURL: URL(string: "https://vault.bitwarden.com/#/settings/account")!,
-                eventsURL: URL(string: "https://events.bitwarden.com")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
-                iconsURL: URL(string: "https://icons.bitwarden.net")!,
-                identityURL: URL(string: "https://identity.bitwarden.com")!,
-                importItemsURL: URL(string: "https://vault.bitwarden.com/#/tools/import")!,
-                manageSubscriptionURL: URL(string: "https://vault.bitwarden.com/#/settings/subscription")!,
+                apiURL: URL(string: "https://vault.jamitd.co.uk/api")!,
+                baseURL: URL(string: "https://vault.jamitd.co.uk")!,
+                changeEmailURL: URL(string: "https://vault.jamitd.co.uk/#/settings/account")!,
+                eventsURL: URL(string: "https://vault.jamitd.co.uk/events")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
+                iconsURL: URL(string: "https://vault.jamitd.co.uk/icons")!,
+                identityURL: URL(string: "https://vault.jamitd.co.uk/identity")!,
+                importItemsURL: URL(string: "https://vault.jamitd.co.uk/#/tools/import")!,
+                manageSubscriptionURL: URL(string: "https://vault.jamitd.co.uk/#/settings/subscription")!,
                 proxyCookieRedirectConnectorURL: URL(
-                    string: "https://vault.bitwarden.com/proxy-cookie-redirect-connector.html",
+                    string: "https://vault.jamitd.co.uk/proxy-cookie-redirect-connector.html",
                 )!,
-                recoveryCodeURL: URL(string: "https://vault.bitwarden.com/#/recover-2fa")!,
-                sendShareURL: URL(string: "https://send.bitwarden.com/#")!,
-                settingsURL: URL(string: "https://vault.bitwarden.com/#/settings")!,
-                setUpTwoFactorURL: URL(string: "https://vault.bitwarden.com/#/settings/security/two-factor")!,
+                recoveryCodeURL: URL(string: "https://vault.jamitd.co.uk/#/recover-2fa")!,
+                sendShareURL: URL(string: "https://vault.jamitd.co.uk/#/send")!,
+                settingsURL: URL(string: "https://vault.jamitd.co.uk/#/settings")!,
+                setUpTwoFactorURL: URL(string: "https://vault.jamitd.co.uk/#/settings/security/two-factor")!,
                 upgradeToPremiumURL: URL(
-                    string: "https://vault.bitwarden.com/#/settings/subscription/premium?callToAction=upgradeToPremium",
+                    string: "https://vault.jamitd.co.uk/#/settings/subscription/premium?callToAction=upgradeToPremium",
                 )!,
-                webVaultURL: URL(string: "https://vault.bitwarden.com")!,
+                webVaultURL: URL(string: "https://vault.jamitd.co.uk")!,
             ),
         )
     }
@@ -179,7 +179,7 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
                 baseURL: URL(string: "https://example.com/")!,
                 changeEmailURL: URL(string: "https://example.com/#/settings/account")!,
                 eventsURL: URL(string: "https://example.com/events")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
                 iconsURL: URL(string: "https://example.com/icons")!,
                 identityURL: URL(string: "https://example.com/identity")!,
                 importItemsURL: URL(string: "https://example.com/#/tools/import")!,
@@ -214,10 +214,10 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
         #expect(
             subject == EnvironmentURLs(
                 apiURL: URL(string: "https://api.example.com")!,
-                baseURL: URL(string: "https://vault.bitwarden.com")!,
+                baseURL: URL(string: "https://vault.jamitd.co.uk")!,
                 changeEmailURL: URL(string: "https://example.com/#/settings/account")!,
                 eventsURL: URL(string: "https://events.example.com")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
                 iconsURL: URL(string: "https://icons.example.com")!,
                 identityURL: URL(string: "https://identity.example.com")!,
                 importItemsURL: URL(string: "https://example.com/#/tools/import")!,
@@ -243,22 +243,22 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
         let subject = EnvironmentURLs(environmentURLData: EnvironmentURLData())
         #expect(
             subject == EnvironmentURLs(
-                apiURL: URL(string: "https://api.bitwarden.com")!,
-                baseURL: URL(string: "https://vault.bitwarden.com")!,
-                changeEmailURL: URL(string: "https://vault.bitwarden.com")!,
-                eventsURL: URL(string: "https://events.bitwarden.com")!,
-                fillAssistRulesURL: URL(string: "https://fillassist.bitwarden.com")!,
-                iconsURL: URL(string: "https://icons.bitwarden.net")!,
-                identityURL: URL(string: "https://identity.bitwarden.com")!,
-                importItemsURL: URL(string: "https://vault.bitwarden.com/#/tools/import")!,
-                manageSubscriptionURL: URL(string: "https://vault.bitwarden.com")!,
-                proxyCookieRedirectConnectorURL: URL(string: "https://vault.bitwarden.com")!,
-                recoveryCodeURL: URL(string: "https://vault.bitwarden.com/#/recover-2fa")!,
-                sendShareURL: URL(string: "https://send.bitwarden.com/#")!,
-                settingsURL: URL(string: "https://vault.bitwarden.com")!,
-                setUpTwoFactorURL: URL(string: "https://vault.bitwarden.com")!,
-                upgradeToPremiumURL: URL(string: "https://vault.bitwarden.com")!,
-                webVaultURL: URL(string: "https://vault.bitwarden.com")!,
+                apiURL: URL(string: "https://vault.jamitd.co.uk/api")!,
+                baseURL: URL(string: "https://vault.jamitd.co.uk")!,
+                changeEmailURL: URL(string: "https://vault.jamitd.co.uk")!,
+                eventsURL: URL(string: "https://vault.jamitd.co.uk/events")!,
+                fillAssistRulesURL: URL(string: "https://fillassist.jamitd.co.uk")!,
+                iconsURL: URL(string: "https://vault.jamitd.co.uk/icons")!,
+                identityURL: URL(string: "https://vault.jamitd.co.uk/identity")!,
+                importItemsURL: URL(string: "https://vault.jamitd.co.uk/#/tools/import")!,
+                manageSubscriptionURL: URL(string: "https://vault.jamitd.co.uk")!,
+                proxyCookieRedirectConnectorURL: URL(string: "https://vault.jamitd.co.uk")!,
+                recoveryCodeURL: URL(string: "https://vault.jamitd.co.uk/#/recover-2fa")!,
+                sendShareURL: URL(string: "https://vault.jamitd.co.uk/#/send")!,
+                settingsURL: URL(string: "https://vault.jamitd.co.uk")!,
+                setUpTwoFactorURL: URL(string: "https://vault.jamitd.co.uk")!,
+                upgradeToPremiumURL: URL(string: "https://vault.jamitd.co.uk")!,
+                webVaultURL: URL(string: "https://vault.jamitd.co.uk")!,
             ),
         )
     }
@@ -269,7 +269,7 @@ struct EnvironmentURLsTests { // swiftlint:disable:this type_body_length
     func init_environmentURLData_fillAssistRulesURL_preservedForCloudRegion() {
         let customFillAssistURL = URL(string: "https://custom.example.com/fill-assist")!
         let usData = EnvironmentURLData(
-            base: URL(string: "https://vault.bitwarden.com")!,
+            base: URL(string: "https://vault.jamitd.co.uk")!,
             fillAssistRulesUrl: customFillAssistURL,
         )
 

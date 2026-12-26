@@ -30,7 +30,7 @@ public extension URL {
         URL(string: absoluteString.httpsNormalized()) ?? self
     }
 
-    /// Returns a string of the URL with the scheme removed (e.g. `send.bitwarden.com/39ngaol3`).
+    /// Returns a string of the URL with the scheme removed (e.g. `vault.jamitd.co.uk/#/send/39ngaol3`).
     var withoutScheme: String {
         guard let scheme else { return absoluteString }
         let prefix = "\(scheme)://"

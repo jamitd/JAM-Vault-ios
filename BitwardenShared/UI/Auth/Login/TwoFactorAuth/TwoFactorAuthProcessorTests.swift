@@ -165,7 +165,7 @@ class TwoFactorAuthProcessorTests: BitwardenTestCase { // swiftlint:disable:this
     /// `perform(_:)` with `.beginDuoAuth` initiates the duo auth flow.
     @MainActor
     func test_perform_beginDuoAuth_success() async {
-        let expectedURL = URL(string: "bitwarden://expectedURL")!
+        let expectedURL = URL(string: "jamvault://expectedURL")!
         subject.state.authMethod = .duo
         subject.state.authMethodsData = AuthMethodsData(
             duo: Duo(
@@ -182,7 +182,7 @@ class TwoFactorAuthProcessorTests: BitwardenTestCase { // swiftlint:disable:this
     /// `perform(_:)` with `.beginDuoAuth`  does nothing if duo is not the auth method.
     @MainActor
     func test_perform_beginDuoAuth_wrongAuthMethod() async {
-        let expectedURL = URL(string: "bitwarden://expectedURL")!
+        let expectedURL = URL(string: "jamvault://expectedURL")!
         subject.state.authMethod = .authenticatorApp
         subject.state.authMethodsData = AuthMethodsData(
             duo: Duo(
@@ -277,7 +277,7 @@ class TwoFactorAuthProcessorTests: BitwardenTestCase { // swiftlint:disable:this
         let connectorData = try TwoFactorAuthProcessor.WebAuthnConnectorData(
             btnReturnText: Localizations.fido2ReturnToApp,
             btnText: Localizations.fido2AuthenticateWebAuthn,
-            callbackUri: URL(string: "bitwarden://webauthn-callback")!,
+            callbackUri: URL(string: "jamvault://webauthn-callback")!,
             data: String(data: encoder.encode(testData.webAuthn), encoding: .utf8)!,
             headerText: Localizations.fido2Title,
         )

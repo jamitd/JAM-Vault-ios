@@ -53,10 +53,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             """,
@@ -71,7 +71,7 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
             📦 Bundle: Unknown
@@ -94,10 +94,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             🧱 Commit: bitwarden/ios/main@abc123
@@ -120,10 +120,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             🧱 Commit: bitwarden/ios/main@abc123
@@ -140,10 +140,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             🦀 SDK: 1.0.0-1234-abc1234
@@ -159,10 +159,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             """,
@@ -197,10 +197,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             🌩️ Server: 2024.5.0 @ EU
@@ -228,10 +228,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             🌩️ Server: Third Party 2025.0.0
@@ -273,10 +273,10 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(
             result,
             """
-            © Bitwarden Inc. 2015–2025
+            © JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             🦀 SDK: 1.0.0-1234-abc1234
@@ -302,7 +302,7 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
             result,
             """
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             🧱 Commit: bitwarden/ios/main@abc123
@@ -314,15 +314,15 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
 
     /// `copyrightString` returns the app's formatted copyright string.
     func test_copyrightString() {
-        XCTAssertEqual(subject.copyrightString, "© Bitwarden Inc. 2015–2025")
+        XCTAssertEqual(subject.copyrightString, "© JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2025")
 
         timeProvider.timeConfig = .mockTime(Date(year: 2020, month: 1, day: 2))
-        XCTAssertEqual(subject.copyrightString, "© Bitwarden Inc. 2015–2020")
+        XCTAssertEqual(subject.copyrightString, "© JAM IT & Design. Based on Bitwarden, © Bitwarden Inc. 2015–2020")
     }
 
     /// `isBetaBuild` is `false` for production bundle identifiers.
     func test_isBetaBuild_false() {
-        bundle.bundleIdentifier = "com.8bit.bitwarden"
+        bundle.bundleIdentifier = "uk.co.jamitd.jamvault"
         XCTAssertFalse(subject.isBetaBuild)
     }
 
@@ -334,7 +334,7 @@ class AppInfoServiceTests: BitwardenTestCase { // swiftlint:disable:this type_bo
 
     /// `isBetaBuild` is `true` when the bundle identifier ends with `.beta`.
     func test_isBetaBuild_true() {
-        bundle.bundleIdentifier = "com.8bit.bitwarden.beta"
+        bundle.bundleIdentifier = "uk.co.jamitd.jamvault.beta"
         XCTAssertTrue(subject.isBetaBuild)
     }
 

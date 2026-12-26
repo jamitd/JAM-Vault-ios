@@ -3,7 +3,7 @@
 "AddFolder" = "Přidat složku";
 "AnErrorHasOccurred" = "Vyskytla se chyba";
 "Back" = "Zpět";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "Zrušit";
 "Copy" = "Kopírovat";
 "CopyLicenseNumber" = "Kopírovat číslo řidičského průkazu";
@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "Heslové fráze jsou často jednodušší pro zapamatování a zápis než náhodná hesla. Jsou užitečné pro přihlášení do účtů, kde není automatické vyplňování k dispozici (např. streamovací služba ve Vašem televizoru).";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "Jedinečná uživatelská jména přidávají další bezpečnostní vrstvu a mohou hackerům ztížit hledání účtů.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "Použijte tyto volby k úpravě hesla, abyste splnili požadavky webových stránek Vašeho účtu.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Po uložení nového hesla do Bitwardenu ho nezapomeňte aktualizovat na stránkách Vašeho účtu.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Po uložení nového hesla do JAM Vaultu ho nezapomeňte aktualizovat na stránkách Vašeho účtu.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "Pro přístup k tomuto účtu musíte přidat webovou adresu pro automatické vyplnění.";
 "Username" = "Uživatelské jméno";
 "ValidationFieldRequired" = "Pole %1$@ je povinné.";
@@ -97,13 +97,13 @@
 "ReactivateAppExtension" = "Znovu zapnout rozšíření aplikace";
 "ExtensionAlmostDone" = "Téměř hotovo!";
 "ExtensionEnable" = "Zapnout rozšíření aplikace";
-"ExtensionInSafari" = "V Safari používá Bitwarden ikonu pro sdílení (nápověda: nachází se vpravo dole v menu).";
+"ExtensionInSafari" = "V Safari používá JAM Vault ikonu pro sdílení (nápověda: nachází se vpravo dole v menu).";
 "ExtensionInstantAccess" = "Získejte okamžitý přístup ke svým heslům!";
 "ExtensionReady" = "Jste připraveni se přihlásit!";
 "ExtensionSetup" = "Vaše přihlašovací údaje jsou nyní snadno přístupné ze Safari, Chromu a dalších podporovaných aplikací.";
-"ExtensionSetup2" = "V Safari a Chromu najdete Bitwarden pomocí ikony sdílení (nápověda: nachází se vpravo dole v menu).";
-"ExtensionTapIcon" = "Pro spuštění rozšíření klepněte  na ikonu Bitwardenu v menu.";
-"ExtensionTurnOn" = "Pro zapnutí Bitwardenu v prohlížeči Safari a dalších aplikacích klepněte na ikonu \"Další\" v dolní části menu.";
+"ExtensionSetup2" = "V Safari a Chromu najdete JAM Vault pomocí ikony sdílení (nápověda: nachází se vpravo dole v menu).";
+"ExtensionTapIcon" = "Pro spuštění rozšíření klepněte  na ikonu JAM Vaultu v menu.";
+"ExtensionTurnOn" = "Pro zapnutí JAM Vaultu v prohlížeči Safari a dalších aplikacích klepněte na ikonu \"Další\" v dolní části menu.";
 "Favorite" = "Oblíbené";
 "Fingerprint" = "Otisk prstu";
 "GeneratePassword" = "Vygenerovat heslo";
@@ -114,7 +114,7 @@
 "Immediately" = "Okamžitě";
 "VaultTimeoutLogOutConfirmation" = "Po vypršení časového limitu dojde k odhlášení. Přístup k trezoru bude odebrán a pro opětovné přihlášení bude vyžadováno online ověření. Opravdu chcete použít toto nastavení?";
 "LoggingIn" = "Přihlašování…";
-"LogInToBitwarden" = "Přihlásit se do Bitwardenu";
+"LogInToBitwarden" = "Přihlásit se do JAM Vaultu";
 "MasterPasswordConfirmationValMessage" = "Potvrzení hesla se neshoduje.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "Hlavní heslo je heslo, které používáte pro přístup k trezoru.";
 "MasterPasswordHint" = "Nápověda k hlavnímu heslu";
@@ -131,7 +131,7 @@
 "PasswordHint" = "Nápověda pro heslo";
 "PasswordHintAlert" = "Poslali jsme Vám e-mail s nápovědou k hlavnímu heslu.";
 "PasswordOverrideAlert" = "Opravdu chcete přepsat aktuální heslo?";
-"PushNotificationAlert" = "Bitwarden udržuje Váš trezor automaticky synchronizovaný pomocí oznámení. Aby aplikace správně pracovala, klepněte při žádosti o povolení oznámení na \"Povolit\".";
+"PushNotificationAlert" = "JAM Vault udržuje Váš trezor automaticky synchronizovaný pomocí oznámení. Aby aplikace správně pracovala, klepněte při žádosti o povolení oznámení na \"Povolit\".";
 "Security" = "Zabezpečení";
 "ItemUpdated" = "Položka byla uložena";
 "Submitting" = "Odesílání…";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Odemknout pomocí Optic ID";
 "UnlockWithPIN" = "Odemknout pomocí PIN kódu";
 "VerificationCode" = "Ověřovací kód";
-"WebVault" = "Webový trezor Bitwardenu";
+"WebVault" = "Webový trezor JAM Vaultu";
 "Items" = "Položky";
 "ExtensionActivated" = "Rozšíření aktivováno!";
 "ItemsForUri" = "Položky pro %1$@";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "URL vlastního prostředí byly uloženy.";
 "IdentityUrl" = "URL serveru identity";
 "SelfHostedEnvironment" = "Prostředí vlastního serveru";
-"SelfHostedEnvironmentFooter" = "Zadejte základní URL vlastní hostované aplikace Bitwarden.";
+"SelfHostedEnvironmentFooter" = "Zadejte základní URL vlastní hostované aplikace JAM Vault.";
 "ServerUrl" = "URL serveru";
 "WebVaultUrl" = "URL serveru webového trezoru";
 "CustomFields" = "Vlastní pole";
@@ -261,7 +261,7 @@
 "ShowWebsiteIcons" = "Zobrazit ikony webových stránek";
 "ShowWebsiteIconsDescription" = "Zobrazí rozeznatelný obrázek vedle každého přihlášení.";
 "IconsUrl" = "URL serveru ikon";
-"AutofillWithBitwarden" = "Automatické vyplňování aplikací Bitwarden";
+"AutofillWithBitwarden" = "Automatické vyplňování aplikací JAM Vault";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "Sbírky";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -302,9 +302,9 @@
 "AutofillTurnOn2" = "2. Klepněte na \"Hesla\"";
 "AutofillTurnOn3" = "3. Klepněte na \"Automatické vyplňování a hesla\"";
 "AutofillTurnOn4" = "4. Najděte sekci \"Povolit vyplňování z:\"";
-"AutofillTurnOn5" = "5. Zvolte \"Bitwarden\"";
+"AutofillTurnOn5" = "5. Zvolte \"JAM Vault\"";
 "PasswordAutofill" = "Automatické vyplňování hesel";
-"BitwardenAutofillAlert2" = "Nejjednodušší způsob, jak přidat nové přihlašovací údaje do trezoru, je pomocí rozšíření automatického vyplňování Bitwardenu. Další informace o používání rozšíření automatického vyplňování Bitwardenu naleznete na obrazovce \"Nastavení\".";
+"BitwardenAutofillAlert2" = "Nejjednodušší způsob, jak přidat nové přihlašovací údaje do trezoru, je pomocí rozšíření automatického vyplňování JAM Vaultu. Další informace o používání rozšíření automatického vyplňování JAM Vaultu naleznete na obrazovce \"Nastavení\".";
 "InvalidEmail" = "Neplatná e-mailová adresa.";
 "InvalidEmailAddresses" = "Neplatná e-mailová adresa";
 "NoEmailAddressesEntered" = "Nebyly zadány žádné e-mailové adresy";
@@ -631,7 +631,7 @@
 "Vault" = "Trezor";
 "Appearance" = "Vzhled";
 "AccountSecurity" = "Zabezpečení účtu";
-"BitwardenHelpCenter" = "Centrum nápovědy Bitwardenu";
+"BitwardenHelpCenter" = "Centrum nápovědy JAM Vaultu";
 "SyncNow" = "Synchronizovat nyní";
 "UnlockOptions" = "Volby odemknutí";
 "SessionTimeout" = "Časový limit relace";
@@ -642,12 +642,12 @@
 "ContinueToPrivacyPolicy" = "Pokračovat na Zásady ochrany osobních údajů?";
 "ContinueToAppStore" = "Pokračovat do obchodu s aplikacemi?";
 "ContinueWithoutSyncing" = "Pokračovat bez synchronizace";
-"TwoStepLoginDescriptionLong" = "Vytvořte svůj účet bezpečnějším nastavením dvoufázového přihlášení ve webové aplikaci Bitwarden.";
+"TwoStepLoginDescriptionLong" = "Vytvořte svůj účet bezpečnějším nastavením dvoufázového přihlášení ve webové aplikaci JAM Vault.";
 "YouCanImportDataToYourVaultOnX" = "Data můžete importovat do Vašeho trezoru na %1$@.";
-"PrivacyPolicyDescriptionLong" = "Podívejte se na naše Zásady ochrany osobních údajů na bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Prozkoumejte další funkce Vašeho účtu Bitwarden ve webové aplikaci.";
-"LearnAboutOrganizationsDescriptionLong" = "Bitwarden Vám umožňuje sdílet položky v trezoru s ostatními prostřednictvím organizace. Více informací naleznete na bitwarden.com.";
-"RateAppDescriptionLong" = "Pomozte ostatním zjistit, zda je Bitwarden pro ně správný. Navštivte obchod s aplikacemi a zanechte hodnocení.";
+"PrivacyPolicyDescriptionLong" = "Podívejte se na naše Zásady ochrany osobních údajů na jamitd.co.uk.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Prozkoumejte další funkce Vašeho účtu JAM Vault ve webové aplikaci.";
+"LearnAboutOrganizationsDescriptionLong" = "JAM Vault Vám umožňuje sdílet položky v trezoru s ostatními prostřednictvím organizace. Více informací naleznete na jamitd.co.uk.";
+"RateAppDescriptionLong" = "Pomozte ostatním zjistit, zda je JAM Vault pro ně správný. Navštivte obchod s aplikacemi a zanechte hodnocení.";
 "CreatedX" = "Vytvořeno %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Oprávnění Vaší organizace byla aktualizována. To vyžaduje nastavení hlavního hesla.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Vaše organizace vyžaduje nastavení hlavního hesla.";
@@ -679,19 +679,19 @@
 "EmailVerified" = "E-mail byl ověřen";
 "AccountSuccessfullyCreated" = "Účet byl úspěšně vytvořen!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Pokračováním souhlasíte s **[Podmínkami služby](%1$@)** a **[Zásadami ochrany osobních údajů](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Dostávejte do své e-mailové schránky rady, oznámení a příležitosti k výzkumu od společnosti Bitwarden. **[Odhlásit odběr](%1$@)** můžete kdykoli.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Dostávejte do své e-mailové schránky rady, oznámení a příležitosti k výzkumu od společnosti JAM IT & Design. **[Odhlásit odběr](%1$@)** můžete kdykoli.";
 "UserVerificationForPasskey" = "Ověření uživatele pro přístupový klíč";
 "ExploreTheGenerator" = "Prozkoumat generátor";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Další informace o generování bezpečných přihlašovacích údajů pomocí prohlídky s průvodcem.";
 "ExportVaultFilePwProtectInfo" = "Tento soubor exportu bude chráněn heslem a k dešifrování bude vyžadovat heslo souboru.";
 "IntroCarouselPage1Title" = "Bezpečnost především";
-"IntroCarouselPage1Message" = "Uložte si přihlašovací údaje, karty a identity do zabezpečeného trezoru. Bitwarden používá šifrování end-to-end s nulovou znalostí, aby ochránil to, co je pro Vás důležité.";
+"IntroCarouselPage1Message" = "Uložte si přihlašovací údaje, karty a identity do zabezpečeného trezoru. JAM Vault používá šifrování end-to-end s nulovou znalostí, aby ochránil to, co je pro Vás důležité.";
 "IntroCarouselPage2Title" = "Rychlé a snadné přihlášení";
 "IntroCarouselPage2Message" = "Nastavte biometrické odemknutí a automatické vyplňování pro přihlášení k Vašim účtům bez zadání jediného písmene.";
 "IntroCarouselPage3Title" = "Zvýšit úroveň přihlašování";
 "IntroCarouselPage3Message" = "Použijte generátor k vytvoření a uložení silných, jedinečných hesel pro všechny Vaše účty.";
 "IntroCarouselPage4Title" = "Vaše data, kdy a kde je potřebujete";
-"IntroCarouselPage4Message" = "Uložte neomezená hesla na neomezených zařízeních s Bitwardenem na mobilu, prohlížeči a desktopové aplikaci.";
+"IntroCarouselPage4Message" = "Uložte neomezená hesla na neomezených zařízeních s JAM Vaultem na mobilu, prohlížeči a desktopové aplikaci.";
 "AccountSetup" = "Nastavení účtu";
 "SetUpUnlock" = "Nastavit odemknutí";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "Nastavte si biometrické údaje nebo zvolte kód PIN pro rychlý přístup k trezoru a automatické vyplňování přihlašovacích údajů.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "Hlavní heslo (vyžadováno)";
 "RetypeMasterPasswordRequired" = "Zadejte znovu hlavní heslo (vyžadováno)";
 "RetypeNewMasterPasswordRequired" = "Zadejte znovu nové hlavní heslo (vyžadováno)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Bitwarden nemůže obnovit ztracené nebo zapomenuté hlavní heslo.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "JAM Vault nemůže obnovit ztracené nebo zapomenuté hlavní heslo.";
 "LearnAboutWaysToPreventAccountLockout" = "Více o způsobech, jak zabránit uzamčení účtu";
 "RestartRegistration" = "Restartovat registraci";
 "Expired" = "Vypršela platnost";
@@ -742,18 +742,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Chyba při připojování ke službě Duo. Použijte jinou dvoufázovou metodu přihlášení nebo kontaktujte Duo o pomoc.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Předautorizační adresy URL se nepodařilo načíst, aby bylo možné zahájit vytváření účtu.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "V nastavení vašeho zařízení **zapněte automatické vyplňování hesel a přístupových klíčů**.";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Vypněte klíčenku na iCloudu**, aby byl Bitwarden výchozím zdrojem pro automatické vyplňování.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Zapněte Bitwarden**, aby používal uložená hesla pro přihlášení k vašim účtům.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Vypněte klíčenku na iCloudu**, aby byl JAM Vault výchozím zdrojem pro automatické vyplňování.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Zapněte JAM Vault**, aby používal uložená hesla pro přihlášení k vašim účtům.";
 "TurnOnAutoFill" = "Zapnout automatické vyplňování";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Použijte automatické vyplňování pro přihlášení do svých účtů jediným klepnutím.";
 "NeedHelpCheckOutAutofillHelp" = "Potřebujete pomoc? Podívejte se do **[nápovědy automatického vyplňování](%1$@)**";
 "TurnOnLater" = "Zapnout později";
 "TurnOnAutoFillLaterQuestion" = "Zapnout automatické vyplňování později?";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "K dokončení tohoto kroku se můžete kdykoliv vrátit v Nastavení.";
-"ContinueToBitwarden" = "Pokračovat do Bitwardenu";
+"ContinueToBitwarden" = "Pokračovat do JAM Vaultu";
 "BackToSettings" = "Zpět do nastavení";
 "YoureAllSet" = "Vše je nastaveno!";
-"AutoFillActivatedDescriptionLong" = "K přihlašování do aplikací a na webové stránky pomocí uložených hesel můžete nyní používat automatické vyplňování. Nyní můžete prozkoumat vše ostatní, co Bitwarden nabízí.";
+"AutoFillActivatedDescriptionLong" = "K přihlašování do aplikací a na webové stránky pomocí uložených hesel můžete nyní používat automatické vyplňování. Nyní můžete prozkoumat vše ostatní, co JAM Vault nabízí.";
 "GetStarted" = "Začínáme";
 "Dismiss" = "Zavřít";
 "SaveAndProtectYourData" = "Uložit a chránit Vaše data";
@@ -788,7 +788,7 @@
 "ImportSavedLoginsDescriptionLong" = "Použijte počítač k importu přihlašovacích údajů z existujícího správce hesel.";
 "ImportLogins" = "Importovat přihlášení";
 "GiveYourVaultAHeadStart" = "Dejte svému trezoru náskok";
-"ImportLoginsDescriptionLong" = "Chcete-li exportovat uložená hesla z prohlížeče nebo jiného správce hesel, postupujte v počítači podle těchto pokynů. Poté je bezpečně importujte do aplikace Bitwarden.";
+"ImportLoginsDescriptionLong" = "Chcete-li exportovat uložená hesla z prohlížeče nebo jiného správce hesel, postupujte v počítači podle těchto pokynů. Poté je bezpečně importujte do aplikace JAM Vault.";
 "ImportLoginsLater" = "Importovat přihlášení později";
 "ImportLoginsLaterQuestion" = "Importovat přihlášení později?";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "K dokončení tohoto kroku se můžete kdykoliv vrátit v nastavení Trezoru.";
@@ -802,20 +802,20 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Po dokončení importu tento soubor smažete.";
 "NeedHelpCheckOutImportHelp" = "Potřebujete pomoc? Podívejte se do **[nápovědy pro import](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Na Vašem počítači otevřete novou kartu prohlížeče a **přejděte do %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Přihlaste se do webové aplikace Bitwarden**";
-"ImportLoginsToBitwarden" = "Importovat přihlášení do Bitwardenu";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "V navigaci Bitwarden **najděte volbu Nástroje** a **vyberte Importovat data.**";
+"LogInToTheBitwardenWebApp" = "**Přihlaste se do webové aplikace JAM Vault**";
+"ImportLoginsToBitwarden" = "Importovat přihlášení do JAM Vaultu";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "V navigaci JAM Vault **najděte volbu Nástroje** a **vyberte Importovat data.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Vyplňte formulář a **importujte soubor s uloženým heslem**.";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "**Vyberte data k importu** ve webové aplikaci a poté klepněte na tlačítko Hotovo pro dokončení synchronizace.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "Z důvodu bezpečnosti nezapomeňte **smazat soubor s uloženým heslem**.";
-"BitwardenTools" = "Nástroje Bitwarden";
+"BitwardenTools" = "Nástroje JAM Vault";
 "ImportSuccessful" = "Import byl úspěšný!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Spravujte přihlašovací údaje odkudkoli pomocí nástrojů Bitwarden pro web i počítač.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Spravujte svoje předplatné ve webové aplikaci Bitwarden.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Spravujte přihlašovací údaje odkudkoli pomocí nástrojů JAM Vault pro web i počítač.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Spravujte svoje předplatné ve webové aplikaci JAM Vault.";
 "DownloadTheBrowserExtension" = "Stáhnout rozšíření prohlížeče";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Přejděte na bitwarden.com/download a integrujte Bitwarden do svého oblíbeného prohlížeče pro bezproblémové používání.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Přejděte na jamitd.co.uk/download a integrujte JAM Vault do svého oblíbeného prohlížeče pro bezproblémové používání.";
 "UseTheWebApp" = "Použít webovou aplikaci";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Přihlaste se na bitwarden.com a snadno spravujte svůj účet a aktualizujte nastavení.";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Přihlaste se na vault.jamitd.co.uk a snadno spravujte svůj účet a aktualizujte nastavení.";
 "AutofillPasswords" = "Automatické vyplňování hesel";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "Nastavte automatické vyplňování na všech Vašich zařízeních pro přihlášení jedním klepnutím kdekoliv.";
 "GotIt" = "Rozumím";
@@ -830,7 +830,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Nebyl nalezen žádný účet. Přihlaste se znovu, pokud znovu uvidíte tuto chybu.";
 "ImportError" = "Chyba importu";
 "NoLoginsWereImported" = "Nebyla importována žádná přihlášení";
-"ThisIsNotARecognizedServerDescriptionLong" = "Nejedná se o rozpoznaný server Bitwarden. Možná budete muset zkontrolovat svého poskytovatele nebo aktualizovat svůj server.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Nejedná se o rozpoznaný server JAM Vault. Možná budete muset zkontrolovat svého poskytovatele nebo aktualizovat svůj server.";
 "LoginsImported" = "Přihlášení importována";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Nezapomeňte smazat soubor importovaných hesel z Vašeho počítače.";
 "SomethingWentWrong" = "Něco se pokazilo";
@@ -904,8 +904,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "Povolte dočasné logování, abyste mohli shromažďovat a kontrolovat logy lokálně. Po povolení mohou být logovány stavy aplikací a síťová volání, nikdy však citlivé informace z trezoru.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Chcete-li začít, nastavte dobu trvání logování. Logování se po tomto období automaticky vypne, což Vám poskytne čas pro zachycení aktivity při opakování problémů.";
 "LoggingDuration" = "Doba logování";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logy budou automaticky smazány po 30 dnech. Bitwarden má přístup k Vašim logům jen pokud je sdílíte.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Pro podrobnosti o tom, co je a není logováno, navštivte **[centrum nápovědy Bitwardenu](%1$@)**.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logy budou automaticky smazány po 30 dnech. JAM IT & Design má přístup k Vašim logům jen pokud je sdílíte.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Pro podrobnosti o tom, co je a není logováno, navštivte **[centrum nápovědy JAM Vaultu](%1$@)**.";
 "ShowMore" = "Zobrazit více";
 "ShowLess" = "Zobrazit méně";
 "ItemNameX" = "Název položky, %1$@";
@@ -941,7 +941,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "Potvrďte níže uvedenou doménu u správce Vaší organizace.\n\nDoména Key Connectoru:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "Opravdu chcete smazat tento log?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "Opravdu chcete smazat všechny zaznamenané logy?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Tento účet bude brzy smazán. Chcete-li pokračovat v používání Bitwardenu, přihlaste se na %1$@.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Tento účet bude brzy smazán. Chcete-li pokračovat v používání JAM Vaultu, přihlaste se na %1$@.";
 "AppSettings" = "Nastavení aplikace";
 "ViewFileSend" = "Zobrazit soubor ze Send";
 "ViewTextSend" = "Zobrazit text ze Send";
@@ -965,23 +965,23 @@
 "LastEdited" = "Naposledy upraveno: %1$@";
 "PasswordLastUpdated" = "Poslední aktualizace hesla: %1$@";
 "DecryptionError" = "Chyba dešifrování";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Bitwarden nemohl dešifrovat tuto položku trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "JAM Vault nemohl dešifrovat tuto položku trezoru. Zkopírujte a sdílejte tuto zprávu o chybě s oddělením zákaznické podpory, abyste předešli další ztrátě dat.";
 "CopyErrorReport" = "Zkopírovat zprávu o chybě";
 "ErrorCannotDecrypt" = "[chyba: nelze dešifrovat]";
-"AccountsSyncedFromBitwardenApp" = "Účty jsou synchronizovány z aplikace Bitwarden";
+"AccountsSyncedFromBitwardenApp" = "Účty jsou synchronizovány z aplikace JAM Vault";
 "AddANewCodeToSecure" = "Přidejte nový kód pro zabezpečení Vašich účtů.";
 "AddCode" = "Přidat kód";
 "Advanced" = "Pokročilé";
 "Algorithm" = "Algoritmus";
 "AllowAuthenticatorAppSyncingInSettingsToViewAllYourVerificationCodesHere" = "V nastavení povolte synchronizaci aplikace Authenticator a zobrazte zde všechny své ověřovací kódy.";
 "Backup" = "Záloha";
-"BitwardenAuthenticator" = "Bitwarden Authenticator";
-"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Data Bitwarden Authenticator jsou zálohována a mohou být obnovena z pravidelných záloh Vašeho zařízení.";
-"CopyToBitwardenVault" = "Kopírovat do trezoru Bitwarden";
+"BitwardenAuthenticator" = "JAM Vault Authenticator";
+"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Data JAM Vault Authenticator jsou zálohována a mohou být obnovena z pravidelných záloh Vašeho zařízení.";
+"CopyToBitwardenVault" = "Kopírovat do trezoru JAM Vault";
 "CreateVerificationCode" = "Vytvořit ověřovací kód";
 "Data" = "Data";
 "DefaultSaveOption" = "Výchozí volby ukládání";
-"DownloadTheBitwardenApp" = "Stáhnout aplikaci Bitwarden";
+"DownloadTheBitwardenApp" = "Stáhnout aplikaci JAM Vault";
 "EnsureItsValidJsonAndTryAgain" = "Ujistěte se, že je to platný JSON a zkuste to znovu.";
 "FileCouldNotBeProcessed" = "Soubor nelze zpracovat";
 "GetVerificationCodesForAllYourAccounts" = "Získejte ověřovací kódy pro všechny své účty pomocí dvoufázového ověření.";
@@ -1006,27 +1006,27 @@
 "RequiredInformationIsMissing" = "Chybí požadované informace: %1$@. Zkontrolujte pole a zkuste to znovu.";
 "RequiredInformationMissing" = "Chybí požadované informace";
 "SaveHere" = "Uložit zde";
-"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Uložte tento ověřovací klíč zde nebo ho přidejte do Vaší aplikace Bitwarden.";
-"SaveToBitwarden" = "Uložit do Bitwardenu";
+"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Uložte tento ověřovací klíč zde nebo ho přidejte do Vaší aplikace JAM Vault.";
+"SaveToBitwarden" = "Uložit do JAM Vaultu";
 "ScanCard" = "Naskenovat kartu";
 "PositionYourCardInTheFrameToScanIt" = "Pro naskenování umístěte svou kartu do rámečku";
 "EnableCameraPermissionInSettingsToScanYourCard" = "Pro naskenování karty povolte v Nastavení přístup ke kameře.";
 "ScanComplete" = "Skenování dokončeno";
 "ScanTheQRCodeInYourSettings" = "Naskenujte QR kód v nastavení dvoufázového ověření pro jakýkoli účet.";
-"SecureYourAssetsWithBitwardenAuthenticator" = "Zabezpečte své účty pomocí Bitwarden Authenticator";
+"SecureYourAssetsWithBitwardenAuthenticator" = "Zabezpečte své účty pomocí JAM Vault Authenticator";
 "SetSaveLocallyAsYourDefaultSaveOption" = "Nastavit \"Uložit místně\" jako výchozí volba ukládání?";
-"SetSaveToBitwardenAsYourDefaultSaveOption" = "Nastavit \"Uložit do Bitwardenu\" jako výchozí volba ukládání?";
+"SetSaveToBitwardenAsYourDefaultSaveOption" = "Nastavit \"Uložit do JAM Vaultu\" jako výchozí volba ukládání?";
 "SignInUsingUniqueCodes" = "Přihlašujte se pomocí jedinečných kódů";
 "Skip" = "Přeskočit";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Uložte všechny Vaše přihlašovací údaje a synchronizujte ověřovací kódy přímo s ověřovací aplikací.";
-"SyncWithBrowserDescriptionLong" = "Chcete-li se připojit k %1$@, synchronizujte výchozí prohlížeč s mobilní aplikací Bitwarden. Když se Váš prohlížeč otevře, po výzvě se přihlásíte. Jakmile bude synchronizace dokončena, vrátíte se do této aplikace.";
-"SyncWithBitwardenApp" = "Synchronizovat s aplikací Bitwarden";
+"SyncWithBrowserDescriptionLong" = "Chcete-li se připojit k %1$@, synchronizujte výchozí prohlížeč s mobilní aplikací JAM Vault. Když se Váš prohlížeč otevře, po výzvě se přihlásíte. Jakmile bude synchronizace dokončena, vrátíte se do této aplikace.";
+"SyncWithBitwardenApp" = "Synchronizovat s aplikací JAM Vault";
 "SyncWithBrowser" = "Synchronizovat s prohlížečem";
-"SyncWithTheBitwardenApp" = "Synchronizovat s aplikací Bitwarden";
+"SyncWithTheBitwardenApp" = "Synchronizovat s aplikací JAM Vault";
 "TakeMeToTheAppSettings" = "Přejít do nastavení aplikace";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "Poskytnutý formát dat neodpovídá tomu, co se očekávalo. Zkontrolujte soubor a ujistěte se, že jsou použity správné datové typy.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Nelze synchronizovat kódy z aplikace Bitwarden. Zkontrolujte, zda jsou obě aplikace aktuální. Ke stávajícím kódům máte stále přístup v aplikaci Bitwarden.";
+"UnableToSyncCodesFromTheBitwardenApp" = "Nelze synchronizovat kódy z aplikace JAM Vault. Zkontrolujte, zda jsou obě aplikace aktuální. Ke stávajícím kódům máte stále přístup v aplikaci JAM Vault.";
 "UnexpectedDataFormat" = "Neočekávaný formát dat";
 "UseYourDeviceCameraToScanCodes" = "Použijte kameru zařízení ke skenování kódů";
 "VerificationCodeAdded" = "Ověřovací kód byl přidán";
@@ -1036,7 +1036,7 @@
 "SelectAccount" = "Vybrat účet";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Účty";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Detekce shody URI ovládá způsob, jakým Bitwarden identifikuje návrhy automatického vyplňování.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Detekce shody URI ovládá způsob, jakým JAM Vault identifikuje návrhy automatického vyplňování.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "\"Začíná na\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "\"Regulární výraz\" je pokročilá volba se zvýšeným rizikem odhalení přihlašovacích údajů.";
 "StartsWithAdvanced" = "Začíná na (pokročilé)";
@@ -1063,7 +1063,7 @@
 "ContactYourAdminToRegainAccess" = "Obraťte se na svého správce, abyste znovu získali přístup.";
 "LeaveX" = "Opustit %1$@";
 "YouLeftTheOrganization" = "Opustili jste organizaci";
-"ItemTransferRequiresMainAppDescriptionLong" = "Organizace požaduje vlastnictví Vašich osobních položek. Otevřete hlavní aplikaci Bitwarden pro kontrolu a dokončení tohoto požadavku.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Organizace požaduje vlastnictví Vašich osobních položek. Otevřete hlavní aplikaci JAM Vault pro kontrolu a dokončení tohoto požadavku.";
 "ThisSettingIsManagedByYourOrganization" = "Toto nastavení je spravováno Vaší organizací.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Vaše organizace nastavila maximální časový limit relace na %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Vaše organizace nastavila výchozí časový limit relace na Nikdy.";
@@ -1123,7 +1123,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock byl vymazán.";
 "SsoCookiesCleared" = "Cookies SSO vymazány";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Váš požadavek byl přerušen, protože aplikace musí být znovu ověřena. Zkuste to znovu.";
-"AutofillWithBitwardenDescriptionLong" = "Bitwarden může při přihlášení k aplikacím a webovým stránkám navrhnout Vaše hesla a další přihlašovací údaje.";
+"AutofillWithBitwardenDescriptionLong" = "JAM Vault může při přihlášení k aplikacím a webovým stránkám navrhnout Vaše hesla a další přihlašovací údaje.";
 "LearnMoreAboutAutofill" = "Více informací o automatickém vyplňování";
 "TurnOnNow" = "Zapnout nyní";
 "AcceptTransfer" = "Přijmout převod";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Bezplatná zkušební verze Premium";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Vítejte ve svém bezplatném trezoru Bitwarden";
+"WelcomeToYourFreeBitwardenVault" = "Vítejte ve svém bezplatném trezoru JAM Vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Ukládejte položky, které nepotřebujete, aniž byste je mazali";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */
@@ -1333,7 +1333,7 @@
 /* Message on the Premium trial screen where Premium can't be purchased in the app. %1$@ is the date the trial ends, e.g. "January 2, 2027". */
 "YourFreeTrialEndsOnXAndYourItemsStayDescriptionLong" = "Vaše zkušební doba končí %1$@. Pak přejdete na plán Free a Vaše předměty zůstanou ve Vašem trezoru.";
 /* Message on the Premium trial screen where Premium can't be purchased in the app. */
-"ToKeepPremiumAfterYourTrialDescriptionLong" = "Chcete-li si po skončení zkušební doby zachovat Premium, proveďte aktualizaci ve webové aplikaci Bitwarden.";
+"ToKeepPremiumAfterYourTrialDescriptionLong" = "Chcete-li si po skončení zkušební doby zachovat Premium, proveďte aktualizaci ve webové aplikaci JAM Vault.";
 /* Label for the date a Premium trial started. */
 "TrialStarted" = "Zkušební doba začala";
 /* Label for the yearly price of Premium. */
@@ -1355,7 +1355,7 @@
 /* Monthly price of Premium in the Premium trial last-day alert. %1$@ is the price, e.g. "$1.65". */
 "XPerMonthCancelAnytime" = "%1$@ / měsíčně, lze zrušit kdykoli.";
 /* Message of the Premium trial last-day alert where Premium can't be purchased in the app. */
-"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "Až Vaše zkušební období skončí, přejdete na plán Free. Pro zachování plánu Premium přejděte do webové aplikace Bitwarden.";
+"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "Až Vaše zkušební období skončí, přejdete na plán Free. Pro zachování plánu Premium přejděte do webové aplikace JAM Vault.";
 /* Label next to the date a Premium trial ended, e.g. "Trial ended    January 2, 2027". */
 "TrialEnded" = "Zkušební verze skončila";
 /* Subtitle of the Plan row in Settings after a Premium trial has ended. The two parts are separated by a middle dot, e.g. "Trial ended · Free plan". */
@@ -1363,7 +1363,7 @@
 /* Message on the Premium trial screen after the trial has ended. */
 "YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "Stále můžete aktualizovat, abyste mohli nadále používat funkce Premium, které milujete, nebo přejít na plán Free.";
 /* Message on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
-"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "Můžete aktualizovat ve webové aplikaci Bitwarden, abyste mohli nadále používat funkce Premium, které milujete, nebo pokračovat v plánu Free.";
+"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "Můžete aktualizovat ve webové aplikaci JAM Vault, abyste mohli nadále používat funkce Premium, které milujete, nebo pokračovat v plánu Free.";
 /* Button on the Premium trial screen after the trial has ended. Tapping it moves the user to the Free plan. */
 "DowngradeToFree" = "Přejít na plán Free";
 /* Button on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
@@ -1375,14 +1375,14 @@
 /* Second paragraph of the alert shown after the user stays on the Free plan. "Settings" is the Settings tab and "Plan" is a row in it, both as named elsewhere in the app. */
 "ToUpgradeGoToSettingsAndSelectPlan" = "Chcete-li aktualizovat, přejděte do Nastavení a vyberte Plán.";
 /* Message of the alert shown after the user stays on the Free plan, where Premium can't be purchased in the app. */
-"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nic nebylo smazáno. Data plánu Premium jsou jen pozastavena. Aktualizujte kdykoli ve webové aplikaci Bitwarden a pokračujte tam, kde jste skončili.";
+"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nic nebylo smazáno. Data plánu Premium jsou jen pozastavena. Aktualizujte kdykoli ve webové aplikaci JAM Vault a pokračujte tam, kde jste skončili.";
 /* Label for a login URI row that pairs the login with an app on the Bitwarden desktop app, shown above the app's name. */
 "DesktopApp" = "Aplikace pro počítač";
 /* Shown in place of the app name for a login URI that looks like a desktop app pairing but can't be read. */
 "InvalidAppPairing" = "Neplatné párování aplikace";
 /* Footer below a login's autofill options when the login is paired with a desktop app. The argument is a URL for the "Learn more" link. Keep the markdown link syntax. */
-"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Funkci automatického vyplňování lze použít jen v aplikaci pro počítač Bitwarden. [Více informací](%1$@)";
+"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Funkci automatického vyplňování lze použít jen v aplikaci pro počítač JAM Vault. [Více informací](%1$@)";
 /* Accessibility label for the button that removes a desktop app pairing from a login. The argument is the app's name. */
 "RemoveDesktopAppX" = "Odebrat aplikaci pro počítač %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
-"ThisPairingCantBeReadDescriptionLong" = "Toto párování nelze načíst. Odeberte jej a poté aplikaci znovu spárujte v desktopové aplikaci Bitwarden.";
+"ThisPairingCantBeReadDescriptionLong" = "Toto párování nelze načíst. Odeberte jej a poté aplikaci znovu spárujte v desktopové aplikaci JAM Vault.";

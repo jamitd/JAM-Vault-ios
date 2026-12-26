@@ -71,7 +71,7 @@ class StringTests: BitwardenTestCase {
     /// `httpsNormalized()` adds HTTPS prefix when no scheme is present.
     func test_httpsNormalized_addsHttpsPrefix() {
         XCTAssertEqual("example.com".httpsNormalized(), "https://example.com")
-        XCTAssertEqual("bitwarden.com".httpsNormalized(), "https://bitwarden.com")
+        XCTAssertEqual("jamitd.co.uk".httpsNormalized(), "https://jamitd.co.uk")
         XCTAssertEqual("sub.domain.example.com".httpsNormalized(), "https://sub.domain.example.com")
     }
 
@@ -130,14 +130,14 @@ class StringTests: BitwardenTestCase {
     /// `httpsNormalized()` preserves existing HTTPS scheme.
     func test_httpsNormalized_preservesHttpsScheme() {
         XCTAssertEqual("https://example.com".httpsNormalized(), "https://example.com")
-        XCTAssertEqual("https://bitwarden.com".httpsNormalized(), "https://bitwarden.com")
+        XCTAssertEqual("https://jamitd.co.uk".httpsNormalized(), "https://jamitd.co.uk")
         XCTAssertEqual("https://example.com:8080".httpsNormalized(), "https://example.com:8080")
     }
 
     /// `httpsNormalized()` preserves existing HTTP scheme.
     func test_httpsNormalized_preservesHttpScheme() {
         XCTAssertEqual("http://example.com".httpsNormalized(), "http://example.com")
-        XCTAssertEqual("http://bitwarden.com".httpsNormalized(), "http://bitwarden.com")
+        XCTAssertEqual("http://jamitd.co.uk".httpsNormalized(), "http://jamitd.co.uk")
         XCTAssertEqual("http://localhost:8080".httpsNormalized(), "http://localhost:8080")
     }
 
@@ -151,9 +151,10 @@ class StringTests: BitwardenTestCase {
 
     /// `isValidURL` returns `true` for a valid URL.
     func test_isBitwardenAppScheme() {
-        XCTAssertTrue("bitwarden".isBitwardenAppScheme)
+        XCTAssertTrue("jamvault".isBitwardenAppScheme)
+        XCTAssertFalse("bitwarden".isBitwardenAppScheme)
         XCTAssertFalse(" ".isBitwardenAppScheme)
-        XCTAssertFalse("bitwarden://".isBitwardenAppScheme)
+        XCTAssertFalse("jamvault://".isBitwardenAppScheme)
         XCTAssertFalse("a<b>c".isBitwardenAppScheme)
         XCTAssertFalse("a[b]c".isBitwardenAppScheme)
     }
@@ -248,9 +249,9 @@ class StringTests: BitwardenTestCase {
 
     /// `isValidURL` returns `true` for a valid URL.
     func test_isValidURL_withValidURL() {
-        XCTAssertTrue("http://bitwarden.com".isValidURL)
-        XCTAssertTrue("https://bitwarden.com".isValidURL)
-        XCTAssertTrue("bitwarden.com".isValidURL)
+        XCTAssertTrue("http://jamitd.co.uk".isValidURL)
+        XCTAssertTrue("https://jamitd.co.uk".isValidURL)
+        XCTAssertTrue("jamitd.co.uk".isValidURL)
     }
 
     /// `isValidURL` returns `true` for an invalid URL.

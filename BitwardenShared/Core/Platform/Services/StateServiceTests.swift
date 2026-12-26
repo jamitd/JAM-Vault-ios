@@ -1242,7 +1242,7 @@ class StateServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body
     /// `getUsernameGenerationOptions()` gets the saved username generation options for the account.
     func test_getUsernameGenerationOptions() async throws {
         let options1 = UsernameGenerationOptions(plusAddressedEmail: "user@bitwarden.com")
-        let options2 = UsernameGenerationOptions(catchAllEmailDomain: "bitwarden.com")
+        let options2 = UsernameGenerationOptions(catchAllEmailDomain: "jamitd.co.uk")
 
         await subject.addAccount(.fixture(profile: .fixture(userId: "1")))
 
@@ -2854,7 +2854,7 @@ class StateServiceTests: BitwardenTestCase { // swiftlint:disable:this type_body
     /// `setUsernameGenerationOptions` sets the username generation options for an account.
     func test_setUsernameGenerationOptions() async throws {
         let options1 = UsernameGenerationOptions(plusAddressedEmail: "user@bitwarden.com")
-        let options2 = UsernameGenerationOptions(catchAllEmailDomain: "bitwarden.com")
+        let options2 = UsernameGenerationOptions(catchAllEmailDomain: "jamitd.co.uk")
 
         await subject.addAccount(.fixture(profile: .fixture(userId: "1")))
 

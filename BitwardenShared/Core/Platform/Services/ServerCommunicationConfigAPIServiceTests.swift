@@ -266,7 +266,7 @@ class ServerCommunicationConfigAPIServiceTests: BitwardenTestCase {
         try await waitForAsync { emittedVaultURLs.contains("https://example.com") }
 
         // A URL with a different path does not match the scheme; the continuation is resumed with nil.
-        await subject.cookiesAcquired(from: URL(string: "bitwarden://other-path?cookie=value")!)
+        await subject.cookiesAcquired(from: URL(string: "jamvault://other-path?cookie=value")!)
 
         let result = await acquireTask.value
         XCTAssertNil(result)

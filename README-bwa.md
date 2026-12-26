@@ -1,12 +1,6 @@
-[![Github Workflow build on main](https://github.com/bitwarden/ios/actions/workflows/ci-bwa.yml/badge.svg?branch=main)]([https://github.com/bitwarden/authenticator-ios/actions/workflows/build.yml](https://github.com/bitwarden/ios/actions/workflows/ci-bwa.yml)?query=branch:main)
+# JAM Vault Authenticator iOS App
 
-# Bitwarden Authenticator iOS App
-
-<a href="https://apps.apple.com/app/bitwarden-authenticator/id6497335175" target="_blank"><img src="https://imgur.com/GdGqPMY.png" width="135" height="40"></a>
-
-Bitwarden Authenticator allows you easily store and generate two-factor authentication codes on your device. The Bitwarden Authenticator iOS application is written in Swift.
-
-<img src="https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/authenticator-ios-codes.png" alt="" width="300" height="650" />
+JAM Vault Authenticator lets you store and generate two-factor authentication codes on your device. It is written in Swift, and is a modified version of Bitwarden Authenticator. See [`README.md`](README.md) for the licence and origin.
 
 ## Compatibility
 
@@ -21,7 +15,7 @@ Bitwarden Authenticator allows you easily store and generate two-factor authenti
 1. Clone the repository:
 
     ```sh
-    $ git clone https://github.com/bitwarden/authenticator-ios
+    $ git clone https://github.com/jamitd/JAM-Vault-ios
     ```
 
 2. Install [Mint](https://github.com/yonaskolb/mint):
@@ -61,7 +55,7 @@ Bitwarden Authenticator allows you easily store and generate two-factor authenti
 ### Run the App
 
 1. Open the project in Xcode (using
-   the version in our [xcode-version file](https://github.com/bitwarden/ios/blob/main/.xcode-version)).
+   the version in our [xcode-version file](.xcode-version)).
 2. Run the app in the Simulator with the `Authenticator` target.
 
 ### Running Tests
@@ -92,8 +86,6 @@ This project's structure is split into separate sections to support sharing as m
 
 `GlobalTestHelpers` is a directory that contains helper files used in all test targets. This directory is included in each target that is defined in the `project-bwa.yml` file.
 
-## Contribute
+## Security
 
-Code contributions are welcome! Please commit any pull requests against the `main` branch. Learn more about how to contribute by reading the [Contributing Guidelines](https://contributing.bitwarden.com/contributing/). Check out the [Contributing Documentation](https://contributing.bitwarden.com/) for how to get started with your first contribution.
-
-Security audits and feedback are welcome. Please open an issue or email us privately if the report is sensitive in nature. You can read our security policy in the [`SECURITY.md`](SECURITY.md) file.
+Please read [`SECURITY.md`](SECURITY.md) before reporting a security problem.

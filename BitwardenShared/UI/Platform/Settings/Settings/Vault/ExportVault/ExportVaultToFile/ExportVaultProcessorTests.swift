@@ -132,7 +132,7 @@ class ExportVaultProcessorTests: BitwardenTestCase { // swiftlint:disable:this t
     /// exports the vault.
     @MainActor
     func test_receive_exportVaultTapped_encrypted() async throws {
-        let testURL = URL(string: "www.bitwarden.com")!
+        let testURL = URL(string: "www.jamitd.co.uk")!
         exportService.exportVaultContentResult = .success("")
         exportService.writeToFileResult = .success(testURL)
         subject.state.fileFormat = .jsonEncrypted
@@ -266,7 +266,7 @@ class ExportVaultProcessorTests: BitwardenTestCase { // swiftlint:disable:this t
     /// `.receive()` with  `.exportVaultTapped` passes a file url to the coordinator on success.
     @MainActor
     func test_receive_exportVaultTapped_unencrypted_success() async throws {
-        let testURL = URL(string: "www.bitwarden.com")!
+        let testURL = URL(string: "www.jamitd.co.uk")!
         exportService.exportVaultContentResult = .success("")
         exportService.writeToFileResult = .success(testURL)
         subject.state.fileFormat = .json
@@ -287,7 +287,7 @@ class ExportVaultProcessorTests: BitwardenTestCase { // swiftlint:disable:this t
     /// the vault successfully.
     @MainActor
     func test_receive_exportVaultTapped_success_clearsPasswords() async throws {
-        let testURL = URL(string: "www.bitwarden.com")!
+        let testURL = URL(string: "www.jamitd.co.uk")!
         exportService.exportVaultContentResult = .success("")
         exportService.writeToFileResult = .success(testURL)
         subject.state.fileFormat = .jsonEncrypted
@@ -312,7 +312,7 @@ class ExportVaultProcessorTests: BitwardenTestCase { // swiftlint:disable:this t
     /// the user doesn't have a master password.
     @MainActor
     func test_receive_exportVaultTapped_noMasterPassword_success() async throws {
-        let testURL = URL(string: "www.bitwarden.com")!
+        let testURL = URL(string: "www.jamitd.co.uk")!
         exportService.exportVaultContentResult = .success("")
         exportService.writeToFileResult = .success(testURL)
         subject.state.hasMasterPassword = false

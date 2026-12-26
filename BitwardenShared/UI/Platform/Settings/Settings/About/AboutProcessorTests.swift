@@ -79,7 +79,10 @@ class AboutProcessorTests: BitwardenTestCase {
 
         XCTAssertEqual(
             subject.state.copyrightText,
-            "© Bitwarden Inc. 2015\(String.enDash)\(Calendar.current.component(.year, from: Date.now))",
+            """
+            © JAM IT & Design. Based on Bitwarden, \
+            © Bitwarden Inc. 2015\(String.enDash)\(Calendar.current.component(.year, from: Date.now))
+            """,
         )
         XCTAssertTrue(subject.state.isSubmitCrashLogsToggleOn)
         XCTAssertEqual(subject.state.version, "1.0 (1)")
@@ -93,10 +96,11 @@ class AboutProcessorTests: BitwardenTestCase {
         XCTAssertEqual(
             pasteboardService.copyReceivedString,
             """
+            © JAM IT & Design. Based on Bitwarden, \
             © Bitwarden Inc. 2015\(String.enDash)\(Calendar.current.component(.year, from: Date.now))
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             """,
@@ -213,7 +217,7 @@ class AboutProcessorTests: BitwardenTestCase {
         try await alert.tapAction(title: Localizations.continue)
         XCTAssertEqual(
             subject.state.appReviewUrl?.absoluteString,
-            "https://itunes.apple.com/us/app/id1137397744?action=write-review",
+            "https://jamitd.co.uk/download",
         )
     }
 

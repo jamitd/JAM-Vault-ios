@@ -8,7 +8,7 @@
       "key": "reallyLongKey",
       "masterPasswordHash": "reallyLongMasterPasswordHash",
       "creationDate": "3000-01-01T00:00:00.00Z",
-      "origin": "vault.bitwarden.com",
+      "origin": "vault.jamitd.co.uk",
       "object": "auth-request"
     }
   ],

@@ -10,10 +10,10 @@ class UsernameGenerationOptionsTests: BitwardenTestCase {
         let json = """
         {
           "anonAddyApiAccessToken": "ADDYIO_API_TOKEN",
-          "anonAddyDomainName": "bitwarden.com",
-          "anonAddyBaseUrl": "bitwarden.com",
+          "anonAddyDomainName": "jamitd.co.uk",
+          "anonAddyBaseUrl": "jamitd.co.uk",
           "capitalizeRandomWordUsername": true,
-          "catchAllEmailDomain": "bitwarden.com",
+          "catchAllEmailDomain": "jamitd.co.uk",
           "catchAllEmailType": 0,
           "duckDuckGoApiKey": "DUCKDUCKGO_API_KEY",
           "fastMailApiKey": "FASTMAIL_API_KEY",
@@ -35,10 +35,10 @@ class UsernameGenerationOptionsTests: BitwardenTestCase {
             subject,
             UsernameGenerationOptions(
                 anonAddyApiAccessToken: "ADDYIO_API_TOKEN",
-                anonAddyDomainName: "bitwarden.com",
-                anonAddyBaseUrl: "bitwarden.com",
+                anonAddyDomainName: "jamitd.co.uk",
+                anonAddyBaseUrl: "jamitd.co.uk",
                 capitalizeRandomWordUsername: true,
-                catchAllEmailDomain: "bitwarden.com",
+                catchAllEmailDomain: "jamitd.co.uk",
                 catchAllEmailType: .random,
                 duckDuckGoApiKey: "DUCKDUCKGO_API_KEY",
                 fastMailApiKey: "FASTMAIL_API_KEY",

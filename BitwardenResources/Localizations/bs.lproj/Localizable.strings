@@ -3,7 +3,7 @@
 "AddFolder" = "Dodaj folder";
 "AnErrorHasOccurred" = "Došlo je do greške.";
 "Back" = "Nazad";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "Otkaži";
 "Copy" = "Kopiraj";
 "CopyLicenseNumber" = "Kopiraj broj dozvole";
@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "Fraze su često lakše za pamćenje i unos od nasumičnih lozinki. Mogu biti korisne kada se trebate prijaviti na račune gdje automatsko popunjavanje nije dostupno, poput usluge streaminga na TV-u.";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "Jedinstvena korisnička imena dodaju dodatni sloj sigurnosti i mogu pomoći u sprječavanju hakera da pronađu vaše račune.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "Koristite ove opcije za prilagođavanje lozinke zahtjevima web stranice vašeg računa.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Nakon što sačuvate novu lozinku u Bitwarden, ne zaboravite je ažurirati na web stranici vašeg računa.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Nakon što sačuvate novu lozinku u JAM Vault, ne zaboravite je ažurirati na web stranici vašeg računa.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "Morate dodati web adresu za korištenje automatskog popunjavanja za pristup ovom računu.";
 "Username" = "Korisničko ime";
 "ValidationFieldRequired" = "Polje %1$@ je obavezno.";
@@ -97,13 +97,13 @@
 "ReactivateAppExtension" = "Ponovo omogućite dodatak aplikacije";
 "ExtensionAlmostDone" = "Skoro gotovo!";
 "ExtensionEnable" = "Omogućite dodatak aplikacije";
-"ExtensionInSafari" = "U Safariju pronađite Bitwarden pomoću ikone za dijeljenje (savjet: skrolujte udesno u donjem redu menija).";
+"ExtensionInSafari" = "U Safariju pronađite JAM Vault pomoću ikone za dijeljenje (savjet: skrolujte udesno u donjem redu menija).";
 "ExtensionInstantAccess" = "Dobijte trenutni pristup Vašim lozinkama!";
 "ExtensionReady" = "Spremni ste za prijavu!";
 "ExtensionSetup" = "Vašim prijavama sada lako možete pristupiti sa Safari-jem, Chrome-om i drugim podržanim aplikacijama.";
-"ExtensionSetup2" = "U Safari-ju i Chrome-u pronađite Bitwarden pomoću ikone za deljenje (savet: u desnom donjem redu menija za deljenje).";
-"ExtensionTapIcon" = "Dodirnite Bitwarden ikonu u meniju da biste pokrenuli dodatak.";
-"ExtensionTurnOn" = "Da biste uključili Bitwarden u Safariju i drugim aplikacijama, dodirnite ikonu „više” u donjem redu izbornika.";
+"ExtensionSetup2" = "U Safari-ju i Chrome-u pronađite JAM Vault pomoću ikone za deljenje (savet: u desnom donjem redu menija za deljenje).";
+"ExtensionTapIcon" = "Dodirnite JAM Vault ikonu u meniju da biste pokrenuli dodatak.";
+"ExtensionTurnOn" = "Da biste uključili JAM Vault u Safariju i drugim aplikacijama, dodirnite ikonu „više” u donjem redu izbornika.";
 "Favorite" = "Omiljene";
 "Fingerprint" = "Otisak prsta";
 "GeneratePassword" = "Generišite lozinku";
@@ -114,7 +114,7 @@
 "Immediately" = "Odmah";
 "VaultTimeoutLogOutConfirmation" = "Odjava će ukloniti svaki pristup vašem trezoru i zahteva mrežnu potvrdu identiteta nakon isteka vremenskog ograničenja. Da li ste sigurni da želite da koristite ovu postavku?";
 "LoggingIn" = "Prijavljivanje…";
-"LogInToBitwarden" = "Prijavi se na Bitwarden";
+"LogInToBitwarden" = "Prijavi se na JAM Vault";
 "MasterPasswordConfirmationValMessage" = "Potvrda lozinke nije tačna.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "Glavna lozinka je lozinka koju koristite za pristup vašem trezoru.";
 "MasterPasswordHint" = "Savjet za glavnu lozinku";
@@ -131,7 +131,7 @@
 "PasswordHint" = "Nagoveštaj lozinke";
 "PasswordHintAlert" = "Poslali smo vam e-poštu sa savjetom za glavnu lozinku.";
 "PasswordOverrideAlert" = "Da li ste sigurni da želite da zamijenite trenutnu lozinku?";
-"PushNotificationAlert" = "Bitwarden održava vaš trezor automatski sinhroniziranim putem push obavijesti. Za najbolje moguće iskustvo, odaberite „Dozvoli” na sljedećem upitu kada se zatraži dozvola za push obavijesti.";
+"PushNotificationAlert" = "JAM Vault održava vaš trezor automatski sinhroniziranim putem push obavijesti. Za najbolje moguće iskustvo, odaberite „Dozvoli” na sljedećem upitu kada se zatraži dozvola za push obavijesti.";
 "Security" = "Bezbjednost";
 "ItemUpdated" = "Stavka je ažurirana.";
 "Submitting" = "Slanje…";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Otključaj sa Optic ID";
 "UnlockWithPIN" = "Otključajte pomoću PIN koda";
 "VerificationCode" = "Verifikacioni kod";
-"WebVault" = "Bitwarden veb trezor";
+"WebVault" = "JAM Vault veb trezor";
 "Items" = "Stavke";
 "ExtensionActivated" = "Dodatak aktiviran!";
 "ItemsForUri" = "Stavke za %1$@";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "URL adrese okruženja su sačuvane.";
 "IdentityUrl" = "URL identitet servera";
 "SelfHostedEnvironment" = "Samostalno okruženje";
-"SelfHostedEnvironmentFooter" = "Navedite osnovni URL vaše lokalno instalirane Bitwarden instalacije.";
+"SelfHostedEnvironmentFooter" = "Navedite osnovni URL vaše lokalno instalirane JAM Vault instalacije.";
 "ServerUrl" = "URL servera";
 "WebVaultUrl" = "URL servera veb trezora";
 "CustomFields" = "Prilagođena polja";
@@ -261,7 +261,7 @@
 "ShowWebsiteIcons" = "Pokaži ikone web stranica";
 "ShowWebsiteIconsDescription" = "Prikaži prepoznatljivu sliku pored svake prijave.";
 "IconsUrl" = "URL adresa servera ikona";
-"AutofillWithBitwarden" = "Automatsko popunjavanje sa Bitwarden";
+"AutofillWithBitwarden" = "Automatsko popunjavanje sa JAM Vault";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "Zbirke";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -302,9 +302,9 @@
 "AutofillTurnOn2" = "2. Dodirnite „Lozinke”";
 "AutofillTurnOn3" = "3. Dodirnite „Automatsko popunjavanje lozinki”";
 "AutofillTurnOn4" = "4. Uključite automatsko ispunjavanje";
-"AutofillTurnOn5" = "5. Odaberite „Bitwarden”";
+"AutofillTurnOn5" = "5. Odaberite „JAM Vault”";
 "PasswordAutofill" = "Automatsko popunjavanje lozinki";
-"BitwardenAutofillAlert2" = "Najlakši način za dodavanje novih prijava u vaš trezor je korištenje Bitwarden proširenja za automatsko popunjavanje lozinki. Saznajte više o korištenju Bitwarden proširenja za automatsko popunjavanje lozinki odlaskom na ekran „Postavke”.";
+"BitwardenAutofillAlert2" = "Najlakši način za dodavanje novih prijava u vaš trezor je korištenje JAM Vault proširenja za automatsko popunjavanje lozinki. Saznajte više o korištenju JAM Vault proširenja za automatsko popunjavanje lozinki odlaskom na ekran „Postavke”.";
 "InvalidEmail" = "Neispravna email adresa";
 "InvalidEmailAddresses" = "Nevažeće adrese e-pošte";
 "NoEmailAddressesEntered" = "Nema unesenih adresa e-pošte";
@@ -631,7 +631,7 @@
 "Vault" = "Trezor";
 "Appearance" = "Izgled";
 "AccountSecurity" = "Sigurnost računa";
-"BitwardenHelpCenter" = "Bitwarden centar za pomoć";
+"BitwardenHelpCenter" = "JAM Vault centar za pomoć";
 "SyncNow" = "Sinhroniziraj sada";
 "UnlockOptions" = "Opcije otključavanja";
 "SessionTimeout" = "Vremensko ograničenje sesije";
@@ -642,12 +642,12 @@
 "ContinueToPrivacyPolicy" = "Nastavi na politiku privatnosti?";
 "ContinueToAppStore" = "Nastavi na App Store?";
 "ContinueWithoutSyncing" = "Nastavi bez sinhronizacije";
-"TwoStepLoginDescriptionLong" = "Učinite svoj račun sigurnijim postavljanjem dvostruke prijave u Bitwarden web aplikaciji.";
+"TwoStepLoginDescriptionLong" = "Učinite svoj račun sigurnijim postavljanjem dvostruke prijave u JAM Vault web aplikaciji.";
 "YouCanImportDataToYourVaultOnX" = "Možete uvesti podatke u svoj trezor na %1$@.";
-"PrivacyPolicyDescriptionLong" = "Pogledajte našu politiku privatnosti na bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Istražite više značajki vašeg Bitwarden računa na web aplikaciji.";
-"LearnAboutOrganizationsDescriptionLong" = "Bitwarden vam omogućuje dijeljenje stavki trezora s drugima korištenjem organizacije. Saznajte više na web stranici bitwarden.com.";
-"RateAppDescriptionLong" = "Pomozite drugima da saznaju je li Bitwarden pravi za njih. Posjetite App Store i ostavite ocjenu sada.";
+"PrivacyPolicyDescriptionLong" = "Pogledajte našu politiku privatnosti na jamitd.co.uk.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Istražite više značajki vašeg JAM Vault računa na web aplikaciji.";
+"LearnAboutOrganizationsDescriptionLong" = "JAM Vault vam omogućuje dijeljenje stavki trezora s drugima korištenjem organizacije. Saznajte više na web stranici jamitd.co.uk.";
+"RateAppDescriptionLong" = "Pomozite drugima da saznaju je li JAM Vault pravi za njih. Posjetite App Store i ostavite ocjenu sada.";
 "CreatedX" = "Kreirano %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Dozvole vaše organizacije su ažurirane, što zahtijeva postavljanje glavne lozinke.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Vaša organizacija zahtijeva da postavite glavnu lozinku.";
@@ -679,19 +679,19 @@
 "EmailVerified" = "E-pošta potvrđena";
 "AccountSuccessfullyCreated" = "Račun uspješno kreiran!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Nastavkom se slažete s **[Uvjetima korištenja](%1$@)** i **[Politikom privatnosti](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Primajte savjete, najave i mogućnosti istraživanja od Bitwarden u svoj sandučić. **[Odjavite se](%1$@)** u bilo kojem trenutku.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Primajte savjete, najave i mogućnosti istraživanja od JAM IT & Design u svoj sandučić. **[Odjavite se](%1$@)** u bilo kojem trenutku.";
 "UserVerificationForPasskey" = "Verifikacija korisnika za pristupni ključ";
 "ExploreTheGenerator" = "Istražite generator";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Saznajte više o generiranju sigurnih podataka za prijavu uz vođenu turu.";
 "ExportVaultFilePwProtectInfo" = "Ovaj izvoz datoteke bit će zaštićen lozinkom i zahtijevat će lozinku datoteke za dešifriranje.";
 "IntroCarouselPage1Title" = "Sigurnost na prvom mjestu";
-"IntroCarouselPage1Message" = "Spremite prijave, kartice i identitete u svoj sigurni trezor. Bitwarden koristi enkripciju bez znanja i kraja do kraja kako bi zaštitio ono što vam je važno.";
+"IntroCarouselPage1Message" = "Spremite prijave, kartice i identitete u svoj sigurni trezor. JAM Vault koristi enkripciju bez znanja i kraja do kraja kako bi zaštitio ono što vam je važno.";
 "IntroCarouselPage2Title" = "Brza i jednostavna prijava";
 "IntroCarouselPage2Message" = "Postavite biometrijsko otključavanje i automatsko popunjavanje za prijavu na svoje račune bez kucanja ijednog slova.";
 "IntroCarouselPage3Title" = "Unaprijedite svoje prijave";
 "IntroCarouselPage3Message" = "Koristite generator za kreiranje i čuvanje jakih, jedinstvenih lozinki za sve svoje račune.";
 "IntroCarouselPage4Title" = "Vaši podaci, kada i gdje su vam potrebni";
-"IntroCarouselPage4Message" = "Spremite neograničen broj lozinki na neograničenom broju uređaja s Bitwarden mobilnim, pregledničkim i desktop aplikacijama.";
+"IntroCarouselPage4Message" = "Spremite neograničen broj lozinki na neograničenom broju uređaja s JAM Vault mobilnim, pregledničkim i desktop aplikacijama.";
 "AccountSetup" = "Postavljanje računa";
 "SetUpUnlock" = "Postavite otključavanje";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "Postavite biometriju ili odaberite PIN kod za brzi pristup trezoru i automatsko popunjavanje prijava.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "Glavna lozinka (obavezno)";
 "RetypeMasterPasswordRequired" = "Ponovo unesite glavnu lozinku (obavezno)";
 "RetypeNewMasterPasswordRequired" = "Ponovo unesite novu glavnu lozinku (obavezno)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Bitwarden ne može resetirati izgubljenu ili zaboravljenu glavnu lozinku.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "JAM Vault ne može resetirati izgubljenu ili zaboravljenu glavnu lozinku.";
 "LearnAboutWaysToPreventAccountLockout" = "Saznajte kako spriječiti zaključavanje računa";
 "RestartRegistration" = "Ponovo pokreni registraciju";
 "Expired" = "Isteklo";
@@ -742,18 +742,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Greška pri povezivanju s Duo uslugom. Koristite drugu metodu prijave u dva koraka ili kontaktirajte Duo za pomoć.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Pre Auth URL-ovi nisu mogli biti učitani za pokretanje kreiranja računa.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "Iz postavki uređaja **uključite automatsko popunjavanje lozinki i pristupnih ključeva.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Isključite iCloud Keychain** kako bi Bitwarden postao vaš zadani izvor za automatsko popunjavanje.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Uključite Bitwarden** kako biste koristili svoje spremljene lozinke za prijavu na svoje račune.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Isključite iCloud Keychain** kako bi JAM Vault postao vaš zadani izvor za automatsko popunjavanje.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Uključite JAM Vault** kako biste koristili svoje spremljene lozinke za prijavu na svoje račune.";
 "TurnOnAutoFill" = "Uključi automatsko popunjavanje";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Koristite automatsko popunjavanje za prijavu na svoje račune jednim dodirom.";
 "NeedHelpCheckOutAutofillHelp" = "Trebate pomoć? Pogledajte **[pomoć za automatsko popunjavanje](%1$@)**";
 "TurnOnLater" = "Uključi kasnije";
 "TurnOnAutoFillLaterQuestion" = "Uključiti automatsko popunjavanje kasnije?";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "Možete se vratiti da dovršite ovaj korak bilo kada u Postavkama.";
-"ContinueToBitwarden" = "Nastavi na Bitwarden";
+"ContinueToBitwarden" = "Nastavi na JAM Vault";
 "BackToSettings" = "Natrag na postavke";
 "YoureAllSet" = "Sve je spremno!";
-"AutoFillActivatedDescriptionLong" = "Sada možete koristiti automatsko popunjavanje za prijavu u aplikacije i na web stranice koristeći svoje spremljene lozinke. Sada možete istražiti sve ostalo što Bitwarden nudi.";
+"AutoFillActivatedDescriptionLong" = "Sada možete koristiti automatsko popunjavanje za prijavu u aplikacije i na web stranice koristeći svoje spremljene lozinke. Sada možete istražiti sve ostalo što JAM Vault nudi.";
 "GetStarted" = "Započni";
 "Dismiss" = "Odbaci";
 "SaveAndProtectYourData" = "Spremite i zaštitite svoje podatke";
@@ -788,7 +788,7 @@
 "ImportSavedLoginsDescriptionLong" = "Koristite računar za uvoz prijava iz postojećeg upravitelja lozinki.";
 "ImportLogins" = "Uvezi prijave";
 "GiveYourVaultAHeadStart" = "Dajte svom trezoru prednost";
-"ImportLoginsDescriptionLong" = "Sa svog računara slijedite ove upute za izvoz spremljenih lozinki iz vašeg preglednika ili drugog upravitelja lozinki. Zatim ih sigurno uvezite u Bitwarden.";
+"ImportLoginsDescriptionLong" = "Sa svog računara slijedite ove upute za izvoz spremljenih lozinki iz vašeg preglednika ili drugog upravitelja lozinki. Zatim ih sigurno uvezite u JAM Vault.";
 "ImportLoginsLater" = "Uvezi prijave kasnije";
 "ImportLoginsLaterQuestion" = "Uvesti prijave kasnije?";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "Možete se vratiti da dovršite ovaj korak bilo kada u Trezoru unutar Postavki.";
@@ -802,20 +802,20 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Obrisat ćete ovu datoteku nakon što uvoz bude završen.";
 "NeedHelpCheckOutImportHelp" = "Trebate pomoć? Pogledajte **[pomoć za uvoz](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Na svom računaru otvorite novu karticu preglednika i **idite na %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Prijavite se u Bitwarden web aplikaciju.**";
-"ImportLoginsToBitwarden" = "Uvezi prijave u Bitwarden";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "U Bitwarden navigaciji **pronađite opciju Alati** i **odaberite Uvezi podatke.**";
+"LogInToTheBitwardenWebApp" = "**Prijavite se u JAM Vault web aplikaciju.**";
+"ImportLoginsToBitwarden" = "Uvezi prijave u JAM Vault";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "U JAM Vault navigaciji **pronađite opciju Alati** i **odaberite Uvezi podatke.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Ispunite obrazac i **uvezite svoju spremljenu datoteku lozinki.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "**Odaberite Uvezi podatke** u web aplikaciji, zatim **Gotovo** za završetak sinhronizacije.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "Radi vaše sigurnosti, obavezno **obrišite svoju spremljenu datoteku lozinki.**";
-"BitwardenTools" = "Bitwarden alati";
+"BitwardenTools" = "JAM Vault alati";
 "ImportSuccessful" = "Uvoz uspješan!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Upravljajte svojim prijavama od bilo kuda s Bitwarden alatima za web i desktop.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Upravljajte svojim planom pretplate u Bitwarden web aplikaciji.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Upravljajte svojim prijavama od bilo kuda s JAM Vault alatima za web i desktop.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Upravljajte svojim planom pretplate u JAM Vault web aplikaciji.";
 "DownloadTheBrowserExtension" = "Preuzmite proširenje za preglednik";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Idite na bitwarden.com/download da biste integrisali Bitwarden u svoj omiljeni preglednik za besprijekorno iskustvo.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Idite na jamitd.co.uk/download da biste integrisali JAM Vault u svoj omiljeni preglednik za besprijekorno iskustvo.";
 "UseTheWebApp" = "Koristite web aplikaciju";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Prijavite se na bitwarden.com za jednostavno upravljanje računom i ažuriranje postavki.";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Prijavite se na vault.jamitd.co.uk za jednostavno upravljanje računom i ažuriranje postavki.";
 "AutofillPasswords" = "Automatsko popunjavanje lozinki";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "Postavite automatsko popunjavanje na svim svojim uređajima za prijavu jednim dodirom bilo gdje.";
 "GotIt" = "Shvaćam";
@@ -830,7 +830,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Račun nije pronađen. Prijavite se ponovo ako i dalje vidite ovu grešku.";
 "ImportError" = "Greška pri uvozu";
 "NoLoginsWereImported" = "Nijedna prijava nije uvezena";
-"ThisIsNotARecognizedServerDescriptionLong" = "Ovo nije prepoznat Bitwarden server. Možda ćete morati provjeriti sa svojim pružateljem usluga ili ažurirati svoj server.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Ovo nije prepoznat JAM Vault server. Možda ćete morati provjeriti sa svojim pružateljem usluga ili ažurirati svoj server.";
 "LoginsImported" = "Prijave uvezene";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Ne zaboravite obrisati svoju uvezenu datoteku lozinki sa računara.";
 "SomethingWentWrong" = "Nešto je pošlo po zlu";
@@ -904,8 +904,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "Omogućite privremeno evidentiranje za prikupljanje i pregled dnevnika lokalno. Kada je omogućeno, stanja aplikacije i mrežni pozivi mogu biti evidentirani—nikada osjetljive informacije iz trezora.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Za početak, postavite trajanje evidentiranja. Evidentiranje će se automatski isključiti nakon ovog perioda, dajući vam vremena da zabilježite aktivnost dok reproducirate bilo kakve probleme.";
 "LoggingDuration" = "Trajanje evidentiranja";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Dnevnici će biti automatski obrisani nakon 30 dana. Bitwarden može pristupiti vašim podacima dnevnika samo kada ih podijelite.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Za detalje o tome šta se evidentira, a šta ne, posjetite **[Bitwarden centar za pomoć](%1$@)**.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Dnevnici će biti automatski obrisani nakon 30 dana. JAM IT & Design može pristupiti vašim podacima dnevnika samo kada ih podijelite.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Za detalje o tome šta se evidentira, a šta ne, posjetite **[JAM Vault centar za pomoć](%1$@)**.";
 "ShowMore" = "Prikaži više";
 "ShowLess" = "Prikaži manje";
 "ItemNameX" = "Naziv stavke, %1$@";
@@ -941,7 +941,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "Potvrdite domenu ispod sa administratorom svoje organizacije.\n\nKey Connector domena:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "Zaista želite obrisati ovaj dnevnik?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "Zaista želite obrisati sve snimljene dnevnike?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Ovaj račun će uskoro biti obrisan. Prijavite se na %1$@ da biste nastavili koristiti Bitwarden.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Ovaj račun će uskoro biti obrisan. Prijavite se na %1$@ da biste nastavili koristiti JAM Vault.";
 "AppSettings" = "Postavke aplikacije";
 "ViewFileSend" = "Pogledaj Send datoteke";
 "ViewTextSend" = "Pogledaj Send teksta";
@@ -965,23 +965,23 @@
 "LastEdited" = "Zadnje uređeno: %1$@";
 "PasswordLastUpdated" = "Lozinka zadnje ažurirana: %1$@";
 "DecryptionError" = "Greška pri dešifriranju";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Bitwarden nije mogao dešifrirati ovu stavku trezora. Kopirajte i podijelite ovaj izvještaj o grešci s korisničkom podrškom kako biste izbjegli dodatni gubitak podataka.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "JAM Vault nije mogao dešifrirati ovu stavku trezora. Kopirajte i podijelite ovaj izvještaj o grešci s korisničkom podrškom kako biste izbjegli dodatni gubitak podataka.";
 "CopyErrorReport" = "Kopiraj izvještaj o grešci";
 "ErrorCannotDecrypt" = "[greška: nije moguće dešifrirati]";
-"AccountsSyncedFromBitwardenApp" = "Računi sinhronizirani iz Bitwarden aplikacije";
+"AccountsSyncedFromBitwardenApp" = "Računi sinhronizirani iz JAM Vault aplikacije";
 "AddANewCodeToSecure" = "Dodajte novi kod za zaštitu svojih računa.";
 "AddCode" = "Dodaj kod";
 "Advanced" = "Napredno";
 "Algorithm" = "Algoritam";
 "AllowAuthenticatorAppSyncingInSettingsToViewAllYourVerificationCodesHere" = "Dozvolite sinhronizaciju Authenticator aplikacije u postavkama da biste ovdje vidjeli sve svoje verifikacijske kodove.";
 "Backup" = "Sigurnosna kopija";
-"BitwardenAuthenticator" = "Bitwarden Authenticator";
-"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Bitwarden Authenticator podaci su sigurnosno kopirani i mogu se vratiti s vašim redovnim sigurnosnim kopijama uređaja.";
-"CopyToBitwardenVault" = "Kopiraj u Bitwarden trezor";
+"BitwardenAuthenticator" = "JAM Vault Authenticator";
+"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "JAM Vault Authenticator podaci su sigurnosno kopirani i mogu se vratiti s vašim redovnim sigurnosnim kopijama uređaja.";
+"CopyToBitwardenVault" = "Kopiraj u JAM Vault trezor";
 "CreateVerificationCode" = "Kreiraj verifikacijski kod";
 "Data" = "Podaci";
 "DefaultSaveOption" = "Zadana opcija čuvanja";
-"DownloadTheBitwardenApp" = "Preuzmite Bitwarden aplikaciju";
+"DownloadTheBitwardenApp" = "Preuzmite JAM Vault aplikaciju";
 "EnsureItsValidJsonAndTryAgain" = "Provjerite je li valjani JSON i pokušajte ponovo.";
 "FileCouldNotBeProcessed" = "Datoteka se ne može obraditi";
 "GetVerificationCodesForAllYourAccounts" = "Dobijte verifikacijske kodove za sve svoje račune koji koriste dvostruku verifikaciju.";
@@ -1006,27 +1006,27 @@
 "RequiredInformationIsMissing" = "Nedostaju potrebne informacije na %1$@. Pregledajte polje i pokušajte ponovo.";
 "RequiredInformationMissing" = "Nedostaju potrebne informacije";
 "SaveHere" = "Sačuvaj ovdje";
-"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Sačuvajte ovaj autentifikacijski ključ ovdje ili ga dodajte prijavi u svojoj Bitwarden aplikaciji.";
-"SaveToBitwarden" = "Sačuvaj u Bitwarden";
+"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Sačuvajte ovaj autentifikacijski ključ ovdje ili ga dodajte prijavi u svojoj JAM Vault aplikaciji.";
+"SaveToBitwarden" = "Sačuvaj u JAM Vault";
 "ScanCard" = "Skeniraj karticu";
 "PositionYourCardInTheFrameToScanIt" = "Postavite svoju karticu u okvir za skeniranje";
 "EnableCameraPermissionInSettingsToScanYourCard" = "Omogućite pristup kameri u Postavkama za skeniranje vaše kartice.";
 "ScanComplete" = "Skeniranje završeno";
 "ScanTheQRCodeInYourSettings" = "Skenirajte QR kod u postavkama dvostruke verifikacije za bilo koji račun.";
-"SecureYourAssetsWithBitwardenAuthenticator" = "Zaštitite svoje račune s Bitwarden Authenticator";
+"SecureYourAssetsWithBitwardenAuthenticator" = "Zaštitite svoje račune s JAM Vault Authenticator";
 "SetSaveLocallyAsYourDefaultSaveOption" = "Postaviti „Sačuvaj lokalno” kao zadanu opciju čuvanja?";
-"SetSaveToBitwardenAsYourDefaultSaveOption" = "Postaviti „Sačuvaj u Bitwarden” kao zadanu opciju čuvanja?";
+"SetSaveToBitwardenAsYourDefaultSaveOption" = "Postaviti „Sačuvaj u JAM Vault” kao zadanu opciju čuvanja?";
 "SignInUsingUniqueCodes" = "Prijavite se korištenjem jedinstvenih kodova";
 "Skip" = "Preskoči";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Pohranite sve svoje prijave i sinhronizirajte verifikacijske kodove izravno s Authenticator aplikacijom.";
-"SyncWithBrowserDescriptionLong" = "Da biste se povezali na %1$@, sinhronizirajte svoj zadani preglednik s Bitwarden mobilnom aplikacijom. Kada se vaš preglednik otvori, dovršite prijavu ako se zatraži. Nakon što sinhronizacija završi, bit ćete vraćeni u ovu aplikaciju.";
-"SyncWithBitwardenApp" = "Sinhroniziraj s Bitwarden aplikacijom";
+"SyncWithBrowserDescriptionLong" = "Da biste se povezali na %1$@, sinhronizirajte svoj zadani preglednik s JAM Vault mobilnom aplikacijom. Kada se vaš preglednik otvori, dovršite prijavu ako se zatraži. Nakon što sinhronizacija završi, bit ćete vraćeni u ovu aplikaciju.";
+"SyncWithBitwardenApp" = "Sinhroniziraj s JAM Vault aplikacijom";
 "SyncWithBrowser" = "Sinhroniziraj s preglednikom";
-"SyncWithTheBitwardenApp" = "Sinhroniziraj s Bitwarden aplikacijom";
+"SyncWithTheBitwardenApp" = "Sinhroniziraj s JAM Vault aplikacijom";
 "TakeMeToTheAppSettings" = "Vodi me do postavki aplikacije";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "Dostavljeni format podataka ne odgovara očekivanom. Provjerite svoju datoteku i osigurajte da se koriste ispravni tipovi podataka.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Nije moguće sinhronizirati kodove iz Bitwarden aplikacije. Provjerite jesu li obje aplikacije ažurirane. Još uvijek možete pristupiti svojim postojećim kodovima u Bitwarden aplikaciji.";
+"UnableToSyncCodesFromTheBitwardenApp" = "Nije moguće sinhronizirati kodove iz JAM Vault aplikacije. Provjerite jesu li obje aplikacije ažurirane. Još uvijek možete pristupiti svojim postojećim kodovima u JAM Vault aplikaciji.";
 "UnexpectedDataFormat" = "Neočekivani format podataka";
 "UseYourDeviceCameraToScanCodes" = "Koristite kameru svog uređaja za skeniranje kodova";
 "VerificationCodeAdded" = "Verifikacijski kod dodan";
@@ -1036,7 +1036,7 @@
 "SelectAccount" = "Odaberite račun";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Računi";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Detekcija podudaranja URI-ja kontrolira kako Bitwarden identificira prijedloge za automatsko popunjavanje.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Detekcija podudaranja URI-ja kontrolira kako JAM Vault identificira prijedloge za automatsko popunjavanje.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Počinje s” je napredna opcija s povećanim rizikom izlaganja vjerodajnica.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Regularni izraz” je napredna opcija s povećanim rizikom izlaganja vjerodajnica ako se nepravilno koristi.";
 "StartsWithAdvanced" = "Počinje s (napredno)";
@@ -1063,7 +1063,7 @@
 "ContactYourAdminToRegainAccess" = "Kontaktirajte svog administratora za povratak pristupa.";
 "LeaveX" = "Napusti %1$@";
 "YouLeftTheOrganization" = "Napustili ste organizaciju";
-"ItemTransferRequiresMainAppDescriptionLong" = "Organizacija zahtijeva vlasništvo nad vašim osobnim stavkama. Otvorite glavnu Bitwarden aplikaciju za pregled i dovršetak ovog zahtjeva.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Organizacija zahtijeva vlasništvo nad vašim osobnim stavkama. Otvorite glavnu JAM Vault aplikaciju za pregled i dovršetak ovog zahtjeva.";
 "ThisSettingIsManagedByYourOrganization" = "Ovom postavkom upravlja vaša organizacija.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Vaša organizacija je postavila maksimalno vrijeme isteka sesije na %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Vaša organizacija je postavila zadano vrijeme isteka sesije na nikada.";
@@ -1123,7 +1123,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock obrisan.";
 "SsoCookiesCleared" = "SSO kolačići obrisani";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Vaš zahtjev je prekinut jer je aplikacija trebala ponovnu autentifikaciju. Pokušajte ponovo.";
-"AutofillWithBitwardenDescriptionLong" = "Bitwarden može predložiti vaše lozinke i druge vjerodajnice kada se prijavljujete u aplikacije i na web stranice.";
+"AutofillWithBitwardenDescriptionLong" = "JAM Vault može predložiti vaše lozinke i druge vjerodajnice kada se prijavljujete u aplikacije i na web stranice.";
 "LearnMoreAboutAutofill" = "Saznajte više o automatskom popunjavanju";
 "TurnOnNow" = "Uključi sada";
 "AcceptTransfer" = "Prihvati prijenos";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Free Premium Trial";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Welcome to your free Bitwarden vault";
+"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Archive items you don’t need without deleting them";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */
@@ -1333,7 +1333,7 @@
 /* Message on the Premium trial screen where Premium can't be purchased in the app. %1$@ is the date the trial ends, e.g. "January 2, 2027". */
 "YourFreeTrialEndsOnXAndYourItemsStayDescriptionLong" = "Your free trial ends on %1$@. Then you’ll switch to the Free plan, and your items stay in your vault.";
 /* Message on the Premium trial screen where Premium can't be purchased in the app. */
-"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the Bitwarden web app.";
+"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the JAM Vault web app.";
 /* Label for the date a Premium trial started. */
 "TrialStarted" = "Trial started";
 /* Label for the yearly price of Premium. */
@@ -1355,15 +1355,15 @@
 /* Monthly price of Premium in the Premium trial last-day alert. %1$@ is the price, e.g. "$1.65". */
 "XPerMonthCancelAnytime" = "%1$@ / month, cancel anytime.";
 /* Message of the Premium trial last-day alert where Premium can't be purchased in the app. */
-"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the Bitwarden web app.";
+"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the JAM Vault web app.";
 /* Label next to the date a Premium trial ended, e.g. "Trial ended    January 2, 2027". */
 "TrialEnded" = "Trial ended";
 /* Subtitle of the Plan row in Settings after a Premium trial has ended. The two parts are separated by a middle dot, e.g. "Trial ended · Free plan". */
 "TrialEndedFreePlan" = "Trial ended · Free plan";
 /* Message on the Premium trial screen after the trial has ended. */
-"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the Bitwarden Free plan.";
+"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the JAM Vault Free plan.";
 /* Message on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
-"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the Bitwarden web app to keep using the Premium features you love, or continue on the Free plan.";
+"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the JAM Vault web app to keep using the Premium features you love, or continue on the Free plan.";
 /* Button on the Premium trial screen after the trial has ended. Tapping it moves the user to the Free plan. */
 "DowngradeToFree" = "Downgrade to Free";
 /* Button on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
@@ -1375,14 +1375,14 @@
 /* Second paragraph of the alert shown after the user stays on the Free plan. "Settings" is the Settings tab and "Plan" is a row in it, both as named elsewhere in the app. */
 "ToUpgradeGoToSettingsAndSelectPlan" = "To upgrade, go to Settings and select Plan.";
 /* Message of the alert shown after the user stays on the Free plan, where Premium can't be purchased in the app. */
-"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the Bitwarden web app to pick up where you left off.";
+"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the JAM Vault web app to pick up where you left off.";
 /* Label for a login URI row that pairs the login with an app on the Bitwarden desktop app, shown above the app's name. */
 "DesktopApp" = "Desktop app";
 /* Shown in place of the app name for a login URI that looks like a desktop app pairing but can't be read. */
 "InvalidAppPairing" = "Invalid app pairing";
 /* Footer below a login's autofill options when the login is paired with a desktop app. The argument is a URL for the "Learn more" link. Keep the markdown link syntax. */
-"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the Bitwarden desktop app. [Learn more](%1$@)";
+"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Desktop app autofill can only be used on the JAM Vault desktop app. [Learn more](%1$@)";
 /* Accessibility label for the button that removes a desktop app pairing from a login. The argument is the app's name. */
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
-"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the Bitwarden desktop app.";
+"ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.";

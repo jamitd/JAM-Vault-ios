@@ -4,7 +4,7 @@ extension Color {
     static let ui = Color.UI()
 
     struct UI {
-        let primary = Color(hex: "#175DDC")
+        let primary = Color(red: 0.949, green: 0.722, blue: 0.784)
         let itemBackground = Color("ItemBackground")
         let darkTextMuted = Color("DarkTextMuted")
         let avatarItemBackground = Color("AvatarItemBackground")

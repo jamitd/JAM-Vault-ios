@@ -125,12 +125,10 @@ public extension EnvironmentURLData {
     /// The base url for send sharing.
     var sendShareURL: URL? {
         switch region {
-        case .europe, .internal, .selfHosted:
+        case .europe, .internal, .selfHosted, .unitedStates:
             subpageURL(additionalPath: "send")
         case .gov:
             URL(string: "https://send.bitwarden-gov.com/#")!
-        case .unitedStates:
-            URL(string: "https://send.bitwarden.com/#")!
         }
     }
 
@@ -179,15 +177,15 @@ public extension EnvironmentURLData {
 }
 
 public extension EnvironmentURLData {
-    /// The default URLs for the US region.
+    /// The default URLs for the JAM Vault server. Every service is a path on one address.
     static let defaultUS = EnvironmentURLData(
-        api: URL(string: "https://api.bitwarden.com")!,
-        base: URL(string: "https://vault.bitwarden.com")!,
-        events: URL(string: "https://events.bitwarden.com")!,
-        icons: URL(string: "https://icons.bitwarden.net")!,
-        identity: URL(string: "https://identity.bitwarden.com")!,
-        notifications: URL(string: "https://notifications.bitwarden.com")!,
-        webVault: URL(string: "https://vault.bitwarden.com")!,
+        api: URL(string: "https://vault.jamitd.co.uk/api")!,
+        base: URL(string: "https://vault.jamitd.co.uk")!,
+        events: URL(string: "https://vault.jamitd.co.uk/events")!,
+        icons: URL(string: "https://vault.jamitd.co.uk/icons")!,
+        identity: URL(string: "https://vault.jamitd.co.uk/identity")!,
+        notifications: URL(string: "https://vault.jamitd.co.uk/notifications")!,
+        webVault: URL(string: "https://vault.jamitd.co.uk")!,
     )
 
     /// The default URLs for the EU region.

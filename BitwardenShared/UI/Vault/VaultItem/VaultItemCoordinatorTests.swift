@@ -86,7 +86,7 @@ class VaultItemCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this t
             let newCipherOptions = NewCipherOptions(
                 name: "Bitwarden",
                 password: "SECRET",
-                uri: "bitwarden.com",
+                uri: "jamitd.co.uk",
                 username: "user@bitwarden.com",
                 totpKey: .otpAuthUriKeyComplete,
             )
@@ -108,7 +108,7 @@ class VaultItemCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this t
         XCTAssertEqual(view.store.state.type, .login)
         XCTAssertEqual(view.store.state.loginState.password, "SECRET")
         XCTAssertEqual(view.store.state.loginState.username, "user@bitwarden.com")
-        XCTAssertEqual(view.store.state.loginState.uris.map(\.uri), ["bitwarden.com"])
+        XCTAssertEqual(view.store.state.loginState.uris.map(\.uri), ["jamitd.co.uk"])
         XCTAssertEqual(view.store.state.loginState.totpState, LoginTOTPState(.otpAuthUriKeyComplete))
     }
 
@@ -400,7 +400,7 @@ class VaultItemCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this t
     @MainActor
     func test_navigateTo_generator_withUsername_withDelegate_withEmailWebsite() throws {
         let delegate = MockGeneratorCoordinatorDelegate()
-        subject.navigate(to: .generator(.username, emailWebsite: "bitwarden.com"), context: delegate)
+        subject.navigate(to: .generator(.username, emailWebsite: "jamitd.co.uk"), context: delegate)
 
         let action = try XCTUnwrap(stackNavigator.actions.last)
         XCTAssertEqual(action.type, .presented)
@@ -409,7 +409,7 @@ class VaultItemCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this t
         XCTAssertTrue(module.generatorCoordinator.isStarted)
         XCTAssertEqual(
             module.generatorCoordinator.routes.last,
-            .generator(staticType: .username, emailWebsite: "bitwarden.com"),
+            .generator(staticType: .username, emailWebsite: "jamitd.co.uk"),
         )
     }
 

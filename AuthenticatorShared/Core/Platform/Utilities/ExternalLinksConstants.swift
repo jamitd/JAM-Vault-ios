@@ -14,17 +14,17 @@ extension ExternalLinksConstants {
     )!
 
     /// A link to the password manager app within the app store.
-    static let passwordManagerLink = URL(string: "https://itunes.apple.com/app/id1137397744?mt=8")!
+    static let passwordManagerLink = URL(string: "https://jamitd.co.uk/download")!
 
     /// A deeplink to the password manager app to open the BWPM app and let it know there's a new item to store.
-    static let passwordManagerNewItem = URL(string: "bitwarden://authenticator/newItem")!
+    static let passwordManagerNewItem = URL(string: "jamvault://authenticator/newItem")!
 
     /// The url scheme used by the password manager app
-    static let passwordManagerScheme = URL(string: "bitwarden://")!
+    static let passwordManagerScheme = URL(string: "jamvault://")!
 
     /// A deeplink to the password manager app to open the options menu.
-    static let passwordManagerSettings = URL(string: "bitwarden://settings/account_security")!
+    static let passwordManagerSettings = URL(string: "jamvault://settings/account_security")!
 
     /// A link to the Bitwarden Help Center page for syncing TOTP codes between PM and Authenticator.
-    static let totpSyncHelp = URL(string: "https://bitwarden.com/help/totp-sync/")!
+    static let totpSyncHelp = URL(string: "https://jamitd.co.uk/help/totp-sync/")!
 }

@@ -7,9 +7,9 @@
     <key>BitwardenKeychainAccessGroup</key>
     <string>$(AppIdentifierPrefix)$(BASE_BUNDLE_ID)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Autofill with Bitwarden</string>
+	<string>Autofill with JAM Vault</string>
 	<key>CFBundleName</key>
-	<string>Bitwarden Extension</string>
+	<string>JAM Vault Extension</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -98,8 +98,6 @@
 	</dict>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<true/>
-	<key>ITSEncryptionExportComplianceCode</key>
-	<string>ecf076d3-4824-4d7b-b716-2a9a47d7d296</string>
 	<key>NSFaceIDUsageDescription</key>
 	<string>Use Face ID to unlock your vault.</string>
 	<key>NSExtension</key>
@@ -122,7 +120,7 @@
 						||  ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO &quot;org.appextension.change-password-action&quot;
 						||  ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO &quot;org.appextension.fill-webview-action&quot;
 						||  ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO &quot;org.appextension.fill-browser-action&quot;
-						||  ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO &quot;com.8bit.bitwarden.extension-setup&quot;
+						||  ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO &quot;uk.co.jamitd.jamvault.extension-setup&quot;
 					).@count == $extensionItem.attachments.@count
 				).@count == 1</string>
 		</dict>

@@ -2,7 +2,7 @@ import Foundation
 
 final class KeychainHelper {
     static let standard = KeychainHelper()
-    let genericService = "com.8bit.bitwarden.watch.kc"
+    let genericService = "uk.co.jamitd.jamvault.watch.kc"
 
     private init() {}
 

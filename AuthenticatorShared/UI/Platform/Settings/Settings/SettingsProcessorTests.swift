@@ -83,10 +83,11 @@ class SettingsProcessorTests: BitwardenTestCase { // swiftlint:disable:this type
         XCTAssertEqual(
             pasteboardService.copyReceivedString,
             """
+            © JAM IT & Design. Based on Bitwarden, \
             © Bitwarden Inc. 2015\(String.enDash)\(Calendar.current.component(.year, from: Date.now))
 
             📝 Bitwarden 1.0 (1)
-            📦 Bundle: com.8bit.bitwarden
+            📦 Bundle: uk.co.jamitd.jamvault
             📱 Device: iPhone14,2
             🍏 System: iOS 16.4
             """,

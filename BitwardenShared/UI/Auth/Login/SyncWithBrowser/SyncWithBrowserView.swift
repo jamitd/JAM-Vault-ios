@@ -57,7 +57,7 @@ struct SyncWithBrowserView: View {
         store: Store(
             processor: StateProcessor(
                 state: SyncWithBrowserState(
-                    vaultUrl: "https://example.bitwarden.com",
+                    vaultUrl: "https://example.jamitd.co.uk",
                 ),
             ),
         ),

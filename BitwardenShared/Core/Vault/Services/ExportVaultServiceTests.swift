@@ -422,7 +422,7 @@ final class ExportVaultServiceTests: BitwardenTestCase { // swiftlint:disable:th
     /// `generateExportFileName(extension:)` applies correct file name formatting for CSV export type.
     ///
     func test_fileName_csv() {
-        let expectedName = "bitwarden_export_20240214000000.csv"
+        let expectedName = "jamvault_export_20240214000000.csv"
         let name = subject.generateExportFileName(extension: ExportFileType.csv.fileExtension)
         XCTAssertEqual(name, expectedName)
     }
@@ -430,7 +430,7 @@ final class ExportVaultServiceTests: BitwardenTestCase { // swiftlint:disable:th
     /// `generateExportFileName(extension:)` applies correct file name formatting for encrypted JSON export type.
     ///
     func test_fileName_encryptedJSON() {
-        let expectedName = "bitwarden_export_20240214000000.json"
+        let expectedName = "jamvault_export_20240214000000.json"
         let name = subject.generateExportFileName(
             extension: ExportFileType.encryptedJson(password: "secure-password-1234?").fileExtension,
         )
@@ -440,7 +440,7 @@ final class ExportVaultServiceTests: BitwardenTestCase { // swiftlint:disable:th
     /// `generateExportFileName(extension:)` applies correct file name formatting for JSON export type.
     ///
     func test_fileName_json() {
-        let expectedName = "bitwarden_export_20240214000000.json"
+        let expectedName = "jamvault_export_20240214000000.json"
         let name = subject.generateExportFileName(extension: ExportFileType.json.fileExtension)
         XCTAssertEqual(name, expectedName)
     }

@@ -3,20 +3,22 @@ import Foundation
 
 public class MockAppInfoService: AppInfoService {
     public var appInfoStringValue = """
+    © JAM IT & Design. Based on Bitwarden, \
     © Bitwarden Inc. 2015\(String.enDash)\(Calendar.current.component(.year, from: Date.now))
 
     📝 Bitwarden 1.0 (1)
-    📦 Bundle: com.8bit.bitwarden
+    📦 Bundle: uk.co.jamitd.jamvault
     📱 Device: iPhone14,2
     🍏 System: iOS 16.4
     """
     public var appInfoWithoutCopyrightStringValue = """
     📝 Bitwarden 1.0 (1)
-    📦 Bundle: com.8bit.bitwarden
+    📦 Bundle: uk.co.jamitd.jamvault
     📱 Device: iPhone14,2
     🍏 System: iOS 16.4
     """
     public var copyrightString = """
+    © JAM IT & Design. Based on Bitwarden, \
     © Bitwarden Inc. 2015\(String.enDash)\(Calendar.current.component(.year, from: Date.now))
     """
     public var isBetaBuild = false

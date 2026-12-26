@@ -28,7 +28,7 @@ struct UriStateTests {
     /// `desktopAppPairing` returns `nil` for a URI that isn't shown as a desktop app.
     @Test(arguments: [
         "",
-        "https://bitwarden.com",
+        "https://jamitd.co.uk",
         "iosapp://com.bitwarden",
         "DesktopApp://autotype",
         " desktopapp://autotype",
@@ -100,7 +100,7 @@ struct UriStateTests {
     /// `isDesktopAppURI` returns `false` for empty URIs and URIs that aren't desktop app URIs.
     @Test(arguments: [
         "",
-        "https://bitwarden.com",
+        "https://jamitd.co.uk",
         "DesktopApp://autotype",
     ])
     func isDesktopAppURI_otherURIs(uri: String) {

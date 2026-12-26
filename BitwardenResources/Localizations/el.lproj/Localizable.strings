@@ -3,7 +3,7 @@
 "AddFolder" = "Προσθήκη φακέλου";
 "AnErrorHasOccurred" = "Παρουσιάστηκε σφάλμα.";
 "Back" = "Πίσω";
-"Bitwarden" = "Bitwarden";
+"Bitwarden" = "JAM Vault";
 "Cancel" = "Ακύρωση";
 "Copy" = "Αντιγραφή";
 "CopyLicenseNumber" = "Αντιγραφή αριθμού άδειας";
@@ -71,7 +71,7 @@
 "PassphrasesAreOftenEasierToRememberDescriptionLong" = "Οι φράσεις πρόσβασης είναι συχνά πιο εύκολο να τις θυμάστε και να τις πληκτρολογείτε από τυχαίους κωδικούς πρόσβασης. Μπορούν να είναι χρήσιμες όταν χρειάζεται να συνδεθείτε σε λογαριασμούς όπου η αυτόματη συμπλήρωση δεν είναι διαθέσιμη, όπως σε μια υπηρεσία streaming στην τηλεόρασή σας.";
 "UniqueUsernamesAddAnExtraLayerOfSecurityAndCanHelpPreventHackersFromFindingYourAccounts" = "Τα μοναδικά ονόματα χρήστη προσθέτουν ένα επιπλέον επίπεδο ασφάλειας και μπορούν να βοηθήσουν στην αποτροπή των χάκερ από το να βρουν τους λογαριασμούς σας.";
 "UseTheseOptionsToAdjustYourPasswordToMeetYourAccountWebsitesRequirements" = "Χρησιμοποιήστε αυτές τις επιλογές για να προσαρμόσετε τον κωδικό πρόσβασής σας ώστε να πληροί τις απαιτήσεις της ιστοσελίδας του λογαριασμού σας.";
-"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Αφού αποθηκεύσετε τον νέο κωδικό πρόσβασής σας στο Bitwarden, μην ξεχάσετε να τον ενημερώσετε στην ιστοσελίδα του λογαριασμού σας.";
+"AfterYouSaveYourNewPasswordToBitwardenDontForgetToUpdateItOnYourAccountWebsite" = "Αφού αποθηκεύσετε τον νέο κωδικό πρόσβασής σας στο JAM Vault, μην ξεχάσετε να τον ενημερώσετε στην ιστοσελίδα του λογαριασμού σας.";
 "YouMustAddAWebAddressToUseAutofillToAccessThisAccount" = "Πρέπει να προσθέσετε μια διεύθυνση ιστού για να χρησιμοποιήσετε την αυτόματη συμπλήρωση για να αποκτήσετε πρόσβαση σε αυτόν το λογαριασμό.";
 "Username" = "Όνομα χρήστη";
 "ValidationFieldRequired" = "Το πεδίο %1$@ είναι υποχρεωτικό.";
@@ -97,13 +97,13 @@
 "ReactivateAppExtension" = "Εκ νέου ενεργοποίηση επέκτασης εφαρμογής";
 "ExtensionAlmostDone" = "Σχεδόν ολοκληρώθηκε!";
 "ExtensionEnable" = "Ενεργοποίηση επέκτασης εφαρμογής";
-"ExtensionInSafari" = "Στο Safari, βρείτε το Bitwarden χρησιμοποιώντας το εικονίδιο κοινής χρήσης (μετακινηθείτε προς τα δεξιά στην κάτω σειρά του μενού).";
+"ExtensionInSafari" = "Στο Safari, βρείτε το JAM Vault χρησιμοποιώντας το εικονίδιο κοινής χρήσης (μετακινηθείτε προς τα δεξιά στην κάτω σειρά του μενού).";
 "ExtensionInstantAccess" = "Αποκτήστε άμεση πρόσβαση στους κωδικούς σας!";
 "ExtensionReady" = "Είστε έτοιμοι να συνδεθείτε!";
 "ExtensionSetup" = "Οι συνδέσεις σας είναι τώρα εύκολα προσβάσιμες από το Safari, το Chrome και απο άλλες υποστηριζόμενες εφαρμογές.";
-"ExtensionSetup2" = "Στο Safari, βρείτε το Bitwarden χρησιμοποιώντας το εικονίδιο κοινής χρήσης (μετακινηθείτε προς τα δεξιά στην κάτω σειρά του μενού).";
-"ExtensionTapIcon" = "Πατήστε στο εικονίδιο Bitwarden στο μενού για εκκίνηση της επέκτασης.";
-"ExtensionTurnOn" = "Για να ενεργοποιήσετε το Bitwarden στο Safari και σε άλλες εφαρμογές, πατήστε το εικονίδιο «περισσότερα» στην κάτω σειρά του μενού.";
+"ExtensionSetup2" = "Στο Safari, βρείτε το JAM Vault χρησιμοποιώντας το εικονίδιο κοινής χρήσης (μετακινηθείτε προς τα δεξιά στην κάτω σειρά του μενού).";
+"ExtensionTapIcon" = "Πατήστε στο εικονίδιο JAM Vault στο μενού για εκκίνηση της επέκτασης.";
+"ExtensionTurnOn" = "Για να ενεργοποιήσετε το JAM Vault στο Safari και σε άλλες εφαρμογές, πατήστε το εικονίδιο «περισσότερα» στην κάτω σειρά του μενού.";
 "Favorite" = "Αγαπημένο";
 "Fingerprint" = "Δακτυλικό αποτύπωμα";
 "GeneratePassword" = "Παραγωγή κωδικού";
@@ -114,7 +114,7 @@
 "Immediately" = "Άμεσα";
 "VaultTimeoutLogOutConfirmation" = "Η αποσύνδεση θα καταργήσει όλη την πρόσβαση στο vault σας και απαιτεί online έλεγχο ταυτότητας μετά το χρονικό όριο λήξης. Είστε βέβαιοι ότι θέλετε να χρησιμοποιήσετε αυτήν τη ρύθμιση;";
 "LoggingIn" = "Σύνδεση…";
-"LogInToBitwarden" = "Σύνδεση στο Bitwarden";
+"LogInToBitwarden" = "Σύνδεση στο JAM Vault";
 "MasterPasswordConfirmationValMessage" = "Η επιβεβαίωση του κύριου κωδικού δεν είναι σωστή.";
 "TheMasterPasswordIsThePasswordYouUseToAccessYourVault" = "Ο κύριος κωδικός πρόσβασης είναι ο κωδικός πρόσβασης που χρησιμοποιείτε για να αποκτήσετε πρόσβαση στο θησαυροφυλάκιο σας.";
 "MasterPasswordHint" = "Υπόδειξη κύριου κωδικού πρόσβασης";
@@ -131,7 +131,7 @@
 "PasswordHint" = "Υπόδειξη κωδικού";
 "PasswordHintAlert" = "Σας έχουμε στείλει ένα email με την υπόδειξη του κύριου κωδικού πρόσβασής σας.";
 "PasswordOverrideAlert" = "Είστε βέβαιοι ότι θέλετε να αντικαταστήσετε τον τρέχον κωδικό;";
-"PushNotificationAlert" = "Το Bitwarden διατηρεί το θησαυροφυλάκιό σας αυτόματα συγχρονισμένο χρησιμοποιώντας ειδοποιήσεις push. Για την καλύτερη δυνατή εμπειρία, επιλέξτε «Να επιτρέπεται» στην παρακάτω προτροπή όταν σας ζητηθεί να επιτρέψετε τις ειδοποιήσεις push.";
+"PushNotificationAlert" = "Το JAM Vault διατηρεί το θησαυροφυλάκιό σας αυτόματα συγχρονισμένο χρησιμοποιώντας ειδοποιήσεις push. Για την καλύτερη δυνατή εμπειρία, επιλέξτε «Να επιτρέπεται» στην παρακάτω προτροπή όταν σας ζητηθεί να επιτρέψετε τις ειδοποιήσεις push.";
 "Security" = "Ασφάλεια";
 "ItemUpdated" = "Το στοιχείο αποθηκεύτηκε";
 "Submitting" = "Υποβολή…";
@@ -146,7 +146,7 @@
 "UnlockWithOpticID" = "Ξεκλείδωμα με Optic ID";
 "UnlockWithPIN" = "Ξεκλείδωμα με κωδικό PIN";
 "VerificationCode" = "Κωδικός επαλήθευσης";
-"WebVault" = "Διαδικτυακή κρύπτη Bitwarden";
+"WebVault" = "Διαδικτυακή κρύπτη JAM Vault";
 "Items" = "Στοιχεία";
 "ExtensionActivated" = "Η επέκταση ενεργοποιήθηκε!";
 "ItemsForUri" = "Στοιχεία για %1$@";
@@ -199,7 +199,7 @@
 "EnvironmentSaved" = "Τα URL έχουν αποθηκευτεί.";
 "IdentityUrl" = "URL διακομιστή ταυτότητας";
 "SelfHostedEnvironment" = "Αυτο-Φιλοξενούμενο Περιβάλλον";
-"SelfHostedEnvironmentFooter" = "Καθορίστε το URL εγκατάστασης Bitwarden.";
+"SelfHostedEnvironmentFooter" = "Καθορίστε το URL εγκατάστασης JAM Vault.";
 "ServerUrl" = "URL Διακομιστή";
 "WebVaultUrl" = "URL διακομιστή διαδικτυακής κρύπτης";
 "CustomFields" = "Προσαρμοσμένα πεδία";
@@ -261,7 +261,7 @@
 "ShowWebsiteIcons" = "Εμφάνιση εικονιδίων ιστοσελίδας";
 "ShowWebsiteIconsDescription" = "Εμφάνιση μιας αναγνωρίσιμης εικόνας δίπλα σε κάθε σύνδεση.";
 "IconsUrl" = "URL διακομιστή εικονιδίων";
-"AutofillWithBitwarden" = "Αυτόματη συμπλήρωση με Bitwarden";
+"AutofillWithBitwarden" = "Αυτόματη συμπλήρωση με JAM Vault";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "Συλλογές";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -302,9 +302,9 @@
 "AutofillTurnOn2" = "2. Πατήστε «Συνθηματικά»";
 "AutofillTurnOn3" = "3. Πατήστε «Αυτοσυμπλήρωση συνθηματικών»";
 "AutofillTurnOn4" = "4. Ενεργοποιήστε την αυτόματη συμπλήρωση";
-"AutofillTurnOn5" = "5. Επιλέξτε «Bitwarden»";
+"AutofillTurnOn5" = "5. Επιλέξτε «JAM Vault»";
 "PasswordAutofill" = "Αυτόματη συμπλήρωση κωδικού";
-"BitwardenAutofillAlert2" = "Ο ευκολότερος τρόπος για να προσθέσετε νέες συνδέσεις στο θησαυροφυλάκιό σας είναι χρησιμοποιώντας την επέκταση Bitwarden Password AutoFill. Μάθετε περισσότερα σχετικά με τη χρήση της επέκτασης Bitwarden Password AutoFill μεταβαίνοντας στην οθόνη «Ρυθμίσεις».";
+"BitwardenAutofillAlert2" = "Ο ευκολότερος τρόπος για να προσθέσετε νέες συνδέσεις στο θησαυροφυλάκιό σας είναι χρησιμοποιώντας την επέκταση JAM Vault Password AutoFill. Μάθετε περισσότερα σχετικά με τη χρήση της επέκτασης JAM Vault Password AutoFill μεταβαίνοντας στην οθόνη «Ρυθμίσεις».";
 "InvalidEmail" = "Μη έγκυρη διεύθυνση email.";
 "InvalidEmailAddresses" = "Μη έγκυρες διευθύνσεις email";
 "NoEmailAddressesEntered" = "Δεν εισήχθησαν διευθύνσεις email";
@@ -631,7 +631,7 @@
 "Vault" = "Κρύπτη";
 "Appearance" = "Εμφάνιση";
 "AccountSecurity" = "Ασφάλεια λογαριασμού";
-"BitwardenHelpCenter" = "Κέντρο Βοήθειας Bitwarden";
+"BitwardenHelpCenter" = "Κέντρο Βοήθειας JAM Vault";
 "SyncNow" = "Συγχρονισμός τώρα";
 "UnlockOptions" = "Επιλογές Κλειδώματος";
 "SessionTimeout" = "Χρονικό όριο συνεδρίας";
@@ -642,12 +642,12 @@
 "ContinueToPrivacyPolicy" = "Συνέχεια στην πολιτική απορρήτου;";
 "ContinueToAppStore" = "Συνέχεια στο κατάστημα εφαρμογών;";
 "ContinueWithoutSyncing" = "Συνέχεια χωρίς συγχρονισμό";
-"TwoStepLoginDescriptionLong" = "Κάντε τον λογαριασμό σας πιο ασφαλή με τη ρύθμιση δύο βημάτων σύνδεσης στην εφαρμογή διαδικτύου Bitwarden.";
+"TwoStepLoginDescriptionLong" = "Κάντε τον λογαριασμό σας πιο ασφαλή με τη ρύθμιση δύο βημάτων σύνδεσης στην εφαρμογή διαδικτύου JAM Vault.";
 "YouCanImportDataToYourVaultOnX" = "Μπορείτε να εισαγάγετε δεδομένα στο vault σας στο %1$@.";
-"PrivacyPolicyDescriptionLong" = "Δείτε την πολιτική απορρήτου μας στο bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Εξερευνήστε περισσότερες δυνατότητες του Bitwarden λογαριασμού σας, στην εφαρμογή διαδικτύου.";
-"LearnAboutOrganizationsDescriptionLong" = "Το Bitwarden σας επιτρέπει να μοιράζεστε τα στοιχεία της κρύπτης σας με άλλους, χρησιμοποιώντας έναν λογαριασμό οργανισμού. Μάθετε περισσότερα στην ιστοσελίδα bitwarden.com.";
-"RateAppDescriptionLong" = "Βοηθήστε άλλους να μάθουν αν το Bitwarden είναι κατάλληλο για αυτούς. Επισκεφθείτε το κατάστημα εφαρμογών και αφήστε τώρα μια βαθμολογία.";
+"PrivacyPolicyDescriptionLong" = "Δείτε την πολιτική απορρήτου μας στο jamitd.co.uk.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Εξερευνήστε περισσότερες δυνατότητες του JAM Vault λογαριασμού σας, στην εφαρμογή διαδικτύου.";
+"LearnAboutOrganizationsDescriptionLong" = "Το JAM Vault σας επιτρέπει να μοιράζεστε τα στοιχεία της κρύπτης σας με άλλους, χρησιμοποιώντας έναν λογαριασμό οργανισμού. Μάθετε περισσότερα στην ιστοσελίδα jamitd.co.uk.";
+"RateAppDescriptionLong" = "Βοηθήστε άλλους να μάθουν αν το JAM Vault είναι κατάλληλο για αυτούς. Επισκεφθείτε το κατάστημα εφαρμογών και αφήστε τώρα μια βαθμολογία.";
 "CreatedX" = "Δημιουργήθηκε %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Τα δικαιώματα του οργανισμού σας ενημερώθηκαν, απαιτώντας από εσάς να ορίσετε έναν κύριο κωδικό πρόσβασης.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Ο οργανισμός σας απαιτεί να ορίσετε έναν κύριο κωδικό πρόσβασης.";
@@ -679,19 +679,19 @@
 "EmailVerified" = "Η διεύθυνση ηλ. ταχυδρομείου επιβεβαιώθηκε";
 "AccountSuccessfullyCreated" = "Επιτυχής δημιουργία λογαριασμού!";
 "ByContinuingYouAgreeToTheTermsOfServiceAndPrivacyPolicy" = "Συνεχίζοντας, συμφωνείτε με τους **[Όρους Χρήσης](%1$@)** και την **[Πολιτική Απορρήτου](%2$@)**";
-"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Λάβετε συμβουλές, ανακοινώσεις και ευκαιρίες έρευνας από το Bitwarden στα εισερχόμενά σας. **[Ακύρωση συνδρομής](%1$@)** ανά πάσα στιγμή.";
+"GetAdviceAnnouncementsAndResearchOpportunitiesFromBitwardenInYourInboxUnsubscribeAtAnyTime." = "Λάβετε συμβουλές, ανακοινώσεις και ευκαιρίες έρευνας από το JAM IT & Design στα εισερχόμενά σας. **[Ακύρωση συνδρομής](%1$@)** ανά πάσα στιγμή.";
 "UserVerificationForPasskey" = "Επαλήθευση χρήστη για κλειδί πρόσβασης";
 "ExploreTheGenerator" = "Εξερευνήστε τη γεννήτρια";
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Μάθετε περισσότερα σχετικά με τη δημιουργία ασφαλών διαπιστευτηρίων σύνδεσης μέσω μιας ξενάγησης.";
 "ExportVaultFilePwProtectInfo" = "Αυτή η εξαγωγή αρχείου θα προστατεύεται με κωδικό πρόσβασης και θα απαιτείται ο κωδικός πρόσβασης του αρχείου για αποκρυπτογράφηση.";
 "IntroCarouselPage1Title" = "Η ασφάλεια σε προτεραιότητα";
-"IntroCarouselPage1Message" = "Αποθηκεύστε συνδέσεις, κάρτες και ταυτότητες στο ασφαλές θησαυροφυλάκιό σας. Το Bitwarden χρησιμοποιεί κρυπτογράφηση από άκρο σε άκρο και μηδενικής γνώσης για να προστατεύσει ό,τι είναι σημαντικό για εσάς.";
+"IntroCarouselPage1Message" = "Αποθηκεύστε συνδέσεις, κάρτες και ταυτότητες στο ασφαλές θησαυροφυλάκιό σας. Το JAM Vault χρησιμοποιεί κρυπτογράφηση από άκρο σε άκρο και μηδενικής γνώσης για να προστατεύσει ό,τι είναι σημαντικό για εσάς.";
 "IntroCarouselPage2Title" = "Γρήγορη και εύκολη σύνδεση";
 "IntroCarouselPage2Message" = "Ρυθμίστε το βιομετρικό ξεκλείδωμα και την αυτόματη συμπλήρωση για σύνδεση στους λογαριασμούς σας χωρίς να πληκτρολογήσετε ούτε ένα γράμμα.";
 "IntroCarouselPage3Title" = "Αναβαθμίστε τις συνδέσεις σας";
 "IntroCarouselPage3Message" = "Χρησιμοποιήστε τη γεννήτρια για να δημιουργήσετε και να αποθηκεύσετε ισχυρούς, μοναδικούς κωδικούς πρόσβασης για όλους τους λογαριασμούς σας.";
 "IntroCarouselPage4Title" = "Τα δεδομένα σας, όποτε και όπου τα χρειάζεστε";
-"IntroCarouselPage4Message" = "Αποθηκεύστε απεριόριστους κωδικούς πρόσβασης σε απεριόριστες συσκευές με τις εφαρμογές Bitwarden για κινητά, περιηγητές και υπολογιστές.";
+"IntroCarouselPage4Message" = "Αποθηκεύστε απεριόριστους κωδικούς πρόσβασης σε απεριόριστες συσκευές με τις εφαρμογές JAM Vault για κινητά, περιηγητές και υπολογιστές.";
 "AccountSetup" = "Ρύθμιση λογαριασμού";
 "SetUpUnlock" = "Ρύθμιση ξεκλειδώματος";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "Ρυθμίστε τα βιομετρικά στοιχεία ή επιλέξτε έναν κωδικό PIN για γρήγορη πρόσβαση στο θησαυ/κιο και αυτόματη συμπλήρωση των συνδέσεών σας.";
@@ -724,7 +724,7 @@
 "MasterPasswordRequired" = "Κύριος κωδικός πρόσβασης (απαιτείται)";
 "RetypeMasterPasswordRequired" = "Επανεισάγετε τον κύριο κωδικό πρόσβασης (απαιτείται)";
 "RetypeNewMasterPasswordRequired" = "Πληκτρολογήστε ξανά τον νέο κύριο κωδικό πρόσβασης (απαιτείται)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Το Bitwarden δεν μπορεί να ανακτήσει έναν χαμένο ή ξεχασμένο κύριο κωδικό πρόσβασης.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "Το JAM Vault δεν μπορεί να ανακτήσει έναν χαμένο ή ξεχασμένο κύριο κωδικό πρόσβασης.";
 "LearnAboutWaysToPreventAccountLockout" = "Μάθετε άλλους τρόπους για να αποτρέψετε το κλείδωμα λογαριασμού";
 "RestartRegistration" = "Επανεκκίνηση εγγραφής";
 "Expired" = "Έληξε";
@@ -742,18 +742,18 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Σφάλμα κατά τη σύνδεση με την υπηρεσία Duo. Χρησιμοποιήστε μια διαφορετική μέθοδο σύνδεσης δύο βημάτων ή επικοινωνήστε με την Duo για βοήθεια.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Δεν ήταν δυνατή η φόρτωση των URL προ-εξουσιοδότησης για να ξεκινήσει η δημιουργία του λογαριασμού.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "Από τις ρυθμίσεις της συσκευής σας, **ενεργοποιήστε την αυτόματη συμπλήρωση κωδικών πρόσβασης και κλειδιών πρόσβασης.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Απενεργοποιήστε την Κλειδοθήκη iCloud** για να ορίσετε το Bitwarden ως την προεπιλεγμένη πηγή αυτόματης συμπλήρωσης.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Ενεργοποιήστε το Bitwarden** για να χρησιμοποιήσετε τους αποθηκευμένους κωδικούς πρόσβασής σας για τη σύνδεση στους λογαριασμούς σας.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Απενεργοποιήστε την Κλειδοθήκη iCloud** για να ορίσετε το JAM Vault ως την προεπιλεγμένη πηγή αυτόματης συμπλήρωσης.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Ενεργοποιήστε το JAM Vault** για να χρησιμοποιήσετε τους αποθηκευμένους κωδικούς πρόσβασής σας για τη σύνδεση στους λογαριασμούς σας.";
 "TurnOnAutoFill" = "Ενεργοποίηση αυτόματης συμπλήρωσης";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Χρησιμοποιήστε την αυτόματη συμπλήρωση για τη σύνδεση σε λογαριασμούς με ένα μόνο πάτημα.";
 "NeedHelpCheckOutAutofillHelp" = "Χρειάζεστε βοήθεια; Δείτε τη **[βοήθεια με την αυτόματη συμπλήρωση](%1$@)**";
 "TurnOnLater" = "Ενεργοποίηση αργότερα";
 "TurnOnAutoFillLaterQuestion" = "Ενεργοποίηση αυτόματης συμπλήρωσης αργότερα;";
 "YouCanReturnToCompleteThisStepAnytimeInSettings" = "Μπορείτε να επιστρέψετε για να ολοκληρώσετε αυτό το βήμα ανά πάσα στιγμή στις Ρυθμίσεις.";
-"ContinueToBitwarden" = "Συνέχεια στο Bitwarden";
+"ContinueToBitwarden" = "Συνέχεια στο JAM Vault";
 "BackToSettings" = "Επιστροφή στις ρυθμίσεις";
 "YoureAllSet" = "Όλα έτοιμα!";
-"AutoFillActivatedDescriptionLong" = "Μπορείτε πλέον να χρησιμοποιείτε την αυτόματη συμπλήρωση για να συνδέεστε σε εφαρμογές και ιστοτόπους με τους αποθηκευμένους κωδικούς πρόσβασής σας. Τώρα, μπορείτε να εξερευνήσετε όλα όσα έχει να προσφέρει το Bitwarden.";
+"AutoFillActivatedDescriptionLong" = "Μπορείτε πλέον να χρησιμοποιείτε την αυτόματη συμπλήρωση για να συνδέεστε σε εφαρμογές και ιστοτόπους με τους αποθηκευμένους κωδικούς πρόσβασής σας. Τώρα, μπορείτε να εξερευνήσετε όλα όσα έχει να προσφέρει το JAM Vault.";
 "GetStarted" = "Έναρξη";
 "Dismiss" = "Απόρριψη";
 "SaveAndProtectYourData" = "Αποθηκεύστε και προστατεύστε τα δεδομένα σας";
@@ -788,7 +788,7 @@
 "ImportSavedLoginsDescriptionLong" = "Χρησιμοποιήστε έναν υπολογιστή για την εισαγωγή συνδέσεων από έναν υπάρχοντα διαχειριστή κωδικών πρόσβασης.";
 "ImportLogins" = "Εισαγωγή συνδέσεων";
 "GiveYourVaultAHeadStart" = "Δώστε στη κρύπτη σας ένα πλεονέκτημα";
-"ImportLoginsDescriptionLong" = "Από τον υπολογιστή σας, ακολουθήστε αυτές τις οδηγίες για να εξαγάγετε αποθηκευμένους κωδικούς πρόσβασης από το πρόγραμμα περιήγησης ή άλλο διαχειριστή κωδικών πρόσβασης. Στη συνέχεια, εισαγάγετε τους με ασφάλεια στο Bitwarden.";
+"ImportLoginsDescriptionLong" = "Από τον υπολογιστή σας, ακολουθήστε αυτές τις οδηγίες για να εξαγάγετε αποθηκευμένους κωδικούς πρόσβασης από το πρόγραμμα περιήγησης ή άλλο διαχειριστή κωδικών πρόσβασης. Στη συνέχεια, εισαγάγετε τους με ασφάλεια στο JAM Vault.";
 "ImportLoginsLater" = "Εισαγωγή συνδέσεων αργότερα";
 "ImportLoginsLaterQuestion" = "Εισαγωγή συνδέσεων αργότερα;";
 "YouCanReturnToCompleteThisStepAnytimeInVaultUnderSettings" = "Μπορείτε να επιστρέψετε για να ολοκληρώσετε αυτό το βήμα οποιαδήποτε στιγμή στο Θησαυροφυλάκιο, στις Ρυθμίσεις.";
@@ -802,20 +802,20 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Θα διαγράψετε αυτό το αρχείο μετά την ολοκλήρωση της εισαγωγής.";
 "NeedHelpCheckOutImportHelp" = "Χρειάζεστε βοήθεια; Δείτε τη **[βοήθεια εισαγωγής](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Στον υπολογιστή σας, ανοίξτε μια νέα καρτέλα προγράμματος περιήγησης και **μεταβείτε στο %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Συνδεθείτε στην εφαρμογή web του Bitwarden.**";
-"ImportLoginsToBitwarden" = "Εισαγωγή συνδέσεων στο Bitwarden";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Στην πλοήγηση του Bitwarden, **βρείτε την επιλογή Εργαλεία** και **επιλέξτε Εισαγωγή δεδομένων.**";
+"LogInToTheBitwardenWebApp" = "**Συνδεθείτε στην εφαρμογή web του JAM Vault.**";
+"ImportLoginsToBitwarden" = "Εισαγωγή συνδέσεων στο JAM Vault";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Στην πλοήγηση του JAM Vault, **βρείτε την επιλογή Εργαλεία** και **επιλέξτε Εισαγωγή δεδομένων.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Συμπληρώστε τη φόρμα και **εισάγετε το αποθηκευμένο αρχείο κωδικών πρόσβασής σας.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "**Επιλέξτε Εισαγωγή δεδομένων** στην εφαρμογή web και, στη συνέχεια, **Τέλος** για να ολοκληρώσετε τον συγχρονισμό.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "Για την ασφάλειά σας, φροντίστε να **διαγράψετε το αποθηκευμένο αρχείο κωδικών πρόσβασής σας.**";
-"BitwardenTools" = "Εργαλεία Bitwarden";
+"BitwardenTools" = "Εργαλεία JAM Vault";
 "ImportSuccessful" = "Επιτυχής εισαγωγή!";
-"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Διαχειριστείτε τις συνδέσεις σας από οπουδήποτε με τα εργαλεία Bitwarden για web και desktop.";
-"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Διαχειριστείτε το πρόγραμμα συνδρομής σας στην εφαρμογή web του Bitwarden.";
+"ManageYourLoginsFromAnywhereWithBitwardenToolsForWebAndDesktop" = "Διαχειριστείτε τις συνδέσεις σας από οπουδήποτε με τα εργαλεία JAM Vault για web και desktop.";
+"ManageYourSubscriptionPlanInTheBitwardenWebApp" = "Διαχειριστείτε το πρόγραμμα συνδρομής σας στην εφαρμογή web του JAM Vault.";
 "DownloadTheBrowserExtension" = "Κατεβάστε την επέκταση περιηγητή";
-"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Πηγαίνετε στο bitwarden.com/download για να ενσωματώσετε το Bitwarden στο αγαπημένο σας πρόγραμμα περιήγησης για μια απρόσκοπτη εμπειρία.";
+"GoToBitwardenToIntegrateBitwardenIntoYourFavoriteBrowserForASeamlessExperience" = "Πηγαίνετε στο jamitd.co.uk/download για να ενσωματώσετε το JAM Vault στο αγαπημένο σας πρόγραμμα περιήγησης για μια απρόσκοπτη εμπειρία.";
 "UseTheWebApp" = "Χρήση της εφαρμογής web";
-"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Συνδεθείτε στο bitwarden.com για να διαχειριστείτε εύκολα το λογαριασμό σας και να ενημερώσετε τις ρυθμίσεις.";
+"LogInAtBitwardenToEasilyManageYourAccountAndUpdateSettings" = "Συνδεθείτε στο vault.jamitd.co.uk για να διαχειριστείτε εύκολα το λογαριασμό σας και να ενημερώσετε τις ρυθμίσεις.";
 "AutofillPasswords" = "Αυτόματη συμπλήρωση κωδικών πρόσβασης";
 "SetUpAutofillOnAllYourDevicesToLoginWithASingleTapAnywhere" = "Ρυθμίστε την αυτόματη συμπλήρωση όλων των συσκευών σας για να συνδεθείτε με ένα μόνο πάτημα οπουδήποτε.";
 "GotIt" = "Το κατάλαβα";
@@ -830,7 +830,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Δεν βρέθηκε λογαριασμός. Παρακαλώ συνδεθείτε ξανά αν συνεχίσετε να βλέπετε αυτό το σφάλμα.";
 "ImportError" = "Σφάλμα εισαγωγής";
 "NoLoginsWereImported" = "Δεν εισήχθησαν συνδέσεις";
-"ThisIsNotARecognizedServerDescriptionLong" = "Αυτός δεν είναι αναγνωρισμένος διακομιστής Bitwarden. Μπορεί να χρειαστεί να ελέγξετε με τον πάροχο σας ή να ενημερώσετε τον διακομιστή σας.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Αυτός δεν είναι αναγνωρισμένος διακομιστής JAM Vault. Μπορεί να χρειαστεί να ελέγξετε με τον πάροχο σας ή να ενημερώσετε τον διακομιστή σας.";
 "LoginsImported" = "Εισήχθησαν συνδέσεις";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Θυμηθείτε να διαγράψετε το εισαγόμενο αρχείο κωδικών πρόσβασης από τον υπολογιστή σας.";
 "SomethingWentWrong" = "Κάτι πήγε στραβά";
@@ -904,8 +904,8 @@
 "EnableTemporaryLoggingDescriptionLong" = "Ενεργοποιήστε την προσωρινή καταγραφή για να συλλέξετε και να επιθεωρήσετε αρχεία καταγραφής τοπικά. Όταν είναι ενεργοποιημένη, μπορεί να καταγράφονται καταστάσεις εφαρμογής και κλήσεις δικτύου — ποτέ ευαίσθητες πληροφορίες θησαυροφυλακίου.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Για να ξεκινήσετε, ορίστε μια διάρκεια καταγραφής. Η καταγραφή θα απενεργοποιηθεί αυτόματα μετά από αυτό το διάστημα, δίνοντάς σας χρόνο να καταγράψετε δραστηριότητα κατά την αναπαραγωγή τυχόν προβλημάτων.";
 "LoggingDuration" = "Διάρκεια καταγραφής";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το Bitwarden μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.";
-"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Για λεπτομέρειες σχετικά με το τι καταγράφεται και τι όχι, επισκεφτείτε το **[Κέντρο βοήθειας Bitwarden](%1$@)**.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το JAM IT & Design μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.";
+"ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Για λεπτομέρειες σχετικά με το τι καταγράφεται και τι όχι, επισκεφτείτε το **[Κέντρο βοήθειας JAM Vault](%1$@)**.";
 "ShowMore" = "Εμφάνιση περισσότερων";
 "ShowLess" = "Εμφάνιση λιγότερων";
 "ItemNameX" = "Όνομα στοιχείου, %1$@";
@@ -941,7 +941,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "Παρακαλώ επιβεβαιώστε τον παρακάτω τομέα με τον διαχειριστή του οργανισμού σας.\n\nΤομέας Key Connector:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "Θέλετε πραγματικά να διαγράψετε αυτό το αρχείο καταγραφής;";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "Θέλετε πραγματικά να διαγράψετε όλα τα καταγεγραμμένα αρχεία καταγραφής;";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Αυτός ο λογαριασμός θα διαγραφεί σύντομα. Συνδεθείτε στο %1$@ για να συνεχίσετε να χρησιμοποιείτε το Bitwarden.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Αυτός ο λογαριασμός θα διαγραφεί σύντομα. Συνδεθείτε στο %1$@ για να συνεχίσετε να χρησιμοποιείτε το JAM Vault.";
 "AppSettings" = "Ρυθμίσεις εφαρμογής";
 "ViewFileSend" = "Προβολή Send αρχείου";
 "ViewTextSend" = "Προβολή Send κειμένου";
@@ -965,23 +965,23 @@
 "LastEdited" = "Τελευταία επεξεργασία: %1$@";
 "PasswordLastUpdated" = "Τελευταία ενημέρωση κωδικού πρόσβασης: %1$@";
 "DecryptionError" = "Σφάλμα αποκρυπτογράφησης";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Το Bitwarden δεν μπόρεσε να αποκρυπτογραφήσει αυτό το αντικείμενο θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Το JAM Vault δεν μπόρεσε να αποκρυπτογραφήσει αυτό το αντικείμενο θησαυροφυλακίου. Αντιγράψτε και μοιραστείτε αυτήν την αναφορά σφάλματος με την ομάδα υποστήριξης για να αποφύγετε περαιτέρω απώλεια δεδομένων.";
 "CopyErrorReport" = "Αντιγραφή αναφοράς σφάλματος";
 "ErrorCannotDecrypt" = "[σφάλμα: δεν είναι δυνατή η αποκρυπτογράφηση]";
-"AccountsSyncedFromBitwardenApp" = "Λογαριασμοί που συγχρονίστηκαν από την εφαρμογή Bitwarden";
+"AccountsSyncedFromBitwardenApp" = "Λογαριασμοί που συγχρονίστηκαν από την εφαρμογή JAM Vault";
 "AddANewCodeToSecure" = "Προσθέστε έναν νέο κωδικό για να ασφαλίσετε τους λογαριασμούς σας.";
 "AddCode" = "Προσθήκη κωδικού";
 "Advanced" = "Σύνθετα";
 "Algorithm" = "Αλγόριθμος";
 "AllowAuthenticatorAppSyncingInSettingsToViewAllYourVerificationCodesHere" = "Επιτρέψτε τον συγχρονισμό της εφαρμογής ελέγχου ταυτότητας στις ρυθμίσεις για να δείτε όλους τους κωδικούς επαλήθευσής σας εδώ.";
 "Backup" = "Αντίγραφο ασφαλείας";
-"BitwardenAuthenticator" = "Bitwarden Authenticator";
-"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Τα δεδομένα του Bitwarden Authenticator αποθηκεύονται σε ένα αντίγραφο ασφαλείας και μπορούν να ανακτηθούν με την προγραμματισμένη δημιουργία εφεδρικών αντιγράφων της συσκευής σας.";
-"CopyToBitwardenVault" = "Αντιγραφή στην κρύπτη Bitwarden";
+"BitwardenAuthenticator" = "JAM Vault Authenticator";
+"BitwardenAuthenticatorDataIsBackedUpAndCanBeRestored" = "Τα δεδομένα του JAM Vault Authenticator αποθηκεύονται σε ένα αντίγραφο ασφαλείας και μπορούν να ανακτηθούν με την προγραμματισμένη δημιουργία εφεδρικών αντιγράφων της συσκευής σας.";
+"CopyToBitwardenVault" = "Αντιγραφή στην κρύπτη JAM Vault";
 "CreateVerificationCode" = "Δημιουργία κωδικού επαλήθευσης";
 "Data" = "Δεδομένα";
 "DefaultSaveOption" = "Προεπιλεγμένη επιλογή αποθήκευσης";
-"DownloadTheBitwardenApp" = "Λήψη της εφαρμογής Bitwarden";
+"DownloadTheBitwardenApp" = "Λήψη της εφαρμογής JAM Vault";
 "EnsureItsValidJsonAndTryAgain" = "Βεβαιωθείτε ότι είναι έγκυρο JSON και δοκιμάστε ξανά.";
 "FileCouldNotBeProcessed" = "Δεν ήταν δυνατή η επεξεργασία του αρχείου";
 "GetVerificationCodesForAllYourAccounts" = "Λάβετε κωδικούς επαλήθευσης για όλους τους λογαριασμούς σας με επαλήθευση 2 βημάτων.";
@@ -1006,27 +1006,27 @@
 "RequiredInformationIsMissing" = "Λείπουν απαιτούμενες πληροφορίες στο %1$@. Παρακαλώ ελέγξτε το πεδίο και δοκιμάστε ξανά.";
 "RequiredInformationMissing" = "Λείπουν απαιτούμενες πληροφορίες";
 "SaveHere" = "Αποθήκευση εδώ";
-"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Αποθηκεύστε αυτό το κλειδί ελέγχου ταυτότητας εδώ ή προσθέστε το σε μια σύνδεση στο Bitwarden.";
-"SaveToBitwarden" = "Αποθήκευση στο Bitwarden";
+"SaveThisAuthenticatorKeyHereOrAddItToALoginInYourBitwardenApp" = "Αποθηκεύστε αυτό το κλειδί ελέγχου ταυτότητας εδώ ή προσθέστε το σε μια σύνδεση στο JAM Vault.";
+"SaveToBitwarden" = "Αποθήκευση στο JAM Vault";
 "ScanCard" = "Σάρωση κάρτας";
 "PositionYourCardInTheFrameToScanIt" = "Τοποθετήστε την κάρτα σας στο πλαίσιο για σάρωση";
 "EnableCameraPermissionInSettingsToScanYourCard" = "Ενεργοποιήστε την πρόσβαση στην κάμερα στις Ρυθμίσεις για να σαρώσετε την κάρτα σας.";
 "ScanComplete" = "Η σάρωση ολοκληρώθηκε";
 "ScanTheQRCodeInYourSettings" = "Σαρώστε τον κωδικό QR στις ρυθμίσεις επαλήθευσης 2 βημάτων για οποιονδήποτε λογαριασμό.";
-"SecureYourAssetsWithBitwardenAuthenticator" = "Ασφαλίστε τους λογαριασμούς σας με το Bitwarden Authenticator";
+"SecureYourAssetsWithBitwardenAuthenticator" = "Ασφαλίστε τους λογαριασμούς σας με το JAM Vault Authenticator";
 "SetSaveLocallyAsYourDefaultSaveOption" = "Να οριστεί η «Τοπική αποθήκευση» ως προεπιλεγμένη επιλογή αποθήκευσης;";
-"SetSaveToBitwardenAsYourDefaultSaveOption" = "Να οριστεί η «Αποθήκευση στο Bitwarden» ως προεπιλεγμένη επιλογή αποθήκευσης;";
+"SetSaveToBitwardenAsYourDefaultSaveOption" = "Να οριστεί η «Αποθήκευση στο JAM Vault» ως προεπιλεγμένη επιλογή αποθήκευσης;";
 "SignInUsingUniqueCodes" = "Συνδεθείτε με μοναδικούς κωδικούς";
 "Skip" = "Παράλειψη";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Αποθηκεύστε όλες τις συνδέσεις σας και συγχρονίστε απευθείας τους κωδικούς επαλήθευσης με το Authenticator.";
-"SyncWithBrowserDescriptionLong" = "Για να συνδεθείτε στο %1$@, συγχρονίστε το προεπιλεγμένο πρόγραμμα περιήγησής σας με την εφαρμογή Bitwarden για κινητά. Όταν ανοίξει το πρόγραμμα περιήγησής σας, ολοκληρώστε τη σύνδεση αν σας ζητηθεί. Μόλις ολοκληρωθεί ο συγχρονισμός, θα επιστρέψετε σε αυτήν την εφαρμογή.";
-"SyncWithBitwardenApp" = "Συγχρονισμός με την εφαρμογή Bitwarden";
+"SyncWithBrowserDescriptionLong" = "Για να συνδεθείτε στο %1$@, συγχρονίστε το προεπιλεγμένο πρόγραμμα περιήγησής σας με την εφαρμογή JAM Vault για κινητά. Όταν ανοίξει το πρόγραμμα περιήγησής σας, ολοκληρώστε τη σύνδεση αν σας ζητηθεί. Μόλις ολοκληρωθεί ο συγχρονισμός, θα επιστρέψετε σε αυτήν την εφαρμογή.";
+"SyncWithBitwardenApp" = "Συγχρονισμός με την εφαρμογή JAM Vault";
 "SyncWithBrowser" = "Συγχρονισμός με πρόγραμμα περιήγησης";
-"SyncWithTheBitwardenApp" = "Συγχρονισμός με την εφαρμογή Bitwarden";
+"SyncWithTheBitwardenApp" = "Συγχρονισμός με την εφαρμογή JAM Vault";
 "TakeMeToTheAppSettings" = "Μετάβαση στις ρυθμίσεις της εφαρμογής";
 "TheDataFormatProvidedDoesntMatchWhatsExpected" = "Η μορφή δεδομένων που παρέχεται δεν ταιριάζει με την αναμενόμενη. Παρακαλώ ελέγξτε το αρχείο σας και βεβαιωθείτε ότι χρησιμοποιούνται οι σωστοί τύποι δεδομένων.";
-"UnableToSyncCodesFromTheBitwardenApp" = "Δεν είναι δυνατός ο συγχρονισμός κωδικών από το Bitwarden. Βεβαιωθείτε ότι έχουν ενημερωθεί και οι δύο εφαρμογές. Μπορείτε ακόμα να αποκτήσετε πρόσβαση στους υπάρχοντες κωδικούς σας στο Bitwarden.";
+"UnableToSyncCodesFromTheBitwardenApp" = "Δεν είναι δυνατός ο συγχρονισμός κωδικών από το JAM Vault. Βεβαιωθείτε ότι έχουν ενημερωθεί και οι δύο εφαρμογές. Μπορείτε ακόμα να αποκτήσετε πρόσβαση στους υπάρχοντες κωδικούς σας στο JAM Vault.";
 "UnexpectedDataFormat" = "Μη αναμενόμενη μορφή δεδομένων";
 "UseYourDeviceCameraToScanCodes" = "Χρησιμοποιήστε την κάμερα της συσκευής σας για τη σάρωση κωδικών";
 "VerificationCodeAdded" = "Προστέθηκε κωδικός επαλήθευσης";
@@ -1036,7 +1036,7 @@
 "SelectAccount" = "Επιλογή λογαριασμού";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Λογαριασμοί";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το Bitwarden αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Ο έλεγχος αντιστοίχισης URI καθορίζει τον τρόπο με τον οποίο το JAM Vault αναγνωρίζει προτάσεις αυτόματης συμπλήρωσης.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "Το «Ξεκινά με» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "Η «Κανονική έκφραση» είναι μια επιλογή για προχωρημένους με αυξημένο κίνδυνο έκθεσης διαπιστευτηρίων αν χρησιμοποιηθεί λανθασμένα.";
 "StartsWithAdvanced" = "Ξεκινά με (για προχωρημένους)";
@@ -1063,7 +1063,7 @@
 "ContactYourAdminToRegainAccess" = "Επικοινωνήστε με τον διαχειριστή σας για να ανακτήσετε την πρόσβαση.";
 "LeaveX" = "Αποχώρηση από %1$@";
 "YouLeftTheOrganization" = "Αποχωρήσατε από τον οργανισμό";
-"ItemTransferRequiresMainAppDescriptionLong" = "Ένας οργανισμός ζητά την κυριότητα των προσωπικών σας αντικειμένων. Ανοίξτε την κύρια εφαρμογή Bitwarden για να εξετάσετε και να ολοκληρώσετε αυτό το αίτημα.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Ένας οργανισμός ζητά την κυριότητα των προσωπικών σας αντικειμένων. Ανοίξτε την κύρια εφαρμογή JAM Vault για να εξετάσετε και να ολοκληρώσετε αυτό το αίτημα.";
 "ThisSettingIsManagedByYourOrganization" = "Αυτή η ρύθμιση διαχειρίζεται από τον οργανισμό σας.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Ο οργανισμός σας έχει ορίσει τον μέγιστο χρόνο λήξης συνεδρίας σε %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Ο οργανισμός σας έχει ορίσει τον προεπιλεγμένο χρόνο λήξης συνεδρίας σε ποτέ.";
@@ -1123,7 +1123,7 @@
 "MasterPasswordUnlockCleared" = "Το masterPasswordUnlock εκκαθαρίστηκε.";
 "SsoCookiesCleared" = "Τα cookies SSO εκκαθαρίστηκαν";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Το αίτημά σας διακόπηκε επειδή η εφαρμογή χρειάστηκε να επαναληφθεί ο έλεγχος ταυτότητας. Παρακαλώ δοκιμάστε ξανά.";
-"AutofillWithBitwardenDescriptionLong" = "Το Bitwarden μπορεί να προτείνει τους κωδικούς πρόσβασής σας και άλλα διαπιστευτήρια όταν συνδέεστε σε εφαρμογές και ιστοσελίδες.";
+"AutofillWithBitwardenDescriptionLong" = "Το JAM Vault μπορεί να προτείνει τους κωδικούς πρόσβασής σας και άλλα διαπιστευτήρια όταν συνδέεστε σε εφαρμογές και ιστοσελίδες.";
 "LearnMoreAboutAutofill" = "Μάθετε περισσότερα για την αυτόματη συμπλήρωση";
 "TurnOnNow" = "Ενεργοποίηση τώρα";
 "AcceptTransfer" = "Αποδοχή μεταφοράς";
@@ -1319,7 +1319,7 @@
 /* Navigation title of the Premium trial welcome sheet. */
 "FreePremiumTrial" = "Free Premium Trial";
 /* Headline on the Premium trial welcome sheet. */
-"WelcomeToYourFreeBitwardenVault" = "Welcome to your free Bitwarden vault";
+"WelcomeToYourFreeBitwardenVault" = "Welcome to your free JAM Vault";
 /* Benefit listed on the Premium trial welcome sheet: archiving items instead of deleting them. */
 "ArchiveItemsYouDontNeedWithoutDeletingThem" = "Archive items you don’t need without deleting them";
 /* Message on the import card shown in an empty vault during a Premium trial, prompting the user to add items. */
@@ -1333,7 +1333,7 @@
 /* Message on the Premium trial screen where Premium can't be purchased in the app. %1$@ is the date the trial ends, e.g. "January 2, 2027". */
 "YourFreeTrialEndsOnXAndYourItemsStayDescriptionLong" = "Your free trial ends on %1$@. Then you’ll switch to the Free plan, and your items stay in your vault.";
 /* Message on the Premium trial screen where Premium can't be purchased in the app. */
-"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the Bitwarden web app.";
+"ToKeepPremiumAfterYourTrialDescriptionLong" = "To keep Premium after your trial, upgrade in the JAM Vault web app.";
 /* Label for the date a Premium trial started. */
 "TrialStarted" = "Trial started";
 /* Label for the yearly price of Premium. */
@@ -1355,15 +1355,15 @@
 /* Monthly price of Premium in the Premium trial last-day alert. %1$@ is the price, e.g. "$1.65". */
 "XPerMonthCancelAnytime" = "%1$@ / month, cancel anytime.";
 /* Message of the Premium trial last-day alert where Premium can't be purchased in the app. */
-"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the Bitwarden web app.";
+"WhenYourTrialEndsYoullSwitchToTheFreePlanDescriptionLong" = "When your trial ends, you’ll switch to the Free plan. To keep Premium, upgrade in the JAM Vault web app.";
 /* Label next to the date a Premium trial ended, e.g. "Trial ended    January 2, 2027". */
 "TrialEnded" = "Trial ended";
 /* Subtitle of the Plan row in Settings after a Premium trial has ended. The two parts are separated by a middle dot, e.g. "Trial ended · Free plan". */
 "TrialEndedFreePlan" = "Trial ended · Free plan";
 /* Message on the Premium trial screen after the trial has ended. */
-"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the Bitwarden Free plan.";
+"YouCanStillUpgradeToKeepUsingThePremiumFeaturesDescriptionLong" = "You can still upgrade to keep using the Premium features you love, or downgrade to the JAM Vault Free plan.";
 /* Message on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
-"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the Bitwarden web app to keep using the Premium features you love, or continue on the Free plan.";
+"YouCanUpgradeInTheBitwardenWebAppDescriptionLong" = "You can upgrade in the JAM Vault web app to keep using the Premium features you love, or continue on the Free plan.";
 /* Button on the Premium trial screen after the trial has ended. Tapping it moves the user to the Free plan. */
 "DowngradeToFree" = "Downgrade to Free";
 /* Button on the Premium trial screen after the trial has ended, where Premium can't be purchased in the app. */
@@ -1375,14 +1375,14 @@
 /* Second paragraph of the alert shown after the user stays on the Free plan. "Settings" is the Settings tab and "Plan" is a row in it, both as named elsewhere in the app. */
 "ToUpgradeGoToSettingsAndSelectPlan" = "To upgrade, go to Settings and select Plan.";
 /* Message of the alert shown after the user stays on the Free plan, where Premium can't be purchased in the app. */
-"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the Bitwarden web app to pick up where you left off.";
+"NothingWasDeletedUpgradeInTheBitwardenWebAppDescriptionLong" = "Nothing was deleted. Your Premium data is just paused. Upgrade anytime in the JAM Vault web app to pick up where you left off.";
 /* Label for a login URI row that pairs the login with an app on the Bitwarden desktop app, shown above the app's name. */
 "DesktopApp" = "Εφαρμογή υπολογιστή";
 /* Shown in place of the app name for a login URI that looks like a desktop app pairing but can't be read. */
 "InvalidAppPairing" = "Μη έγκυρη σύζευξη εφαρμογής";
 /* Footer below a login's autofill options when the login is paired with a desktop app. The argument is a URL for the "Learn more" link. Keep the markdown link syntax. */
-"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Η αυτόματη συμπλήρωση σε εφαρμογές υπολογιστή μπορεί να χρησιμοποιηθεί μόνο στην εφαρμογή Bitwarden για υπολογιστές. [Μάθετε περισσότερα](%1$@)";
+"DesktopAppAutofillCanOnlyBeUsedDescriptionLong" = "Η αυτόματη συμπλήρωση σε εφαρμογές υπολογιστή μπορεί να χρησιμοποιηθεί μόνο στην εφαρμογή JAM Vault για υπολογιστές. [Μάθετε περισσότερα](%1$@)";
 /* Accessibility label for the button that removes a desktop app pairing from a login. The argument is the app's name. */
 "RemoveDesktopAppX" = "Αφαίρεση εφαρμογής υπολογιστή %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
-"ThisPairingCantBeReadDescriptionLong" = "Δεν είναι δυνατή η ανάγνωση αυτής της σύζευξης. Αφαιρέστε την και, στη συνέχεια, κάντε ξανά σύζευξη της εφαρμογής στην εφαρμογή Bitwarden για υπολογιστές.";
+"ThisPairingCantBeReadDescriptionLong" = "Δεν είναι δυνατή η ανάγνωση αυτής της σύζευξης. Αφαιρέστε την και, στη συνέχεια, κάντε ξανά σύζευξη της εφαρμογής στην εφαρμογή JAM Vault για υπολογιστές.";

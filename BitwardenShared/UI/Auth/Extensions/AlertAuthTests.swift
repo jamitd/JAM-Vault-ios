@@ -199,12 +199,12 @@ class AlertAuthTests: BitwardenTestCase { // swiftlint:disable:this type_body_le
 
     /// `encryptionKeyMigrationRequiredAlert()` returns an alert notifying the user that they need to visit web vault.
     func test_encryptionKeyMigrationRequiredAlert() {
-        let subject = Alert.encryptionKeyMigrationRequiredAlert(environmentUrl: "bitwarden.com")
+        let subject = Alert.encryptionKeyMigrationRequiredAlert(environmentUrl: "jamitd.co.uk")
 
         XCTAssertEqual(subject.title, Localizations.anErrorHasOccurred)
         XCTAssertEqual(
             subject.message,
-            Localizations.thisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden("bitwarden.com"),
+            Localizations.thisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden("jamitd.co.uk"),
         )
         XCTAssertEqual(subject.alertActions.count, 1)
         XCTAssertEqual(subject.alertActions[0].title, Localizations.ok)
@@ -355,7 +355,7 @@ class AlertAuthTests: BitwardenTestCase { // swiftlint:disable:this type_body_le
         XCTAssertEqual(subject.title, Localizations.removeAccount)
         XCTAssertEqual(
             subject.message,
-            Localizations.removeAccountConfirmation + "\n\n" + "user@bitwarden.com\nvault.bitwarden.com",
+            Localizations.removeAccountConfirmation + "\n\n" + "user@bitwarden.com\nvault.jamitd.co.uk",
         )
         XCTAssertEqual(subject.preferredStyle, .alert)
         XCTAssertEqual(subject.alertActions.count, 2)
@@ -435,10 +435,10 @@ class AlertAuthTests: BitwardenTestCase { // swiftlint:disable:this type_body_le
 
     /// `registrationDisabled(serverURL:)` builds the correct alert with the server URL in the message.
     func test_registrationDisabled() async throws {
-        let subject = Alert.registrationDisabled(serverURL: "bitwarden.com")
+        let subject = Alert.registrationDisabled(serverURL: "jamitd.co.uk")
 
         XCTAssertEqual(subject.title, Localizations.accountCreationRestricted)
-        XCTAssertEqual(subject.message, "bitwarden.com only allows invited users to create accounts.")
+        XCTAssertEqual(subject.message, "jamitd.co.uk only allows invited users to create accounts.")
         XCTAssertEqual(subject.alertActions.count, 1)
         XCTAssertEqual(subject.alertActions[0].title, Localizations.ok)
     }
