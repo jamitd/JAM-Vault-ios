@@ -7,7 +7,7 @@ import BitwardenKit
 /// needs to be acquired before doing the import.
 ///
 enum ImportFormatType: Menuable {
-    /// A JSON exported from Bitwarden
+    /// A JSON exported from Bitwarden or JAM Vault, which share the same format
     case bitwardenJson
 
     /// A QR code containing protobuf-encoded data exported from Google
@@ -55,7 +55,7 @@ enum ImportFormatType: Menuable {
     var localizedName: String {
         switch self {
         case .bitwardenJson:
-            "Authenticator Export (JSON)"
+            "Bitwarden / JAM Vault (JSON)"
         case .googleQr:
             "Google Authenticator (QR code)"
         case .lastpassJson:
