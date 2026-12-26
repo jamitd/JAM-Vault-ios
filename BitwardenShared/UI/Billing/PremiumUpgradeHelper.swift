@@ -33,7 +33,8 @@ extension VaultRoute: PremiumUpgradeRoute {}
 ///
 protocol PremiumUpgradeHelper { // sourcery: AutoMockable
     /// Navigates to the Premium upgrade screen. Shows the upgrade pending alert instead if an upgrade
-    /// is already pending, or opens the web vault upgrade URL if in-app upgrade isn't available.
+    /// is already pending, or an alert saying plans can't be bought in the app if in-app upgrade
+    /// isn't available.
     ///
     /// - Parameters:
     ///   - onConfirmed: An optional closure called when the upgrade is confirmed.
@@ -67,7 +68,6 @@ class DefaultPremiumUpgradeHelper<Route: PremiumUpgradeRoute, Event>: PremiumUpg
 
     typealias Services = HasBillingRepository
         & HasBillingService
-        & HasEnvironmentService
 
     // MARK: Private Properties
 
@@ -91,9 +91,6 @@ class DefaultPremiumUpgradeHelper<Route: PremiumUpgradeRoute, Event>: PremiumUpg
     /// The services used by this helper.
     private let services: Services
 
-    /// A closure called to open a URL (used for the web-based upgrade fallback).
-    private let setURL: (URL) -> Void
-
     // MARK: Initialization
 
     /// Creates a new `DefaultPremiumUpgradeHelper`.
@@ -101,18 +98,15 @@ class DefaultPremiumUpgradeHelper<Route: PremiumUpgradeRoute, Event>: PremiumUpg
     /// - Parameters:
     ///   - services: The services used by this helper.
     ///   - coordinator: The coordinator used for navigation.
-    ///   - setURL: Opens a URL (used for the web-based upgrade fallback).
     ///   - onPendingDismiss: Called when a pending upgrade is dismissed, before the pending alert.
     ///
     init(
         services: Services,
         coordinator: any Coordinator<Route, Event>,
-        setURL: @escaping (URL) -> Void,
         onPendingDismiss: (() -> Void)? = nil,
     ) {
         self.services = services
         self.coordinator = coordinator
-        self.setURL = setURL
         self.onPendingDismiss = onPendingDismiss
     }
 
@@ -120,7 +114,7 @@ class DefaultPremiumUpgradeHelper<Route: PremiumUpgradeRoute, Event>: PremiumUpg
 
     func navigateToPremiumUpgrade(onConfirmed: (() async -> Void)? = nil) async {
         guard await services.billingRepository.isInAppUpgradeAvailable() else {
-            setURL(services.environmentService.upgradeToPremiumURL)
+            coordinator.showAlert(.plansNotSoldInApp())
             return
         }
         await startInAppPremiumUpgrade(onConfirmed: onConfirmed)

@@ -141,7 +141,6 @@ final class AddEditItemProcessor: StateProcessor<// swiftlint:disable:this type_
     lazy var premiumUpgradeHelper: PremiumUpgradeHelper = DefaultPremiumUpgradeHelper(
         services: services,
         coordinator: coordinator,
-        setURL: { [weak self] url in self?.state.url = url },
     )
 
     /// The services required by this processor.

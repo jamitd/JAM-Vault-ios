@@ -1388,3 +1388,5 @@
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
 "ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.";
+"PlansArentSoldInTheApp" = "Plans aren’t sold in the app";
+"JamVaultPlansCantBeBoughtInThisAppDescriptionLong" = "JAM Vault plans can’t be bought in this app.";

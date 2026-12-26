@@ -37,7 +37,6 @@ class AddEditSendItemProcessor: // swiftlint:disable:this type_body_length
     lazy var premiumUpgradeHelper: PremiumUpgradeHelper = DefaultPremiumUpgradeHelper(
         services: services,
         coordinator: coordinator,
-        setURL: { [weak self] url in self?.state.url = url },
     )
 
     /// The services required by this processor.

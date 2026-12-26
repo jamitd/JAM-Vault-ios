@@ -20,7 +20,6 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
     let billingRepository: MockBillingRepository
     let billingService: MockBillingService
     let coordinator: MockCoordinator<VaultRoute, AuthAction>
-    let environmentService: MockEnvironmentService
 
     // MARK: Initialization
 
@@ -29,7 +28,6 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
         billingService = MockBillingService()
         billingService.premiumUpgradeLifecycleStateReturnValue = .notPremium
         coordinator = MockCoordinator()
-        environmentService = MockEnvironmentService.withDefaults()
     }
 
     // MARK: Helpers
@@ -41,10 +39,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { _ in },
             onPendingDismiss: onPendingDismiss,
         )
     }
@@ -58,43 +54,36 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
         billingRepository.isInAppUpgradeAvailableReturnValue = true
         let statusSubject = PassthroughSubject<PremiumCheckoutStatus, Never>()
         billingService.premiumCheckoutStatusPublisherReturnValue = statusSubject.eraseToAnyPublisher()
-        var capturedURL: URL?
         let subject = DefaultPremiumUpgradeHelper(
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { capturedURL = $0 },
         )
 
         await subject.navigateToPremiumUpgrade()
 
         #expect(coordinator.routes.last == .premiumUpgrade)
-        #expect(capturedURL == nil)
     }
 
-    /// `navigateToPremiumUpgrade(onConfirmed:)` sets the URL to the web fallback when in-app
-    /// upgrade is not available.
+    /// `navigateToPremiumUpgrade(onConfirmed:)` shows the plans not sold in app alert when
+    /// in-app upgrade is not available.
     @Test
     func navigateToPremiumUpgrade_inAppNotAvailable() async {
         billingRepository.isInAppUpgradeAvailableReturnValue = false
-        var capturedURL: URL?
         let subject = DefaultPremiumUpgradeHelper(
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { capturedURL = $0 },
         )
 
         await subject.navigateToPremiumUpgrade()
 
-        #expect(capturedURL == environmentService.upgradeToPremiumURL)
-        #expect(coordinator.routes.last != .premiumUpgrade)
+        #expect(coordinator.alertShown == [.plansNotSoldInApp()])
+        #expect(coordinator.routes.isEmpty)
     }
 
     // MARK: Tests — startInAppPremiumUpgrade
@@ -109,10 +98,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { _ in },
         )
 
         await subject.startInAppPremiumUpgrade()
@@ -148,10 +135,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: otherCoordinator.asAnyCoordinator(),
-            setURL: { _ in },
         )
         let subject = makeSubject()
         await subject.startInAppPremiumUpgrade()
@@ -176,10 +161,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: otherCoordinator.asAnyCoordinator(),
-            setURL: { _ in },
         )
         let subject = makeSubject()
         await subject.startInAppPremiumUpgrade()
@@ -309,10 +292,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { _ in },
         )
         await subject.navigateToPremiumUpgrade()
         let routeCountBeforeSend = coordinator.routes.count
@@ -336,10 +317,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { _ in },
         )
         await subject.navigateToPremiumUpgrade(onConfirmed: {
             onConfirmedCalled = true
@@ -408,10 +387,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { _ in },
         )
         await subject.navigateToPremiumUpgrade()
 
@@ -522,10 +499,8 @@ struct PremiumUpgradeHelperTests { // swiftlint:disable:this type_body_length
             services: ServiceContainer.withMocks(
                 billingRepository: billingRepository,
                 billingService: billingService,
-                environmentService: environmentService,
             ),
             coordinator: coordinator.asAnyCoordinator(),
-            setURL: { _ in },
         )
         await subject.navigateToPremiumUpgrade()
         let routeCountBeforeSend = coordinator.routes.count

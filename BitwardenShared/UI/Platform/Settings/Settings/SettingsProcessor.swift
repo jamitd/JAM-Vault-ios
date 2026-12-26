@@ -45,7 +45,6 @@ final class SettingsProcessor: StateProcessor<SettingsState, SettingsAction, Set
     lazy var premiumUpgradeHelper: PremiumUpgradeHelper = DefaultPremiumUpgradeHelper(
         services: services,
         coordinator: coordinator,
-        setURL: { [weak self] url in self?.state.url = url },
     )
 
     /// The services used by this processor.

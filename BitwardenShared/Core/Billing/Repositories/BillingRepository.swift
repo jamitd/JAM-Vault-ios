@@ -9,8 +9,9 @@ import Foundation
 protocol BillingRepository { // sourcery: AutoMockable
     /// Returns `true` when the in-app Premium upgrade path is available on this device.
     ///
-    /// Only checks the App Store storefront. It does not check the user's Premium
-    /// status, account age, or vault size -- callers that need those checks must do so separately.
+    /// Only checks whether plans are sold in the app and the App Store storefront. It does not check
+    /// the user's Premium status, account age, or vault size -- callers that need those checks must
+    /// do so separately.
     ///
     /// - Returns: Whether the in-app Premium upgrade path is available.
     ///
@@ -55,6 +56,9 @@ class DefaultBillingRepository: BillingRepository {
     /// The service used by the application to report non-fatal errors.
     private let errorReporter: ErrorReporter
 
+    /// Whether plans are sold in the app. JAM Vault doesn't sell plans in the app.
+    private let isInAppPurchaseEnabled: Bool
+
     /// The service used to determine whether an account has access to Premium features.
     private let premiumStatusService: PremiumStatusService
 
@@ -76,6 +80,7 @@ class DefaultBillingRepository: BillingRepository {
     ///   - billingService: The service used by the application to manage billing operations.
     ///   - billingStateService: The service used to manage the app's billing state.
     ///   - errorReporter: The service used by the application to report non-fatal errors.
+    ///   - isInAppPurchaseEnabled: Whether plans are sold in the app. Defaults to `false`.
     ///   - premiumStatusService: The service used to determine whether an account has access to Premium features.
     ///   - storefrontService: The service used to retrieve App Store storefront information.
     ///   - timeProvider: The service used to get the present time.
@@ -86,6 +91,7 @@ class DefaultBillingRepository: BillingRepository {
         billingService: BillingService,
         billingStateService: BillingStateService,
         errorReporter: ErrorReporter,
+        isInAppPurchaseEnabled: Bool = false,
         premiumStatusService: PremiumStatusService,
         storefrontService: StorefrontService,
         timeProvider: TimeProvider,
@@ -95,6 +101,7 @@ class DefaultBillingRepository: BillingRepository {
         self.billingService = billingService
         self.billingStateService = billingStateService
         self.errorReporter = errorReporter
+        self.isInAppPurchaseEnabled = isInAppPurchaseEnabled
         self.premiumStatusService = premiumStatusService
         self.storefrontService = storefrontService
         self.timeProvider = timeProvider
@@ -104,7 +111,8 @@ class DefaultBillingRepository: BillingRepository {
     // MARK: Methods
 
     func isInAppUpgradeAvailable() async -> Bool {
-        await storefrontService.isUSStorefront()
+        guard isInAppPurchaseEnabled else { return false }
+        return await storefrontService.isUSStorefront()
     }
 
     func isInAppUpgradeAvailableOutsideSelfHosted() async -> Bool {

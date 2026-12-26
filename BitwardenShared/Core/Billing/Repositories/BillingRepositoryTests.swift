@@ -39,6 +39,7 @@ struct BillingRepositoryTests {
             billingService: billingService,
             billingStateService: billingStateService,
             errorReporter: errorReporter,
+            isInAppPurchaseEnabled: true,
             premiumStatusService: premiumStatusService,
             storefrontService: storefrontService,
             timeProvider: timeProvider,
@@ -47,6 +48,27 @@ struct BillingRepositoryTests {
     }
 
     // MARK: Tests
+
+    /// `isInAppUpgradeAvailable()` returns `false` by default, even in the US storefront, because plans
+    /// aren't sold in the app.
+    @Test
+    func isInAppUpgradeAvailable_notSoldInApp() async {
+        storefrontService.isUSStorefrontReturnValue = true
+        let subject = DefaultBillingRepository(
+            activeAccountStateProvider: activeAccountStateProvider,
+            billingService: billingService,
+            billingStateService: billingStateService,
+            errorReporter: errorReporter,
+            premiumStatusService: premiumStatusService,
+            storefrontService: storefrontService,
+            timeProvider: timeProvider,
+            vaultRepository: vaultRepository,
+        )
+
+        let result = await subject.isInAppUpgradeAvailable()
+
+        #expect(!result)
+    }
 
     /// `isInAppUpgradeAvailable()` returns `true` only when the storefront is US.
     @Test(arguments: [

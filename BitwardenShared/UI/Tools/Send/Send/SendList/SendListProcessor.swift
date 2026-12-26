@@ -29,7 +29,6 @@ final class SendListProcessor: StateProcessor<SendListState, SendListAction, Sen
     lazy var premiumUpgradeHelper: PremiumUpgradeHelper = DefaultPremiumUpgradeHelper(
         services: services,
         coordinator: coordinator,
-        setURL: { [weak self] url in self?.state.infoUrl = url },
     )
 
     /// The services required by this processor.
