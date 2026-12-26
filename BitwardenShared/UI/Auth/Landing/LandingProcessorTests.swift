@@ -1485,6 +1485,19 @@ class LandingProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_
         XCTAssertTrue(coordinator.routes.contains(.dismiss))
     }
 
+    /// `receive(_:)` with `.legalNoticesTapped` navigates to the legal notices.
+    @MainActor
+    func test_receive_legalNoticesTapped() {
+        subject.receive(.legalNoticesTapped)
+        XCTAssertEqual(coordinator.routes.last, .legalNotices)
+    }
+
+    /// `init` sets the app version shown under the legal notices button.
+    @MainActor
+    func test_init_version() {
+        XCTAssertEqual(subject.state.version, "1.0 (1)")
+    }
+
     /// `receive(_:)` with `.showPreLoginSettings` requests the coordinator navigate to the
     /// pre-login settings.
     @MainActor

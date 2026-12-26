@@ -10,7 +10,8 @@ import SwiftUI
 class LandingProcessor: StateProcessor<LandingState, LandingAction, LandingEffect> {
     // MARK: Types
 
-    typealias Services = HasAppSettingsStore
+    typealias Services = HasAppInfoService
+        & HasAppSettingsStore
         & HasAuthRepository
         & HasConfigService
         & HasEnvironmentService
@@ -59,6 +60,7 @@ class LandingProcessor: StateProcessor<LandingState, LandingAction, LandingEffec
             state.email = rememberedEmail ?? ""
             state.isRememberMeOn = rememberedEmail != nil
         }
+        state.version = services.appInfoService.versionString
         super.init(state: state)
 
         // Extract locals so `self` is never read through inside the Task body.
@@ -117,6 +119,8 @@ class LandingProcessor: StateProcessor<LandingState, LandingAction, LandingEffec
             coordinator.navigate(to: .startRegistration, context: self)
         case let .emailChanged(newValue):
             state.email = newValue
+        case .legalNoticesTapped:
+            coordinator.navigate(to: .legalNotices)
         case let .profileSwitcher(profileAction):
             handleProfileSwitcherAction(profileAction)
         case let .rememberMeChanged(newValue):

@@ -337,6 +337,13 @@ class SettingsProcessorTests: BitwardenTestCase { // swiftlint:disable:this type
         XCTAssertEqual(coordinator.routes.last, .exportItems)
     }
 
+    /// `receive(_:)` with `.legalNoticesTapped` navigates to the legal notices.
+    @MainActor
+    func test_receive_legalNoticesTapped() {
+        subject.receive(.legalNoticesTapped)
+        XCTAssertEqual(coordinator.routes.last, .legalNotices)
+    }
+
     /// `receive(_:)` with action `.flightRecorder(.viewLogsTapped)` navigates to the view flight
     /// recorder logs screen.
     @MainActor

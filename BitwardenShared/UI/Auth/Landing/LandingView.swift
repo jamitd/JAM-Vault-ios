@@ -164,10 +164,32 @@ struct LandingView: View {
             .accessibilityIdentifier("AppSettingsButton")
             .buttonStyle(.bitwardenBorderless)
             .frame(maxWidth: .infinity, alignment: .center)
+
+            legalFooter
         }
         // Without an explicit container, a disabled Continue button prevents Full Keyboard Access
         // from navigating to the buttons below it.
         .accessibilityElement(children: .contain)
+    }
+
+    /// The company name, a link to the legal notices, and the app version.
+    private var legalFooter: some View {
+        VStack(spacing: 4) {
+            HStack(spacing: 4) {
+                Text("JAM IT & Design Ltd ·")
+                    .foregroundColor(SharedAsset.Colors.textSecondary.swiftUIColor)
+                Button(Localizations.legalNotices) {
+                    store.send(.legalNoticesTapped)
+                }
+                .accessibilityIdentifier("LegalNoticesButton")
+                .foregroundColor(SharedAsset.Colors.textInteraction.swiftUIColor)
+            }
+
+            Text(store.state.version)
+                .foregroundColor(SharedAsset.Colors.textSecondary.swiftUIColor)
+        }
+        .styleGuide(.footnote)
+        .frame(maxWidth: .infinity)
     }
 }
 

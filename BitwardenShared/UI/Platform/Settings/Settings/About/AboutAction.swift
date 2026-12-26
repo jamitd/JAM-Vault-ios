@@ -20,6 +20,9 @@ enum AboutAction: Equatable {
     /// The learn about organizations button was tapped.
     case learnAboutOrganizationsTapped
 
+    /// The legal notices button was tapped.
+    case legalNoticesTapped
+
     /// The privacy policy button was tapped.
     case privacyPolicyTapped
 

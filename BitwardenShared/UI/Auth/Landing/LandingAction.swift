@@ -10,6 +10,9 @@ enum LandingAction: Equatable {
     /// The value for the email was changed.
     case emailChanged(String)
 
+    /// The legal notices button was tapped.
+    case legalNoticesTapped
+
     /// A forwarded profile switcher action.
     case profileSwitcher(ProfileSwitcherAction)
 

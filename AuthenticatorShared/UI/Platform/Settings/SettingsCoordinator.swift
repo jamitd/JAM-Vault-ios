@@ -94,6 +94,8 @@ final class SettingsCoordinator: Coordinator, HasStackNavigator {
         case let .importItemsFileSelection(route):
             guard let delegate = context as? FileSelectionDelegate else { return }
             showImportItemsFileSelection(route: route, delegate: delegate)
+        case .legalNotices:
+            showLegalNotices()
         case let .selectLanguage(currentLanguage: currentLanguage):
             showSelectLanguage(currentLanguage: currentLanguage, delegate: context as? SelectLanguageDelegate)
         case .settings:
@@ -186,6 +188,14 @@ final class SettingsCoordinator: Coordinator, HasStackNavigator {
 
         await coordinator.handleEvent(.showScanCode, context: self)
         stackNavigator?.present(navigationController)
+    }
+
+    /// Shows the legal notices screen.
+    ///
+    private func showLegalNotices() {
+        let viewController = UIHostingController(rootView: LegalNoticesView())
+        viewController.navigationItem.largeTitleDisplayMode = .never
+        stackNavigator?.push(viewController, navigationTitle: Localizations.legalNotices)
     }
 
     /// Shows the select language screen.

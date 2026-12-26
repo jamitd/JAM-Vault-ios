@@ -153,6 +153,13 @@ class AboutProcessorTests: BitwardenTestCase {
         XCTAssertNil(subject.state.flightRecorderState.activeLog)
     }
 
+    /// `receive(_:)` with `.legalNoticesTapped` navigates to the legal notices.
+    @MainActor
+    func test_receive_legalNoticesTapped() {
+        subject.receive(.legalNoticesTapped)
+        XCTAssertEqual(coordinator.routes.last, .legalNotices)
+    }
+
     /// `receive(_:)` with `.clearAppReviewURL` clears the app review URL in the state.
     @MainActor
     func test_receive_clearAppReviewURL() {

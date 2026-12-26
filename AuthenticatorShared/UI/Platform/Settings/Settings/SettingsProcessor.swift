@@ -117,6 +117,8 @@ final class SettingsProcessor: StateProcessor<SettingsState, SettingsAction, Set
             coordinator.navigate(to: .importItems)
         case .languageTapped:
             coordinator.navigate(to: .selectLanguage(currentLanguage: state.currentLanguage), context: self)
+        case .legalNoticesTapped:
+            coordinator.navigate(to: .legalNotices)
         case .privacyPolicyTapped:
             coordinator.showAlert(.privacyPolicyAlert {
                 self.state.url = ExternalLinksConstants.privacyPolicy
