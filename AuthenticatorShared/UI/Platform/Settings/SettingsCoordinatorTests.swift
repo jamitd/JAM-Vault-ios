@@ -59,6 +59,16 @@ class SettingsCoordinatorTests: BitwardenTestCase {
         XCTAssertEqual(action.type, .dismissed)
     }
 
+    /// `navigate(to:)` with `.legalNotices` pushes the legal notices view onto the stack navigator.
+    @MainActor
+    func test_navigateTo_legalNotices() throws {
+        subject.navigate(to: .legalNotices)
+
+        let action = try XCTUnwrap(stackNavigator.actions.last)
+        XCTAssertEqual(action.type, .pushed)
+        XCTAssertTrue(action.view is UIHostingController<LegalNoticesView>)
+    }
+
     /// `navigate(to:)` with `.exportItems` presents the export vault view.
     @MainActor
     func test_navigateTo_exportVault() throws {

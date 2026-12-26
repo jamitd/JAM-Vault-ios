@@ -20,6 +20,9 @@ public enum SettingsRoute: Equatable, Hashable {
     /// A route to the import file selection
     case importItemsFileSelection(route: FileSelectionRoute)
 
+    /// A route to the legal notices screen.
+    case legalNotices
+
     /// A route to view the select language view.
     ///
     /// - Parameter currentLanguage: The currently selected language option.

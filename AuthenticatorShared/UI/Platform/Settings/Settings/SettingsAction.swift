@@ -30,6 +30,9 @@ enum SettingsAction: Equatable {
     /// The language option was tapped.
     case languageTapped
 
+    /// The legal notices button was tapped.
+    case legalNoticesTapped
+
     /// The privacy policy button was tapped.
     case privacyPolicyTapped
 

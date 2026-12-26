@@ -30,6 +30,9 @@ struct LandingState: Equatable {
     /// A toast message to show in the view.
     var toast: Toast?
 
+    /// The version of the app.
+    var version = ""
+
     // MARK: Initialization
 
     /// Creates a new `LandingState`.

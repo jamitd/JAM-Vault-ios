@@ -1388,3 +1388,11 @@
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
 "ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.";
+"LegalNotices" = "Legal notices";
+"LegalNoticesModifiedDescriptionLong" = "JAM Vault is a modified version of Bitwarden’s open source software, first changed by JAM IT & Design Ltd on 26 December 2026. JAM IT & Design Ltd is not affiliated with or endorsed by Bitwarden Inc.";
+"LegalNoticesNoWarrantyDescriptionLong" = "This software comes with no warranty, to the extent permitted by law, except where a warranty has been agreed with you in writing.";
+"LegalNoticesLicenseDescriptionLong" = "You can copy, change and share this software under the terms of the GNU General Public License, version 3.";
+"LegalNoticesSourceCodeDescriptionLong" = "You can get the source code free of charge. The server is covered by the GNU Affero General Public License, version 3.";
+"ReadTheGNUGeneralPublicLicense" = "Read the GNU General Public License";
+"SourceCodeForThisApp" = "Source code for this app";
+"SourceCodeForTheServer" = "Source code for the server";

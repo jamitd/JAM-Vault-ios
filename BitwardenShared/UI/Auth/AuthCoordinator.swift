@@ -46,6 +46,7 @@ final class AuthCoordinator: NSObject, // swiftlint:disable:this type_body_lengt
 
     typealias Services = HasAccountAPIService
         & HasAppIDService
+        & HasAppInfoService
         & HasAppSettingsStore
         & HasApplication
         & HasAuthAPIService
@@ -205,6 +206,8 @@ final class AuthCoordinator: NSObject, // swiftlint:disable:this type_body_lengt
             showLanding()
         case let .landingSoftLoggedOut(email):
             showLanding(email: email)
+        case .legalNotices:
+            showLegalNotices()
         case let .login(username, isNewAccount):
             showLogin(username, isNewAccount: isNewAccount)
         case let .showLoginDecryptionOptions(organizationIdentifier):
@@ -601,6 +604,14 @@ final class AuthCoordinator: NSObject, // swiftlint:disable:this type_body_lengt
         let store = Store(processor: processor)
         let view = MasterPasswordGuidanceView(store: store)
         stackNavigator?.present(view)
+    }
+
+    /// Shows the legal notices screen.
+    ///
+    private func showLegalNotices() {
+        let viewController = UIHostingController(rootView: LegalNoticesView())
+        viewController.navigationItem.largeTitleDisplayMode = .never
+        stackNavigator?.push(viewController, navigationTitle: Localizations.legalNotices)
     }
 
     /// Shows the master password hint screen for the provided username.

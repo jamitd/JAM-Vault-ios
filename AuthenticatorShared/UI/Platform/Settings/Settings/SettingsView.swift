@@ -70,6 +70,10 @@ struct SettingsView: View {
             ContentBlock(dividerLeadingPadding: 16) {
                 externalLinkRow(Localizations.privacyPolicy, action: .privacyPolicyTapped)
 
+                SettingsListItem(Localizations.legalNotices) {
+                    store.send(.legalNoticesTapped)
+                }
+
                 SettingsListItem(store.state.version) {
                     Task {
                         await store.perform(.copyVersionInfo)

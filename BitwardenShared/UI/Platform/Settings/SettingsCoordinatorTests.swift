@@ -58,6 +58,16 @@ class SettingsCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this ty
         XCTAssertEqual(action.type, .dismissedWithCompletionHandler)
     }
 
+    /// `navigate(to:)` with `.legalNotices` pushes the legal notices view onto the stack navigator.
+    @MainActor
+    func test_navigateTo_legalNotices() throws {
+        subject.navigate(to: .legalNotices)
+
+        let action = try XCTUnwrap(stackNavigator.actions.last)
+        XCTAssertEqual(action.type, .pushed)
+        XCTAssertTrue(action.view is UIHostingController<LegalNoticesView>)
+    }
+
     /// `navigate(to:)` with `.about` pushes the about view onto the stack navigator.
     @MainActor
     func test_navigateTo_about() throws {

@@ -82,6 +82,10 @@ struct AboutView: View {
 
             externalLinkRow(Localizations.learnOrg, action: .learnAboutOrganizationsTapped)
 
+            SettingsListItem(Localizations.legalNotices) {
+                store.send(.legalNoticesTapped)
+            }
+
             SettingsListItem(store.state.version) {
                 Task {
                     await store.perform(.copyVersionInfo)

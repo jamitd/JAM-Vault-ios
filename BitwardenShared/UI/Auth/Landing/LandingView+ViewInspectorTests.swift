@@ -33,6 +33,14 @@ class LandingViewTests: BitwardenTestCase {
 
     // MARK: Tests
 
+    /// Tapping the legal notices button dispatches the `.legalNoticesTapped` action.
+    @MainActor
+    func test_legalNoticesButton_tap() throws {
+        let button = try subject.inspect().find(button: Localizations.legalNotices)
+        try button.tap()
+        XCTAssertEqual(processor.dispatchedActions.last, .legalNoticesTapped)
+    }
+
     /// Tapping the app settings button dispatches the `.showPreLoginSettings` action.
     @MainActor
     func test_appSettings_tap() throws {

@@ -200,6 +200,8 @@ final class SettingsCoordinator: Coordinator, HasStackNavigator { // swiftlint:d
             showFolders(isVfo1FoundationFeatureFlagEnabled: isVfo1FoundationFeatureFlagEnabled)
         case .importLogins:
             showImportLogins()
+        case .legalNotices:
+            showLegalNotices()
         case let .loginRequest(loginRequest):
             showLoginRequest(loginRequest, delegate: context as? LoginRequestDelegate)
         case .other:
@@ -277,6 +279,14 @@ final class SettingsCoordinator: Coordinator, HasStackNavigator { // swiftlint:d
         coordinator.navigate(to: .addEditFolder(folder: folder), context: delegate)
 
         stackNavigator?.present(navigationController)
+    }
+
+    /// Shows the legal notices screen.
+    ///
+    private func showLegalNotices() {
+        let viewController = UIHostingController(rootView: LegalNoticesView())
+        viewController.navigationItem.largeTitleDisplayMode = .never
+        stackNavigator?.push(viewController, navigationTitle: Localizations.legalNotices)
     }
 
     /// Shows the appearance screen.

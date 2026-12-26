@@ -117,6 +117,14 @@ class SettingsViewTests: BitwardenTestCase {
         XCTAssertEqual(processor.dispatchedActions.last, .languageTapped)
     }
 
+    /// Tapping the legal notices button dispatches the `.legalNoticesTapped` action.
+    @MainActor
+    func test_legalNoticesButton_tap() throws {
+        let button = try subject.inspect().find(button: Localizations.legalNotices)
+        try button.tap()
+        XCTAssertEqual(processor.dispatchedActions.last, .legalNoticesTapped)
+    }
+
     /// Tapping the privacy policy button dispatches the `.privacyPolicyTapped` action.
     @MainActor
     func test_privacyPolicyButton_tap() throws {

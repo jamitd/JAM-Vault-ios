@@ -505,6 +505,16 @@ class AuthCoordinatorTests: BitwardenTestCase { // swiftlint:disable:this type_b
         XCTAssertEqual(action.embedInNavigationController, true)
     }
 
+    /// `navigate(to:)` with `.legalNotices` pushes the legal notices view onto the stack navigator.
+    @MainActor
+    func test_navigate_legalNotices() throws {
+        subject.navigate(to: .legalNotices)
+
+        let action = try XCTUnwrap(stackNavigator.actions.last)
+        XCTAssertEqual(action.type, .pushed)
+        XCTAssertTrue(action.view is UIHostingController<LegalNoticesView>)
+    }
+
     /// `navigate(to:)` with `.preLoginSettings` presents the pre-login settings view.
     @MainActor
     func test_navigate_preLoginSettings() throws {

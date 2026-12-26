@@ -59,6 +59,9 @@ public enum SettingsRoute: Equatable, Hashable {
     /// A route to the import logins screen.
     case importLogins
 
+    /// A route to the legal notices screen.
+    case legalNotices
+
     /// A route to view a login request.
     ///
     /// - Parameter loginRequest: The login request to display.

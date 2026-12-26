@@ -86,6 +86,8 @@ final class AboutProcessor: StateProcessor<AboutState, AboutAction, AboutEffect>
             coordinator.showAlert(.learnAboutOrganizationsAlert {
                 self.state.url = ExternalLinksConstants.aboutOrganizations
             })
+        case .legalNoticesTapped:
+            coordinator.navigate(to: .legalNotices)
         case .privacyPolicyTapped:
             coordinator.showAlert(.privacyPolicyAlert {
                 self.state.url = ExternalLinksConstants.privacyPolicy
