@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Ziur zaude elementu hau zakarrontzira bidali nahi duzula?";
 "EnableSyncOnRefresh" = "Gaitu eguneratzean sinkronizatzea";
 "EnableSyncOnRefreshDescription" = "Sinkronizatu kutxa gotorra beherantz arrastatzeko keinuarekin.";
-"LogInSso" = "Enpresentzako saio hasiera bakarra (SSO)";
 "LogInSsoSummary" = "Hasi saioa azkar zure erakundearen saio bakarreko ataria erabiliz. Hasteko, sartu zure erakundearen identifikatzailea.";
 "OrgIdentifier" = "Erakundearen identifikatzailea";
 "SetMasterPassword" = "Ezarri pasahitz nagusia";

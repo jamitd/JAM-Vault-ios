@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Anda yakin ingin mengirimnya ke sampah?";
 "EnableSyncOnRefresh" = "Aktifkan sinkron saat segarkan";
 "EnableSyncOnRefreshDescription" = "Sinkronkan brankas dengan gerakan tarik ke bawah.";
-"LogInSso" = "Masuk tunggal perusahaan";
 "LogInSsoSummary" = "Masuk dengan cepat menggunakan portal single sign-on organisasi Anda. Masukkan pengenal organisasi untuk memulai.";
 "OrgIdentifier" = "Pengenal Organisasi";
 "SetMasterPassword" = "Setel sandi utama";

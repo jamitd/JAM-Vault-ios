@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "واقعاً می‌خواهید این مورد را به سطل زباله ارسال کنید؟";
 "EnableSyncOnRefresh" = "فعال کردن همگام‌سازی در نوسازی";
 "EnableSyncOnRefreshDescription" = "همگام‌سازی گاوصندوق با کشیدن به پایین.";
-"LogInSso" = "ورود یکپارچه سازمانی";
 "LogInSsoSummary" = "با استفاده از پورتال ورود یکپارچه سازمانی خود، سریع وارد سیستم شوید. لطفاً برای شروع شناسه سازمانی خود را وارد کنید.";
 "OrgIdentifier" = "شناسه سازمان";
 "SetMasterPassword" = "تنظیم کلمه عبور اصلی";

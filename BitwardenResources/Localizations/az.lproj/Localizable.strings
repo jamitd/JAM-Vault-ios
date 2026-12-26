@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Həqiqətən tullantı qutusuna göndərmək istəyirsiniz?";
 "EnableSyncOnRefresh" = "Təzələmə zamanı sinxrn icazə ver";
 "EnableSyncOnRefreshDescription" = "Barmağınızla aşağı çəkdikdə seyfi sinxronlaşdır.";
-"LogInSso" = "Müəssisə üçün vahid daxil olma";
 "LogInSsoSummary" = "Təşkilatınızın vahid daxil olma portalını istifadə edərək cəld giriş edin. Başlatmaq üçün lütfən təşkilatınızın identifikatorunu daxil edin.";
 "OrgIdentifier" = "Təşkilat identifikatoru";
 "SetMasterPassword" = "Ana parolu ayarla";

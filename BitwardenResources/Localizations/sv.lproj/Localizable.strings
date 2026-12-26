@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Vill du verkligen skicka till papperskorgen?";
 "EnableSyncOnRefresh" = "Aktivera synkronisering vid uppdatering";
 "EnableSyncOnRefreshDescription" = "Synkronisera valv genom att dra ned.";
-"LogInSso" = "Single Sign-On för företag";
 "LogInSsoSummary" = "Logga in snabbt med din organisations enkla inloggningsportal. Ange din organisations identifierare för att börja.";
 "OrgIdentifier" = "Organisationens identifierare";
 "SetMasterPassword" = "Ange huvudlösenord";

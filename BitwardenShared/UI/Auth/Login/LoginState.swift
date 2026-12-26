@@ -14,6 +14,9 @@ struct LoginState: Equatable {
     /// A flag indicating if the login with device button should be displayed or not.
     var isLoginWithDeviceVisible: Bool = false
 
+    /// A flag indicating if the sign in with Microsoft button should be displayed or not.
+    var isMicrosoftSignInVisible: Bool = false
+
     /// Whether the user is logging into a newly created account.
     var isNewAccount = false
 

@@ -56,6 +56,7 @@ class LoginProcessor: StateProcessor<LoginState, LoginAction, LoginEffect> {
     override func perform(_ effect: LoginEffect) async {
         switch effect {
         case .appeared:
+            await refreshMicrosoftSignIn()
             await refreshKnownDevice()
         case .loginWithMasterPasswordPressed:
             await loginWithMasterPassword()
@@ -158,6 +159,13 @@ class LoginProcessor: StateProcessor<LoginState, LoginAction, LoginEffect> {
         } catch {
             services.errorReporter.log(error: error)
         }
+    }
+
+    /// Shows the "Sign in with Microsoft" button only if the server supports it.
+    ///
+    private func refreshMicrosoftSignIn() async {
+        let serverConfig = await services.configService.getConfig(isPreAuth: true)
+        state.isMicrosoftSignInVisible = serverConfig?.settings?.enableMicrosoftSso ?? false
     }
 
     /// Handles network error responses.

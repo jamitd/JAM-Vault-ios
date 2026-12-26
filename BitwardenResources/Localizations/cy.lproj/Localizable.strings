@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Ydych chi wir eisiau anfon yr eitem hon i'r bin sbwriel?";
 "EnableSyncOnRefresh" = "Caniatáu cysoni wrth adnewyddu";
 "EnableSyncOnRefreshDescription" = "Cysoni'r gell drwy dynnu i lawr.";
-"LogInSso" = "Mewngofnodi sengl menter";
 "LogInSsoSummary" = "Mewngofnodwch yn gyflym gan ddefnyddio porth mewngofnodi sengl eich sefydliad. Rhowch enw adnabod eich sefydliad i ddechrau.";
 "OrgIdentifier" = "Enw adnabod sefydliad";
 "SetMasterPassword" = "Gosod prif gyfrinair";

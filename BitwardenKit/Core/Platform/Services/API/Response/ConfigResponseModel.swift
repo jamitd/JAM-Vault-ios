@@ -157,13 +157,19 @@ public struct ServerSettingsResponseModel: Equatable, JSONResponse {
     /// Whether user registration is disabled on this server.
     public let disableUserRegistration: Bool
 
+    /// Whether this server can sign people in with Microsoft, or `nil` if the server doesn't say.
+    public let enableMicrosoftSso: Bool?
+
     // MARK: Initializers
 
     /// Initializes a `ServerSettingsResponseModel`.
     ///
-    /// - Parameter disableUserRegistration: Whether user registration is disabled on this server.
-    public init(disableUserRegistration: Bool) {
+    /// - Parameters:
+    ///   - disableUserRegistration: Whether user registration is disabled on this server.
+    ///   - enableMicrosoftSso: Whether this server can sign people in with Microsoft.
+    public init(disableUserRegistration: Bool, enableMicrosoftSso: Bool? = nil) {
         self.disableUserRegistration = disableUserRegistration
+        self.enableMicrosoftSso = enableMicrosoftSso
     }
 }
 

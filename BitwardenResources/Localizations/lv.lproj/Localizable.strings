@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Vai tiešām pārvietot uz atkritni?";
 "EnableSyncOnRefresh" = "Ļaut sinhronizēšanu pēc atsvaidzināšanas";
 "EnableSyncOnRefreshDescription" = "Sinhronizēt glabātavu ar uz leju pavelkošu kustību.";
-"LogInSso" = "Uzņēmuma vienotā pieteikšanās";
 "LogInSsoSummary" = "Ātra pieteikšanās ar savas apvienības vienotās pieteikšanās portālu. Lūgums ievadīt savas apvienības identifikatoru, lai sāktu.";
 "OrgIdentifier" = "Apvienības identifikators";
 "SetMasterPassword" = "Uzstādīt galveno paroli";

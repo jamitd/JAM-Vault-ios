@@ -207,17 +207,24 @@ public struct ServerSettings: Equatable, Codable, Sendable {
     /// Whether user registration is disabled on this server.
     public let disableUserRegistration: Bool
 
+    /// Whether this server can sign people in with Microsoft, or `nil` if the server doesn't say.
+    public let enableMicrosoftSso: Bool?
+
     // MARK: Initialization
 
     /// Creates a new `ServerSettings`.
     ///
-    /// - Parameter disableUserRegistration: Whether user registration is disabled on this server.
+    /// - Parameters:
+    ///   - disableUserRegistration: Whether user registration is disabled on this server.
+    ///   - enableMicrosoftSso: Whether this server can sign people in with Microsoft.
     ///
-    public init(disableUserRegistration: Bool) {
+    public init(disableUserRegistration: Bool, enableMicrosoftSso: Bool? = nil) {
         self.disableUserRegistration = disableUserRegistration
+        self.enableMicrosoftSso = enableMicrosoftSso
     }
 
     public init(responseModel: ServerSettingsResponseModel) {
         disableUserRegistration = responseModel.disableUserRegistration
+        enableMicrosoftSso = responseModel.enableMicrosoftSso
     }
 }

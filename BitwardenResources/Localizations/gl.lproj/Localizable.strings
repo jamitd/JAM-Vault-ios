@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Seguro que queres envialo ó lixo?";
 "EnableSyncOnRefresh" = "Permitir sincronizar ó actualizar";
 "EnableSyncOnRefreshDescription" = "Sincronizar co xesto de tirar abaixo.";
-"LogInSso" = "Inicio de sesión único empresarial";
 "LogInSsoSummary" = "Inicia sesión rapidamente usando o portal de inicio de sesión único da túa organización. Introduce o identificador da túa organización para comezar.";
 "OrgIdentifier" = "A organización está desactivada";
 "SetMasterPassword" = "Definir contrasinal mestre";

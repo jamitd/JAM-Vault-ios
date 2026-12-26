@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Esteu segur que voleu enviar-ho a la paperera?";
 "EnableSyncOnRefresh" = "Activa la sincronització en actualitzar-se";
 "EnableSyncOnRefreshDescription" = "Sincronització de la caixa forta amb un gest cap avall.";
-"LogInSso" = "Inici de sessió únic d'empresa";
 "LogInSsoSummary" = "Inicia sessió ràpidament mitjançant el portal d'inici de sessió únic de la teva organització. Si us plau, introdueix l'identificador de la teva organització per començar.";
 "OrgIdentifier" = "Identificador d’organització";
 "SetMasterPassword" = "Estableix la contrasenya mestra";

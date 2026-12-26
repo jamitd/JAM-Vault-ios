@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Ar tikrai norite perkelti į šiukšlinę?";
 "EnableSyncOnRefresh" = "Leisti sinchronizuoti atnaujinant";
 "EnableSyncOnRefreshDescription" = "Sinchronizuojama saugykla su perbraukimu iš viršaus į apačią gestu.";
-"LogInSso" = "Vieningas įmonės prisijungimas";
 "LogInSsoSummary" = "Greitai prisijunkite naudodami savo organizacijos bendrąją prisijungimo sistemą. Norėdami pradėti, įveskite savo organizacijos identifikatorių.";
 "OrgIdentifier" = "Organizacijos identifikatorius";
 "SetMasterPassword" = "Pagrindinio slaptažodžio nustatymas";

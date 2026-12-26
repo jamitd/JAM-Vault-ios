@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Wil u dit regtig na die asblik stuur?";
 "EnableSyncOnRefresh" = "Aktiveer sinchronisering by verfrissing";
 "EnableSyncOnRefreshDescription" = "Sinchroniseer kluis met aftreekgebaar.";
-"LogInSso" = "Onderneming-enkelaanteken";
 "LogInSsoSummary" = "Meld vinnig aan met u organisasie se enkeltekenportaal. Voer asseblief u organisasie se identifiseerder in om te begin.";
 "OrgIdentifier" = "Organisasie-identifiseerder";
 "SetMasterPassword" = "Stel Hoofwagwoord";

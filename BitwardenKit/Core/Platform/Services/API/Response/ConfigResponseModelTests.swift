@@ -19,6 +19,22 @@ struct ConfigResponseModelTests {
         #expect(subject.settings?.disableUserRegistration == true)
     }
 
+    /// `ConfigResponseModel` decodes `settings.enableMicrosoftSso`, which not every server sends.
+    @Test
+    func decode_enableMicrosoftSso() throws {
+        let subject = try JSONDecoder().decode(
+            ConfigResponseModel.self,
+            from: APITestData.validServerConfigDisableRegistration.data,
+        )
+        #expect(subject.settings?.enableMicrosoftSso == true)
+
+        let settings = try JSONDecoder().decode(
+            ServerSettingsResponseModel.self,
+            from: Data(#"{"disableUserRegistration":false}"#.utf8),
+        )
+        #expect(settings.enableMicrosoftSso == nil)
+    }
+
     /// `ConfigResponseModel` decodes with `settings` as `nil` when the field is absent from the
     /// JSON response.
     @Test

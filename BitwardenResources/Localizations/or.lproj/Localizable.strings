@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "ଆପଣ ପ୍ରକୃତରେ ଆବର୍ଜନାକୁ ପଠାଇବାକୁ ଚାହୁଁଛନ୍ତି କି?";
 "EnableSyncOnRefresh" = "ପୁନଃସତେଜରେ ସିଙ୍କ ଅନୁମତି";
 "EnableSyncOnRefreshDescription" = "ତଳକୁ ଟାଣିବା ଅଙ୍ଗଭଙ୍ଗୀ ଦ୍ୱାରା ତିଜୋରି ସିଙ୍କ।";
-"LogInSso" = "ଏଣ୍ଟରପ୍ରାଇଜ୍ ସିଙ୍ଗଲ୍ ସାଇନ୍-ଅନ୍";
 "LogInSsoSummary" = "ଆପଣଙ୍କ ସଂଗଠନର ସିଙ୍ଗଲ୍ ସାଇନ୍-ଅନ୍ ପୋର୍ଟାଲ୍ ବ୍ୟବହାର କରି ଶୀଘ୍ର ପ୍ରବେଶ। ଆରମ୍ଭ କରିବାକୁ ଆପଣଙ୍କ ସଂଗଠନର ପରିଚୟକ ଦିଅନ୍ତୁ।";
 "OrgIdentifier" = "ସଂଗଠନ ପରିଚୟକ";
 "SetMasterPassword" = "ମାଷ୍ଟର ପାସୱାର୍ଡ ସେଟ୍";

@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Tem certeza de que deseja enviar este item para a lixeira?";
 "EnableSyncOnRefresh" = "Permitir sincronização ao recarregar";
 "EnableSyncOnRefreshDescription" = "Sincronização do cofre com o gesto de puxar para baixo.";
-"LogInSso" = "Autenticação única empresarial";
 "LogInSsoSummary" = "Conecte-se rapidamente usando o portal de autenticação única da sua organização. Informe o identificador da sua organização para começar.";
 "OrgIdentifier" = "Identificador da organização";
 "SetMasterPassword" = "Configurar senha principal";

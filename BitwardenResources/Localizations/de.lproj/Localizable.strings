@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Soll dieser Eintrag wirklich in den Papierkorb verschoben werden?";
 "EnableSyncOnRefresh" = "Synchronisation beim Aktualisieren aktivieren";
 "EnableSyncOnRefreshDescription" = "Tresor durch Runterziehen Geste synchronisieren.";
-"LogInSso" = "Enterprise Single Sign-On";
 "LogInSsoSummary" = "Melde dich schnell über das Single Sign-On-Portal deiner Organisation an. Bitte gib die Organisationskennung ein, um zu beginnen.";
 "OrgIdentifier" = "Organisationskennung";
 "SetMasterPassword" = "Master-Passwort festlegen";

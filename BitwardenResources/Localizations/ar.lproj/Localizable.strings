@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "هل تريد حقا إرساله إلى سلة المهملات؟";
 "EnableSyncOnRefresh" = "السماح بالمزامنة عند التحديث";
 "EnableSyncOnRefreshDescription" = "مزامنة الخزنة باستخدام إيماءة السحب لأسفل.";
-"LogInSso" = "تسجيل الدخول الموحد للمؤسسة";
 "LogInSsoSummary" = "لتسجيل الدخول السريع باستخدام بوابة تسجيل الدخول الوحيدة لمنظمتك. الرجاء إدخال معرف منظمتك للبدء.";
 "OrgIdentifier" = "معرف المنظمة";
 "SetMasterPassword" = "تعيين كلمة المرور الرئيسية";

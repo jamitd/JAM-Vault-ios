@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Sigur doriți să trimiteți în coșul de reciclare?";
 "EnableSyncOnRefresh" = "Activare sincronizare la reîmprospătare";
 "EnableSyncOnRefreshDescription" = "Sincronizare seif cu tragere în jos";
-"LogInSso" = "Conectare unică organizație (SSO)";
 "LogInSsoSummary" = "Autentifică-te rapid folosind portalul de autentificare unică a organizației tale. Introdu identificatorul organizației tale pentru a începe.";
 "OrgIdentifier" = "Identificator organizație";
 "SetMasterPassword" = "Setare parolă principală";

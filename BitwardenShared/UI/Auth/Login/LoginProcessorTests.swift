@@ -85,6 +85,33 @@ class LoginProcessorTests: BitwardenTestCase { // swiftlint:disable:this type_bo
         XCTAssertEqual(errorReporter.errors.last as? BitwardenTestError, .example)
     }
 
+    /// `perform(_:)` with `.appeared` shows the sign in with Microsoft button only if the server supports it.
+    @MainActor
+    func test_perform_appeared_microsoftSignIn() async {
+        for (enableMicrosoftSso, isVisible) in [(true, true), (false, false), (nil, false)] {
+            configService.configMocker.withResult(
+                ServerConfig(
+                    date: Date(year: 2026, month: 12, day: 26),
+                    responseModel: ConfigResponseModel(
+                        communication: nil,
+                        environment: nil,
+                        featureStates: [:],
+                        gitHash: nil,
+                        server: nil,
+                        settings: ServerSettingsResponseModel(
+                            disableUserRegistration: false,
+                            enableMicrosoftSso: enableMicrosoftSso,
+                        ),
+                        version: "2026.12.0",
+                    ),
+                ),
+            )
+            await subject.perform(.appeared)
+
+            XCTAssertEqual(subject.state.isMicrosoftSignInVisible, isVisible)
+        }
+    }
+
     /// `perform(_:)` with `.appeared` and a true result shows the login with device button.
     @MainActor
     func test_perform_appeared_success_true() async throws {

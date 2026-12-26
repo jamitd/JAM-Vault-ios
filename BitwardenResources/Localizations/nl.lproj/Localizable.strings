@@ -404,7 +404,6 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Weet je zeker dat je dit naar de prullenbak wilt verplaatsen?";
 "EnableSyncOnRefresh" = "Synchronisatie bij vernieuwen inschakelen";
 "EnableSyncOnRefreshDescription" = "Kluis synchroniseren met pull-down gebaar.";
-"LogInSso" = "Enterprise Single Sign-On";
 "LogInSsoSummary" = "Snel inloggen met het single sign-on portaal van je organisatie. Voer de identificatie van je organisatie in om te beginnen.";
 "OrgIdentifier" = "Organisatie-identificatie";
 "SetMasterPassword" = "Hoofdwachtwoord instellen";

@@ -404,7 +404,7 @@
 "DoYouReallyWantToSoftDeleteCipher" = "Do you really want to send to the trash?";
 "EnableSyncOnRefresh" = "Allow sync on refresh";
 "EnableSyncOnRefreshDescription" = "Syncing vault with pull down gesture.";
-"LogInSso" = "Enterprise single sign-on";
+"SignInWithMicrosoft" = "Sign in with Microsoft";
 "LogInSsoSummary" = "Quickly log in using your organization’s single sign-on portal. Please enter your organization’s identifier to begin.";
 "OrgIdentifier" = "Organization identifier";
 "SetMasterPassword" = "Set master password";
