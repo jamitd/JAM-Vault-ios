@@ -48,7 +48,6 @@ final class VaultGroupProcessor: StateProcessor<// swiftlint:disable:this type_b
     lazy var premiumUpgradeHelper: PremiumUpgradeHelper = DefaultPremiumUpgradeHelper(
         services: services,
         coordinator: coordinator,
-        setURL: { [weak self] url in self?.state.url = url },
     )
 
     /// The services for this processor.
@@ -182,7 +181,7 @@ final class VaultGroupProcessor: StateProcessor<// swiftlint:disable:this type_b
             services.pasteboardService.copy(code)
             state.toast = Toast(title: Localizations.valueHasBeenCopied(Localizations.verificationCode))
         case .restartPremiumSubscription:
-            state.url = services.environmentService.upgradeToPremiumURL
+            Task { await navigateToPremiumUpgrade() }
         case let .searchStateChanged(isSearching):
             if !isSearching {
                 state.searchText = ""
@@ -267,7 +266,7 @@ final class VaultGroupProcessor: StateProcessor<// swiftlint:disable:this type_b
     }
 
     /// Navigates to the Premium upgrade flow. Uses the in-app upgrade path when available;
-    /// otherwise opens the web vault upgrade URL as a fallback.
+    /// otherwise shows an alert saying plans can't be bought in the app.
     ///
     private func navigateToPremiumUpgrade() async {
         await premiumUpgradeHelper.navigateToPremiumUpgrade(onConfirmed: { [weak self] in

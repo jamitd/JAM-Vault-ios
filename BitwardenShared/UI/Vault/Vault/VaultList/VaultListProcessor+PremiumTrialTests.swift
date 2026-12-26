@@ -26,7 +26,6 @@ struct VaultListProcessorPremiumTrialTests {
     let searchProcessorMediatorFactory: MockSearchProcessorMediatorFactory
     let services: ServiceContainer
     let stateService: MockStateService
-    let storefrontService: MockStorefrontService
     let subject: VaultListProcessor
     let timeProvider: MockTimeProvider
     let vaultRepository: MockVaultRepository
@@ -35,7 +34,7 @@ struct VaultListProcessorPremiumTrialTests {
 
     init() {
         billingRepository = MockBillingRepository()
-        billingRepository.isInAppUpgradeAvailableReturnValue = false
+        billingRepository.isInAppUpgradeAvailableReturnValue = true
         billingRepository.isPremiumUpgradeBannerAvailableReturnValue = false
         billingService = MockBillingService()
         billingService.getPremiumPlanReturnValue = PremiumPlanResponseModel(
@@ -61,8 +60,6 @@ struct VaultListProcessorPremiumTrialTests {
         searchProcessorMediatorFactory = MockSearchProcessorMediatorFactory()
         searchProcessorMediatorFactory.makeReturnValue = searchProcessorMediator
         stateService = MockStateService()
-        storefrontService = MockStorefrontService()
-        storefrontService.isUSStorefrontReturnValue = true
         timeProvider = MockTimeProvider(.mockTime(Date(year: 2027, month: 1, day: 3)))
         vaultRepository = MockVaultRepository()
         services = ServiceContainer.withMocks(
@@ -71,7 +68,6 @@ struct VaultListProcessorPremiumTrialTests {
             errorReporter: errorReporter,
             searchProcessorMediatorFactory: searchProcessorMediatorFactory,
             stateService: stateService,
-            storefrontService: storefrontService,
             timeProvider: timeProvider,
             vaultRepository: vaultRepository,
         )
@@ -260,12 +256,12 @@ struct VaultListProcessorPremiumTrialTests {
         #expect(errorReporter.errors.contains { $0 as? BitwardenTestError == .example })
     }
 
-    /// `perform(_:)` with `.appeared` shows the web upgrade last day alert outside the US storefront.
+    /// `perform(_:)` with `.appeared` shows the web upgrade last day alert when plans aren't sold in the app.
     @Test
-    func perform_appeared_premiumTrialLastDayAlert_notUSStorefront() async throws {
+    func perform_appeared_premiumTrialLastDayAlert_notSoldInApp() async throws {
         billingService.premiumTrialStateReturnValue = .active(daysLeft: 1, endDate: endDate)
         billingService.shouldShowPremiumTrialLastDayAlertReturnValue = true
-        storefrontService.isUSStorefrontReturnValue = false
+        billingRepository.isInAppUpgradeAvailableReturnValue = false
 
         await subject.perform(.appeared)
 

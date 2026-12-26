@@ -34,6 +34,19 @@ extension Alert {
         )
     }
 
+    /// An alert shown when the user asks for a paid feature, because plans aren't sold in the app.
+    ///
+    /// It names no price or place to buy, since the App Store rules don't allow either.
+    ///
+    /// - Returns: An `Alert` with an "Ok" action.
+    ///
+    static func plansNotSoldInApp() -> Alert {
+        .defaultAlert(
+            title: Localizations.plansArentSoldInTheApp,
+            message: Localizations.jamVaultPlansCantBeBoughtInThisAppDescriptionLong,
+        )
+    }
+
     /// An alert shown after the user chooses to stay on the Free plan when their reverse Premium
     /// trial has ended.
     ///

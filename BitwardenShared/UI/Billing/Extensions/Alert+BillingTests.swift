@@ -29,6 +29,15 @@ class AlertBillingTests: BitwardenTestCase {
         XCTAssertEqual(tryAgainAction.style, .default)
     }
 
+    /// `plansNotSoldInApp()` builds an `Alert` that says plans can't be bought in the app.
+    func test_plansNotSoldInApp() {
+        let subject = Alert.plansNotSoldInApp()
+
+        XCTAssertEqual(subject.title, "Plans aren’t sold in the app")
+        XCTAssertEqual(subject.message, "JAM Vault plans can’t be bought in this app.")
+        XCTAssertEqual(subject.alertActions, [AlertAction(title: Localizations.ok, style: .cancel)])
+    }
+
     /// `premiumTrialFreePlan(isInAppUpgradeAvailable:gotItHandler:)` builds an `Alert` with the
     /// correct title, message, and action where Premium can be purchased in the app.
     func test_premiumTrialFreePlan_inAppUpgradeAvailable() {

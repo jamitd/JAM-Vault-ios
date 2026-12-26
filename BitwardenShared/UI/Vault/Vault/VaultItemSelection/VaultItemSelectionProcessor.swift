@@ -35,7 +35,6 @@ class VaultItemSelectionProcessor: StateProcessor<
     lazy var premiumUpgradeHelper: PremiumUpgradeHelper = DefaultPremiumUpgradeHelper(
         services: services,
         coordinator: coordinator,
-        setURL: { [weak self] url in self?.state.url = url },
     )
 
     /// The mediator between processors and search publisher/subscription behavior.

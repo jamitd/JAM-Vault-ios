@@ -1068,6 +1068,16 @@ class VaultGroupProcessorTests: BitwardenTestCase { // swiftlint:disable:this ty
         XCTAssertNil(subject.state.url)
     }
 
+    /// `receive(_:)` with `.restartPremiumSubscription` delegates to the Premium upgrade helper
+    /// instead of opening a web page.
+    @MainActor
+    func test_receive_restartPremiumSubscription() async throws {
+        subject.receive(.restartPremiumSubscription)
+
+        try await waitForAsync { self.premiumUpgradeHelper.navigateToPremiumUpgradeCalled }
+        XCTAssertNil(subject.state.url)
+    }
+
     /// `receive` with `.copyTOTPCode` copies the value with the pasteboard service.
     @MainActor
     func test_receive_copyTOTPCode() {

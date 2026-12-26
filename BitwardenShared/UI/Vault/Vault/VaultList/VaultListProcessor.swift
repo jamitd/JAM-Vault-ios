@@ -36,7 +36,6 @@ final class VaultListProcessor: StateProcessor<
         & HasReviewPromptService
         & HasSearchProcessorMediatorFactory
         & HasStateService
-        & HasStorefrontService
         & HasSyncService
         & HasTimeProvider
         & HasVaultRepository
@@ -69,7 +68,6 @@ final class VaultListProcessor: StateProcessor<
     lazy var premiumUpgradeHelper: PremiumUpgradeHelper = DefaultPremiumUpgradeHelper(
         services: services,
         coordinator: coordinator,
-        setURL: { [weak self] url in self?.state.url = url },
         onPendingDismiss: { [weak self] in
             self?.hidePremiumUpgradeActionCardForPendingUpgrade()
         },
@@ -607,7 +605,7 @@ extension VaultListProcessor {
     private func showPremiumTrialLastDayAlert() async {
         await services.billingService.setPremiumTrialLastDayAlertShown()
         let daysLeft = state.premiumTrialDaysLeft ?? 1
-        guard await services.storefrontService.isUSStorefront() else {
+        guard await services.billingRepository.isInAppUpgradeAvailable() else {
             coordinator.showAlert(.premiumTrialLastDayWebUpgrade(daysLeft: daysLeft))
             return
         }
