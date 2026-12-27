@@ -4,6 +4,33 @@ import TestHelpers
 // swiftlint:disable missing_docs
 
 public extension APITestData {
+    // MARK: Account Plans
+
+    static let accountPlans = APITestData(data: Data("""
+    {
+        "object": "list",
+        "data": [
+            {
+                "object": "accountPlan",
+                "organizationId": null,
+                "type": 1,
+                "state": 1,
+                "isOwner": true,
+                "validUntil": "2027-03-11T00:00:00Z"
+            },
+            {
+                "object": "accountPlan",
+                "organizationId": "organization-1",
+                "type": 0,
+                "state": 2,
+                "isOwner": false,
+                "validUntil": null
+            }
+        ],
+        "continuationToken": null
+    }
+    """.utf8))
+
     // MARK: Checkout Session
 
     static let checkoutSession = APITestData(data: Data("""

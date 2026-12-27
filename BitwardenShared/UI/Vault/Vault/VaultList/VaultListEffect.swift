@@ -35,6 +35,9 @@ enum VaultListEffect: Equatable {
     ///
     case dismissOrganizationBanner(fromActionButton: Bool)
 
+    /// The user tapped the dismiss button on the plan notice.
+    case dismissPlanNotice
+
     /// The user tapped the dismiss button on the Premium Upgrade action card.
     case dismissPremiumUpgradeActionCard
 

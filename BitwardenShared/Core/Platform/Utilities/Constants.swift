@@ -111,6 +111,9 @@ extension Constants {
     /// The default number of KDF iterations to perform.
     static let pbkdf2Iterations = 600_000
 
+    /// How long items can still be changed after a plan has ended: 14 days, as on the server.
+    static let planGracePeriod: TimeInterval = 14 * 24 * 60 * 60
+
     /// The Premium checkout status publisher debounce interval.
     static let premiumCheckoutStatusDebounceInterval: DispatchQueue.SchedulerTimeType.Stride = .milliseconds(300)
 

@@ -44,6 +44,7 @@ private struct SearchableVaultListView: View {
                 .hidden(!isSearching)
         }
         .animation(.easeInOut, value: store.state.organizationUserNotificationBannerData)
+        .animation(.easeInOut, value: store.state.planNotice)
         .background(SharedAsset.Colors.backgroundPrimary.swiftUIColor.ignoresSafeArea())
         .toast(
             store.binding(
@@ -362,6 +363,8 @@ extension SearchableVaultListView {
                 SharedAsset.Icons.informationCircle24.swiftUIImage
                     .foregroundStyle(SharedAsset.Colors.iconSecondary.swiftUIColor)
             }
+        case let .planNotice(notice):
+            planNoticeActionCard(notice)
         case .subscriptionNeedsAttention:
             ActionCard(
                 title: Localizations.subscriptionNeedsAttention,
@@ -388,6 +391,23 @@ extension SearchableVaultListView {
             )
         case nil:
             EmptyView()
+        }
+    }
+
+    /// The action card for a plan that has ended or is view-only.
+    ///
+    /// - Parameter notice: The notice to show.
+    ///
+    private func planNoticeActionCard(_ notice: PlanNotice) -> some View {
+        ActionCard(
+            title: notice.title,
+            message: notice.message,
+            dismissButtonState: ActionCard.ButtonState(title: Localizations.dismiss) {
+                await store.perform(.dismissPlanNotice)
+            },
+        ) {
+            SharedAsset.Icons.informationCircle24.swiftUIImage
+                .foregroundStyle(SharedAsset.Colors.iconSecondary.swiftUIColor)
         }
     }
 

@@ -138,6 +138,8 @@ final class VaultListProcessor: StateProcessor<
             await setImportLoginsProgress(.setUpLater)
         case let .dismissOrganizationBanner(fromActionButton):
             await dismissOrganizationBanner(fromActionButton: fromActionButton)
+        case .dismissPlanNotice:
+            await dismissPlanNotice()
         case .dismissPremiumUpgradeActionCard:
             await dismissPremiumUpgradeActionCard()
         case .dismissUpgradedToPremiumActionCard:
@@ -287,6 +289,8 @@ extension VaultListProcessor {
         } else if await services.billingService.shouldShowPremiumTrialLastDayAlert() {
             await showPremiumTrialLastDayAlert()
         }
+
+        await loadPlanNotice()
     }
 
     /// Checks if the user is eligible for an app review prompt and schedules one if so.
@@ -398,6 +402,14 @@ extension VaultListProcessor {
         } catch {
             services.errorReporter.log(error: error)
         }
+    }
+
+    /// Dismisses the notice about a plan that has ended or is view-only.
+    ///
+    private func dismissPlanNotice() async {
+        guard let notice = state.planNotice else { return }
+        state.planNotice = nil
+        await services.billingService.dismissPlanNotice(notice)
     }
 
     /// Dismisses the Premium upgrade action card and persists the banner-dismissed preference.
@@ -537,6 +549,19 @@ extension VaultListProcessor {
             // If the dismissal state can't be read, default to showing the banner.
             services.errorReporter.log(error: error)
             state.organizationUserNotificationBannerData = data
+        }
+    }
+
+    /// Loads the notice about a plan that has ended or is view-only.
+    private func loadPlanNotice() async {
+        do {
+            for try await organizations in try await services.vaultRepository.organizationsPublisher() {
+                state.planNotice = await services.billingService.getPlanNotice(organizations: organizations)
+                // Only the current organizations are needed.
+                break
+            }
+        } catch {
+            services.errorReporter.log(error: error)
         }
     }
 

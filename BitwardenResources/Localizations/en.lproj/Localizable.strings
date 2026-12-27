@@ -1388,3 +1388,11 @@
 "RemoveDesktopAppX" = "Remove desktop app %1$@";
 /* Shown below "Invalid app pairing" for a login URI that looks like a desktop app pairing but can't be read. */
 "ThisPairingCantBeReadDescriptionLong" = "This pairing can’t be read. Remove it, then pair the app again on the Bitwarden desktop app.";
+"YourVaultIsViewOnly" = "Your vault is view only";
+"YouCanViewAndExportYourItemsDescriptionLong" = "You can view and export your items, but you can’t add or change them until your plan is renewed.";
+"SomeItemsAreViewOnly" = "Some items are view only";
+/* Shown when an organization's plan has ended. The argument is one or more organization names. */
+"ItemsInXCantBeAddedOrChangedDescriptionLong" = "Items in %1$@ can’t be added or changed until the plan is renewed.";
+"YourPlanHasEnded" = "Your plan has ended";
+/* Shown when the user's plan has ended. The first argument is the day it ended and the second is the last day to renew it, e.g. "March 10, 2027". */
+"YourPlanEndedOnXRenewItByXDescriptionLong" = "Your plan ended on %1$@. Renew it by %2$@ to keep adding and changing items.";
