@@ -905,6 +905,29 @@ class VaultListProcessorTests: BitwardenTestCase { // swiftlint:disable:this typ
         XCTAssertTrue(stateService.archiveOnboardingShown)
     }
 
+    /// `perform(_:)` with `.appeared` loads the plan notice for the user's organizations.
+    @MainActor
+    func test_perform_appeared_planNotice() async {
+        billingService.getPlanNoticeReturnValue = .viewOnly
+        vaultRepository.organizationsSubject.value = [.fixture(id: "org-1")]
+
+        await subject.perform(.appeared)
+
+        XCTAssertEqual(subject.state.planNotice, .viewOnly)
+        XCTAssertEqual(billingService.getPlanNoticeReceivedOrganizations?.map(\.id), ["org-1"])
+    }
+
+    /// `perform(_:)` with `.dismissPlanNotice` hides the notice and remembers the dismissal.
+    @MainActor
+    func test_perform_dismissPlanNotice() async {
+        subject.state.planNotice = .viewOnly
+
+        await subject.perform(.dismissPlanNotice)
+
+        XCTAssertNil(subject.state.planNotice)
+        XCTAssertEqual(billingService.dismissPlanNoticeReceivedNotice, .viewOnly)
+    }
+
     /// `perform(_:)` with `.dismissOrganizationBanner(fromActionButton: true)` clears the banner data,
     /// persists a dismissal record mirroring the banner's revision date and `showAfterEveryLogin` value,
     /// and logs an organization event scoped to the banner's organization.

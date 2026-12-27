@@ -53,6 +53,35 @@ struct BillingAPIServiceTests {
         #expect(json?["platform"] as? String == "ios")
     }
 
+    /// `getAccountPlans()` performs the request and decodes the plans.
+    @Test
+    func getAccountPlans() async throws {
+        client.result = .httpSuccess(testData: .accountPlans)
+
+        let response = try await subject.getAccountPlans()
+
+        let request = try #require(client.requests.last)
+        #expect(request.method == .get)
+        #expect(request.url.absoluteString == "https://example.com/api/account/plans")
+        #expect(request.body == nil)
+        #expect(
+            response.data == [
+                AccountPlanResponseModel(
+                    isOwner: true,
+                    organizationId: nil,
+                    state: .grace,
+                    validUntil: Date(year: 2027, month: 3, day: 11),
+                ),
+                AccountPlanResponseModel(
+                    isOwner: false,
+                    organizationId: "organization-1",
+                    state: .viewOnly,
+                    validUntil: nil,
+                ),
+            ],
+        )
+    }
+
     /// `getPortalUrl()` performs the request with the correct method and path.
     @Test
     func getPortalUrl() async throws {

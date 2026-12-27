@@ -355,6 +355,19 @@ class VaultListViewTests: BitwardenTestCase { // swiftlint:disable:this type_bod
         XCTAssertNoThrow(try subject.inspect().find(actionCard: "Upcoming Maintenance"))
     }
 
+    /// The plan notice is visible when there is one and sends the dismiss effect.
+    @MainActor
+    func test_planNoticeActionCard() async throws {
+        processor.state.loadingState = .data([])
+        processor.state.planNotice = .viewOnly
+
+        let actionCard = try subject.inspect().find(actionCard: Localizations.yourVaultIsViewOnly)
+        let button = try actionCard.find(asyncButton: Localizations.dismiss)
+        try await button.tap()
+
+        XCTAssertEqual(processor.effects.last, .dismissPlanNotice)
+    }
+
     /// The organization banner action card takes precedence over other action cards, which are
     /// shown once the banner is dismissed.
     @MainActor

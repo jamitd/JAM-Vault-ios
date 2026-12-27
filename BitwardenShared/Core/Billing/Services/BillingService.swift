@@ -40,6 +40,21 @@ protocol BillingService: AnyObject { // sourcery: AutoMockable
     ///
     func detectOutOfBandUpgrade(userId: String) async
 
+    /// Hides a plan notice for the active account until the app restarts or the notice changes.
+    ///
+    /// - Parameter notice: The notice the user dismissed.
+    ///
+    func dismissPlanNotice(_ notice: PlanNotice) async
+
+    /// Gets the notice to show when a plan that covers the active account has ended or only lets
+    /// the user view their items.
+    ///
+    /// - Parameter organizations: The organizations the user belongs to.
+    /// - Returns: The notice, or `nil` if there is nothing to show, the user has dismissed it, or
+    ///   the plans can't be read.
+    ///
+    func getPlanNotice(organizations: [Organization]) async -> PlanNotice?
+
     /// Creates a customer portal session for managing the Premium subscription.
     ///
     /// - Returns: A validated HTTPS URL for the customer portal.
@@ -274,6 +289,9 @@ class DefaultBillingService: BillingService {
 
     /// The service used by the application to report non-fatal errors.
     private let errorReporter: ErrorReporter
+
+    /// The plan notices that users have dismissed since the app started.
+    private let planNoticeDismissals = PlanNoticeDismissals()
 
     /// Subject that emits the Premium checkout sync status.
     private let premiumCheckoutStatusSubject = PassthroughSubject<PremiumCheckoutStatus, Never>()
@@ -721,5 +739,59 @@ extension DefaultBillingService {
             errorReporter.log(error: error)
             return false
         }
+    }
+}
+
+// MARK: - Plan Notice
+
+extension DefaultBillingService {
+    func dismissPlanNotice(_ notice: PlanNotice) async {
+        do {
+            let userId = try await stateService.getActiveAccountId()
+            await planNoticeDismissals.dismiss(notice, userId: userId)
+        } catch {
+            errorReporter.log(error: error)
+        }
+    }
+
+    func getPlanNotice(organizations: [Organization]) async -> PlanNotice? {
+        // The notice is only information and the server enforces the plan, so a failed request,
+        // such as when the device is offline, shows nothing.
+        guard let userId = try? await stateService.getActiveAccountId(),
+              let plans = try? await billingAPIService.getAccountPlans().data,
+              let notice = PlanNotice(plans: plans, organizations: organizations),
+              await !planNoticeDismissals.isDismissed(notice, userId: userId)
+        else { return nil }
+        return notice
+    }
+}
+
+// MARK: - PlanNoticeDismissals
+
+/// Keeps the plan notices that users have dismissed, in memory only.
+///
+private actor PlanNoticeDismissals {
+    /// The last notice each user dismissed, by user ID.
+    private var notices = [String: PlanNotice]()
+
+    /// Records that a user dismissed a notice.
+    ///
+    /// - Parameters:
+    ///   - notice: The dismissed notice.
+    ///   - userId: The user who dismissed it.
+    ///
+    func dismiss(_ notice: PlanNotice, userId: String) {
+        notices[userId] = notice
+    }
+
+    /// Returns whether a user has dismissed a notice.
+    ///
+    /// - Parameters:
+    ///   - notice: The notice to check.
+    ///   - userId: The user to check for.
+    /// - Returns: Whether the user has dismissed the notice.
+    ///
+    func isDismissed(_ notice: PlanNotice, userId: String) -> Bool {
+        notices[userId] == notice
     }
 }

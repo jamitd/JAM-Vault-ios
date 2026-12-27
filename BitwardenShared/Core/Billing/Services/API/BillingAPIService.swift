@@ -9,6 +9,12 @@ protocol BillingAPIService { // sourcery: AutoMockable
     ///
     func createCheckoutSession() async throws -> CheckoutSessionResponseModel
 
+    /// Gets the plans that cover the user's account.
+    ///
+    /// - Returns: An `AccountPlansResponseModel` containing the user's plans.
+    ///
+    func getAccountPlans() async throws -> AccountPlansResponseModel
+
     /// Creates a customer portal session for managing the Premium subscription.
     ///
     /// - Returns: A `PortalUrlResponseModel` containing the portal URL.
@@ -40,6 +46,10 @@ extension APIService: BillingAPIService {
                 requestModel: CheckoutSessionRequestModel(platform: Self.platform),
             ),
         )
+    }
+
+    func getAccountPlans() async throws -> AccountPlansResponseModel {
+        try await apiService.send(GetAccountPlansRequest())
     }
 
     func getPortalUrl() async throws -> PortalUrlResponseModel {

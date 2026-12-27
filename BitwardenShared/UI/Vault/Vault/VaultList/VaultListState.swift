@@ -59,6 +59,9 @@ struct VaultListState: Equatable {
     /// The data for the organization user notification banner, or `nil` if the banner should not be shown.
     var organizationUserNotificationBannerData: OrganizationUserNotificationBannerData?
 
+    /// The notice about a plan that has ended or is view-only, or `nil` if there is nothing to show.
+    var planNotice: PlanNotice?
+
     /// The number of days left in the user's reverse Premium trial, or `nil` if the Premium trial
     /// row isn't shown.
     var premiumTrialDaysLeft: Int?
@@ -117,6 +120,10 @@ struct VaultListState: Equatable {
     /// off action card is enabled, the import logins and autofill cards outrank the Premium,
     /// subscription, and archive cards.
     var activeActionCard: VaultListActionCard? {
+        if let planNotice {
+            return .planNotice(planNotice)
+        }
+
         if let organizationUserNotificationBannerData {
             return .organizationBanner(organizationUserNotificationBannerData)
         }
@@ -212,6 +219,9 @@ struct VaultListState: Equatable {
 enum VaultListActionCard: Equatable {
     /// The organization user notification banner, with the data to display.
     case organizationBanner(OrganizationUserNotificationBannerData)
+
+    /// The notice about a plan that has ended or is view-only.
+    case planNotice(PlanNotice)
 
     /// The post-upgrade confirmation card.
     case upgradedToPremium
